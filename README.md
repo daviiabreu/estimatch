@@ -6,31 +6,47 @@
 
 # Nome do projeto
 
-## Nome do grupo
+## Strikers IA
 
 ## :student: Integrantes: 
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do integrante 1</a>
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do integrante 2</a>
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do integrante 3</a> 
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do integrante 4</a> 
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do integrante 5</a>
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do integrante 6</a> 
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do integrante 7</a>
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center"><a href="https://www.linkedin.com/in/davi-abreu-da-silveira/"><img style="border-radius: 10%;" src="./assets/imagens_integrantes/Davi.jpg" width="100px;" alt="Foto de Davi Abreu" /><br><sub><b>Davi Abreu</b></sub></a></td>
+      <td align="center"><a href="https://www.linkedin.com/in/isadoragatto/"><img style="border-radius: 10%;" src="./assets/imagens_integrantes/Isadora.jpg" width="100px;" alt="Foto de Isadora Gatto"/><br><sub><b> Isadora Gatto</b></sub></a></td>
+      <td align="center"><a href="https://www.linkedin.com/in/j%C3%BAlia-lika-ishikawa/"><img style="border-radius: 10%;" src="./assets/imagens_integrantes/Julia.jpg" width="100px;" alt="Foto de Júlia Lika"/><br><sub><b>Júlia Lika</b></sub></a></td>
+      <td align="center"><a href="https://www.linkedin.com/in/marcoruas/"><img style="border-radius: 10%;" src="./assets/imagens_integrantes/Marco.jpg" width="100px;" alt="Foto de Marco Ruas"/><br><sub><b>Marco Ruas</b></sub></a></td>
+      <td align="center"><a href="https://www.linkedin.com/in/murilo-couto-oliveira/"><img style="border-radius: 10%;" src="./assets/imagens_integrantes/Murilo.jpg" width="100px;" alt="Foto de Murilo Oliveira"/><br><sub><b>Murilo Oliveira</b></sub></a></td>
+      <td align="center"><a href="https://www.linkedin.com/in/renan-reis-483a10289/"><img style="border-radius: 10%;" src="./assets/imagens_integrantes/Renan.jpg" width="100px;" alt="Foto de Renan Reis"/><br><sub><b>Renan Reis</b></sub></a></td>
+      <td align="center"><a href="https://www.linkedin.com/in/vinicius-ibiapina/"><img style="border-radius: 10%;" src="./assets/imagens_integrantes/Vinicius.jpg" width="100px;" alt="Foto de Vinicius Ibiapina"/><br><sub><b>Vinicius Ibiapina</b></sub></a></td>
+    </tr>
+  </table>
+</div>
+
 
 ## :teacher: Professores:
 ### Orientador(a) 
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do orientador(a)</a>
+- <a href="https://www.linkedin.com/in/fabiana-martins-de-oliveira-8993b0b2/">Fabiana Martins</a>
 ### Instrutores
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do instrutor 1</a>
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do instrutor 2</a> 
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do instrutor 3</a> 
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do instrutor 4</a>
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do instrutor 5</a> 
+- <a href="https://www.linkedin.com/in/bruna-mayer/">Bruna Mayer</a>
+- <a href="https://www.linkedin.com/in/cristiano-benites-mba-msc-phd-687647a8/">Cristiano Benites</a> 
+- <a href="https://www.linkedin.com/in/egondaxbacher/">Egon Daxbacher</a> 
+- <a href="https://www.linkedin.com/in/fernando-pizzo-208b526a/">Fernando Pizzo</a>
+- <a href="https://www.linkedin.com/in/michele-bazana-de-souza-69b77763/">Michele Bazana</a> 
 
 
 ## 📝 Descrição
 
-Escreva uma curta descrição sobre o seu projeto (problema a ser resolvido e solução proposta). (minímo 150 palavras, máximo 600 palavras)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O presente projeto consiste no desenvolvimento de uma solução preditiva para estádios de futebol, desenvolvida para a International Business Machines Corporation (IBM).
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O objetivo do projeto é prever resultados e estatísticas de jogos de futebol através de tecnologias de machine learning. A solução aborda a complexidade das partidas, influenciada por diversos fatores de desempenho de jogadores e times. A falta de uma ferramenta confiável para prever resultados tem sido um obstáculo para compreender as dinâmicas dos jogos e desenvolver estratégias para maximizar o engajamento dos fãs.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com o desenvolvimento desta solução, a IBM visa suprir a carência de ferramentas preditivas precisas no contexto esportivo. A ferramenta permitirá prever resultados das partidas, identificar o time com mais chances de vencer, determinar qual time marcará o primeiro gol, prever o autor do primeiro gol e estimar o placar final. Isso proporcionará uma visão abrangente e dinâmica do desempenho das equipes e jogadores.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A solução servirá como base para análises futuras e formulação de estratégias de jogo e decisões comerciais. Ao fornecer previsões detalhadas, a ferramenta contribuirá para o engajamento dos fãs de futebol e o desenvolvimento de estratégias de jogo mais eficazes.
+
 
 <b>Link para vídeo demonstrativo:</b> <a href="https://inteli.edu.br">Coloque seu link aqui</a>
 
@@ -47,6 +63,35 @@ Dentre os arquivos presentes na raiz do projeto, definem-se:
 - <b>documents</b>: aqui estarão todos os documentos do projeto. Há também uma pasta denominada <b>extras</b> onde estão presentes documentos complementares.
 
 - <b>notebooks</b>: todos os Jupyter Notebooks criados para desenvolvimento do projeto.
+
+- <b>src</b>: todos os arquivos referentes à aplicação web construída para utilização da solução desenvolvida.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A estrutura é definida da seguinte forma:
+
+```
+└── notebooks
+│   ├── Exemplo
+│   
+└── src
+│   ├── backend
+│   └── frontend
+└── documentos
+│   └── extras
+└── assets
+│   └── imagens_integrantes
+```
+
+Nas subpastas presentes no projeto, observa-se:
+
+- <b>Exemplo</b>: Usado como exemplo.
+
+- <b>backend</b>: todos os arquivos referentes à estrutura do *backend* da aplicação web construída para utilização da solução desenvolvida.
+
+- <b>frontend</b>: todos os arquivos referentes à estrutura do *frontend* da aplicação web construída para utilização da solução desenvolvida.
+  
+- <b>imagens_integrantes</b>: recursos visuais (imagens e ícones) utilizados no *frontend*.
+
+
 
 ## 💻 Execução dos projetos
 
