@@ -4,33 +4,49 @@
 <a href= "https://www.inteli.edu.br/"><img src="assets/inteli.png" alt="Inteli - Instituto de Tecnologia e Liderança" border="0"></a>
 </p>
 
-# Nome do projeto
+# Esti-Match
 
-## Nome do grupo
+## Strikers IA
 
 ## :student: Integrantes: 
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do integrante 1</a>
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do integrante 2</a>
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do integrante 3</a> 
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do integrante 4</a> 
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do integrante 5</a>
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do integrante 6</a> 
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do integrante 7</a>
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center"><a href="https://www.linkedin.com/in/davi-abreu-da-silveira/"><img style="border-radius: 10%;" src="./assets/imagens_integrantes/Davi.jpg" width="100px;" alt="Foto de Davi Abreu" /><br><sub><b>Davi Abreu</b></sub></a></td>
+      <td align="center"><a href="https://www.linkedin.com/in/isadoragatto/"><img style="border-radius: 10%;" src="./assets/imagens_integrantes/Isadora.jpg" width="100px;" alt="Foto de Isadora Gatto"/><br><sub><b> Isadora Gatto</b></sub></a></td>
+      <td align="center"><a href="https://www.linkedin.com/in/j%C3%BAlia-lika-ishikawa/"><img style="border-radius: 10%;" src="./assets/imagens_integrantes/Julia.jpg" width="100px;" alt="Foto de Júlia Lika"/><br><sub><b>Júlia Lika</b></sub></a></td>
+      <td align="center"><a href="https://www.linkedin.com/in/marcoruas/"><img style="border-radius: 10%;" src="./assets/imagens_integrantes/Marco.jpg" width="100px;" alt="Foto de Marco Ruas"/><br><sub><b>Marco Ruas</b></sub></a></td>
+      <td align="center"><a href="https://www.linkedin.com/in/murilo-couto-oliveira/"><img style="border-radius: 10%;" src="./assets/imagens_integrantes/Murilo.jpg" width="100px;" alt="Foto de Murilo Oliveira"/><br><sub><b>Murilo Oliveira</b></sub></a></td>
+      <td align="center"><a href="https://www.linkedin.com/in/renan-reis-483a10289/"><img style="border-radius: 10%;" src="./assets/imagens_integrantes/Renan.jpg" width="100px;" alt="Foto de Renan Reis"/><br><sub><b>Renan Reis</b></sub></a></td>
+      <td align="center"><a href="https://www.linkedin.com/in/vinicius-ibiapina/"><img style="border-radius: 10%;" src="./assets/imagens_integrantes/Vinicius.jpg" width="100px;" alt="Foto de Vinicius Ibiapina"/><br><sub><b>Vinicius Ibiapina</b></sub></a></td>
+    </tr>
+  </table>
+</div>
+
 
 ## :teacher: Professores:
 ### Orientador(a) 
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do orientador(a)</a>
+- <a href="https://www.linkedin.com/in/fabiana-martins-de-oliveira-8993b0b2/">Fabiana Martins</a>
 ### Instrutores
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do instrutor 1</a>
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do instrutor 2</a> 
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do instrutor 3</a> 
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do instrutor 4</a>
-- <a href="https://www.linkedin.com/in/victorbarq/">Nome do instrutor 5</a> 
+- <a href="https://www.linkedin.com/in/bruna-mayer/">Bruna Mayer</a>
+- <a href="https://www.linkedin.com/in/cristiano-benites-mba-msc-phd-687647a8/">Cristiano Benites</a> 
+- <a href="https://www.linkedin.com/in/egondaxbacher/">Egon Daxbacher</a> 
+- <a href="https://www.linkedin.com/in/fernando-pizzo-208b526a/">Fernando Pizzo</a>
+- <a href="https://www.linkedin.com/in/michele-bazana-de-souza-69b77763/">Michele Bazana</a> 
 
 
 ## 📝 Descrição
 
-Escreva uma curta descrição sobre o seu projeto (problema a ser resolvido e solução proposta). (minímo 150 palavras, máximo 600 palavras)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O presente projeto consiste no desenvolvimento de uma solução preditiva para estádios de futebol, desenvolvida para a International Business Machines Corporation (IBM).
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O objetivo do projeto é prever resultados e estatísticas de jogos de futebol através de tecnologias de machine learning. A solução aborda a complexidade das partidas, influenciada por diversos fatores de desempenho de jogadores e times. A falta de uma ferramenta confiável para prever resultados tem sido um obstáculo para compreender as dinâmicas dos jogos e desenvolver estratégias para maximizar o engajamento dos fãs.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com o desenvolvimento desta solução, a IBM visa suprir a carência de ferramentas preditivas precisas no contexto esportivo. A ferramenta permitirá prever resultados das partidas, identificar o time com mais chances de vencer, determinar qual time marcará o primeiro gol, prever o autor do primeiro gol e estimar o placar final. Isso proporcionará uma visão abrangente e dinâmica do desempenho das equipes e jogadores.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A solução servirá como base para análises futuras e formulação de estratégias de jogo e decisões comerciais. Ao fornecer previsões detalhadas, a ferramenta contribuirá para o engajamento dos fãs de futebol e o desenvolvimento de estratégias de jogo mais eficazes.
+
 
 <b>Link para vídeo demonstrativo:</b> <a href="https://inteli.edu.br">Coloque seu link aqui</a>
 
@@ -47,6 +63,35 @@ Dentre os arquivos presentes na raiz do projeto, definem-se:
 - <b>documents</b>: aqui estarão todos os documentos do projeto. Há também uma pasta denominada <b>extras</b> onde estão presentes documentos complementares.
 
 - <b>notebooks</b>: todos os Jupyter Notebooks criados para desenvolvimento do projeto.
+
+- <b>src</b>: todos os arquivos referentes à aplicação web construída para utilização da solução desenvolvida.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A estrutura é definida da seguinte forma:
+
+```
+└── notebooks
+│   ├── Exemplo
+│   
+└── src
+│   ├── backend
+│   └── frontend
+└── documentos
+│   └── extras
+└── assets
+│   └── imagens_integrantes
+```
+
+Nas subpastas presentes no projeto, observa-se:
+
+- <b>Exemplo</b>: Usado como exemplo.
+
+- <b>backend</b>: todos os arquivos referentes à estrutura do *backend* da aplicação web construída para utilização da solução desenvolvida.
+
+- <b>frontend</b>: todos os arquivos referentes à estrutura do *frontend* da aplicação web construída para utilização da solução desenvolvida.
+  
+- <b>imagens_integrantes</b>: recursos visuais (imagens e ícones) utilizados no *frontend*.
+
+
 
 ## 💻 Execução dos projetos
 
@@ -66,7 +111,9 @@ Descreva aqui os requisitos e os passos necessários para execução dos noteboo
     * [sprint 2] Análise exploratória e levantamento de hipóteses
 * 0.1.3 - 16/08/2024
     * [sprint 1] Documentação de entendimento do negócio
+    * [sprint 1] Wireframe da dashboard
+    * [sprint 1] Desenvolvimento das personas
 
 ## 📋 Licença/License
 
-<img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1"><p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/"><a property="dct:title" rel="cc:attributionURL" href="https://github.dev/Intelihub/Template_M3">MODELO GIT INTELI</a> by Inteli is licensed under <a href="http://creativecommons.org/licenses/by/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">Attribution 4.0 International</a>.</p>
+<img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1"><p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/"><a property="dct:title" rel="cc:attributionURL" href="https://github.dev/Intelihub/Template_M3">Esti-Match</a> by <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://www.inteli.edu.br/">Inteli</a>, <a href="https://github.com/daviiabreu">Davi Abreu<a>, <a href="https://github.com/Isadoragatto">Isadora Gatto</a>, <a href="https://github.com/julia-lika">Júlia Lika</a>, <a href="https://github.com/MarcoPeixot">Marco Ruas</a>, <a href="https://github.com/mcouto0xml">Murilo Oliveira</a>, <a href="https://github.com/Renan-Coding">Renan Reis</a>, <a href="https://github.com/Viniciusibin">Vinicius Ibiapina</a> is licensed under <a href="http://creativecommons.org/licenses/by/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">Attribution 4.0 International</a>.</p>
