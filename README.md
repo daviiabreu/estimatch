@@ -4,7 +4,7 @@
 <a href= "https://www.inteli.edu.br/"><img src="assets/inteli.png" alt="Inteli - Instituto de Tecnologia e Liderança" border="0"></a>
 </p>
 
-# Nome do projeto
+# Esti-Match
 
 ## Strikers IA
 
@@ -111,7 +111,9 @@ Descreva aqui os requisitos e os passos necessários para execução dos noteboo
     * [sprint 2] Análise exploratória e levantamento de hipóteses
 * 0.1.3 - 16/08/2024
     * [sprint 1] Documentação de entendimento do negócio
+    * [sprint 1] Wireframe da dashboard
+    * [sprint 1] Desenvolvimento das personas
 
 ## 📋 Licença/License
 
-<img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1"><p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/"><a property="dct:title" rel="cc:attributionURL" href="https://github.dev/Intelihub/Template_M3">MODELO GIT INTELI</a> by Inteli is licensed under <a href="http://creativecommons.org/licenses/by/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">Attribution 4.0 International</a>.</p>
+<img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1"><p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/"><a property="dct:title" rel="cc:attributionURL" href="https://github.dev/Intelihub/Template_M3">Esti-Match</a> by <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://www.inteli.edu.br/">Inteli</a>, <a href="https://github.com/daviiabreu">Davi Abreu<a>, <a href="https://github.com/Isadoragatto">Isadora Gatto</a>, <a href="https://github.com/julia-lika">Júlia Lika</a>, <a href="https://github.com/MarcoPeixot">Marco Ruas</a>, <a href="https://github.com/mcouto0xml">Murilo Oliveira</a>, <a href="https://github.com/Renan-Coding">Renan Reis</a>, <a href="https://github.com/Viniciusibin">Vinicius Ibiapina</a> is licensed under <a href="http://creativecommons.org/licenses/by/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">Attribution 4.0 International</a>.</p>
