@@ -108,11 +108,39 @@ Remova este bloco ao final
 ```
 
 #### 4.1.5. Matriz de Riscos
-```
-Posicione aqui sua matriz.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A Matriz de Risco é uma ferramenta essencial para a gestão de projetos, ajudando equipes e gestores a identificar, analisar e mitigar potenciais riscos que podem impactar o sucesso do projeto. O objetivo principal é antecipar e reduzir a probabilidade e o impacto de eventos adversos, garantindo que o projeto avance de forma eficiente e dentro dos parâmetros estabelecidos.
 
-Remova este bloco ao final
-```
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta matriz, cada risco é detalhado com uma análise que descreve suas possíveis consequências e um plano de ação projetado para minimizar ou eliminar os efeitos negativos. A identificação dos riscos inclui desde problemas técnicos e operacionais até questões relacionadas à comunicação e ao comprometimento da equipe. Ao implementar estratégias proativas, a matriz permite uma gestão mais eficaz, possibilitando ajustes rápidos e informados ao longo do ciclo do projeto.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O uso desta ferramenta não só facilita a tomada de decisões mais bem fundamentadas, mas também promove um ambiente de trabalho mais seguro e organizado, contribuindo para a realização bem-sucedida dos objetivos do projeto(Figura X).
+
+<div align="center">
+<sub>Figura X - Matriz de Risco do Projeto</sub>
+<img src="/assets/negocios/matriz.png" width="100%">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;De acordo com o quadro abaixo, a matriz está dividida em Ameaças, onde cada risco é categorizado e avaliado com base na análise de suas possíveis consequências e no nível de risco associado. A coluna "Análise do Risco" descreve o impacto potencial de cada ameaça, enquanto a coluna "Nível de Risco" classifica a gravidade com que essa ameaça pode afetar o projeto. Finalmente, a coluna "Plano de Ação" apresenta estratégias específicas para gerenciar esses riscos de forma eficaz.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este formato estruturado facilita a identificação e o gerenciamento proativo dos riscos, assegurando que as medidas adequadas sejam tomadas para minimizar impactos negativos e maximizar a probabilidade de sucesso do projeto. A implementação bem-sucedida da Matriz de Risco ajuda a manter o projeto no caminho certo, contribuindo para a entrega dentro dos prazos e a satisfação das partes interessadas.
+
+| Ameaças                              | Análise do Risco                                                        | Nível de Risco   | Plano de Ação                                                                 |
+|--------------------------------------|-------------------------------------------------------------------------|------------------|------------------------------------------------------------------------------|
+| Problemas de saúde                   | Pode causar atrasos e comprometer a qualidade do trabalho.               | Baixo            | Buscar comprometimento e atenção aos prazos estabelecidos para evitar atrasos. |
+| Falta de comunicação                 | Pode levar a mal-entendidos e erros.                                    | Moderado         | Implementar reuniões regulares e utilizar ferramentas de comunicação eficazes.  |
+| Distribuição desigual de trabalho    | Pode causar sobrecarga em alguns membros e inatividade em outros.        | Moderado         | Distribuir tarefas de maneira justa e equilibrada e revisar a carga de trabalho regularmente. |
+| Falta de conhecimento técnico        | Pode afetar a qualidade do trabalho e aumentar o tempo de desenvolvimento. | Moderado         | Oferecer treinamentos e recursos para melhorar as habilidades técnicas da equipe. |
+| Confidencialidade dos dados           | Risco de vazamento ou acesso não autorizado aos dados sensíveis.         | Alto             | Implementar políticas de segurança e criptografia para proteger os dados.        |
+| Falta de comprometimento dos membros do grupo | Pode resultar em atrasos e baixa qualidade no trabalho.                  | Alto             | Estabelecer metas claras e responsáveis para cada membro e promover um ambiente de colaboração. |
+| Tratamento errado de dados            | Pode levar a erros nos resultados e impactar a precisão do projeto.      | Alto             | Realizar revisões e validações periódicas dos dados e treinar a equipe em boas práticas. |
+| Complexidade dos dados                | Pode aumentar a dificuldade no processamento e análise dos dados.        | Alto             | Dividir os dados em partes menores e mais gerenciáveis e usar ferramentas adequadas para análise. |
+| Qualidade dos dados                   | Dados de baixa qualidade podem afetar os resultados e a tomada de decisão. | Muito Alto      | Implementar procedimentos rigorosos de coleta e validação de dados.             |
+| Tempo ser insuficiente               | Pode levar a atrasos e comprometer o projeto.                           | Muito Alto      | Planejar prazos realistas e monitorar o progresso continuamente.                |
+| Atraso nas entregas das tasks         | Pode impactar o cronograma do projeto e a satisfação do cliente.         | Muito Alto      | Estabelecer prazos realistas e monitorar o progresso das tarefas regularmente.  |
+| Vazamento de dados privados           | Pode causar danos à reputação e à privacidade.                           | Muito Alto      | Adotar medidas de segurança rigorosas e realizar auditorias regulares.          |
+| Problemas com algoritmo               | Pode afetar a precisão dos resultados e a funcionalidade do projeto.     | Muito Alto      | Realizar testes rigorosos e revisões do algoritmo para garantir sua precisão e desempenho. |
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, a Matriz de Risco proporciona uma abordagem organizada e proativa para gerenciar os riscos associados ao projeto, ajudando a garantir sua execução bem-sucedida e a satisfação das partes interessadas.
 
 #### 4.1.6. Personas
 ```
