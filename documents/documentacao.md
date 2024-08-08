@@ -28,13 +28,12 @@ https://docs.github.com/en/get-started/writing-on-github/getting-started-with-wr
 
 
 ## <a name="c1"></a>1. Introdução
-```
-Apresente de forma sucinta o parceiro de negócio, seu porte, local, área de atuação e 
-posicionamento no mercado. Maiores detalhes deverão ser descritos na seção 4. Descreva 
-resumidamente o problema a ser resolvido (sem ainda mencionar a solução). 
 
-Remova este bloco ao final
-```
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A International Business Machines Corporation (IBM), uma empresa de grande porte com atuação global sediada nos Estados Unidos, é líder em soluções nos setores de nuvem híbrida, inteligência artificial e consultoria especializada. Ela opera em mais de 175 países, ajudando clientes a otimizar processos de negócios, reduzir custos e ganhar vantagem competitiva em suas indústrias. A IBM se destaca por integrar soluções tecnológicas avançadas com profundo conhecimento de negócios, o que lhe permite oferecer serviços personalizados e de alto valor agregado a uma vasta gama de setores industriais.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A necessidade identificada é desenvolver uma solução que possa ser utilizada em estádios de futebol para fornecer aos espectadores diversas probabilidades e estatísticas em tempo real sobre as partidas. O problema enfrentado é a falta de informações estratégicas e previsões precisas durante os jogos, o que limita a experiência dos espectadores e a capacidade de análise em tempo real. Essa solução visa auxiliar nas análises estratégicas e nas previsões relacionadas ao desempenho de times e jogadores durante os jogos, oferecendo dados como chances de vitória, quem marcará o primeiro gol e qual será o placar final.
+
+
 
 ## <a name="c2"></a>2. Objetivos e Justificativa
 ### 2.1 Objetivos
