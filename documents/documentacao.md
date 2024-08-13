@@ -49,7 +49,7 @@
 
 ### 2.2 Proposta de solução
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para cumprir com os objetivos acima, a proposta de solução consiste no desenvolvimento de um modelo preditivo robusto, baseado em técnicas de aprendizado supervisionado, capaz de analisar dados históricos de partidas e estatísticas dos jogadores para gerar previsões precisas e abrangentes sobre vários aspectos de um jogo de futebol. O modelo será treinado para responder a perguntas cruciais detalhadas nos objetivos específicos.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para cumprir com os objetivos acima, a proposta de solução consiste no desenvolvimento de um modelo preditivo robusto, baseado em técnicas de aprendizado supervisionado, capaz de analisar dados históricos de partidas e estatísticas dos jogadores para gerar previsões precisas e abrangentes sobre vários aspectos de um jogo de futebol. O modelo será treinado para responder as perguntas cruciais detalhadas nos objetivos específicos.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para garantir que as previsões sejam úteis e acionáveis, a solução incluirá a criação de um sistema de visualização interativo. Esse sistema irá apresentar os resultados das previsões de maneira clara e intuitiva, facilitando o acesso e a compreensão por parte do parceiro. Além disso, a ferramenta permitirá a realização de análises estratégicas, auxiliando na tomada de decisões tanto no contexto esportivo quanto em possíveis aplicações comerciais. Essa abordagem não apenas atende aos objetivos de melhorar a precisão das previsões em partidas de futebol, mas também aumenta o engajamento dos fãs, oferecendo-lhes uma experiência interativa e informativa durante os jogos.
 
@@ -111,21 +111,27 @@ Remova este bloco ao final
 ```
 
 #### 4.1.5. Matriz de Riscos
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A Matriz de Risco é uma ferramenta essencial para a gestão de projetos, ajudando equipes e gestores a identificar, analisar e mitigar potenciais riscos que podem impactar o sucesso do projeto. O objetivo principal é antecipar e reduzir a probabilidade e o impacto de eventos adversos, garantindo que o projeto avance de forma eficiente e dentro dos parâmetros estabelecidos.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A Matriz de Risco é uma ferramenta essencial para a gestão de projetos, ajudando equipes e gestores a identificar, analisar e mitigar potenciais riscos que podem impactá-lo. O objetivo principal é antecipar e reduzir a probabilidade e o impacto de eventos adversos, garantindo que o projeto avance de forma eficiente e dentro dos parâmetros estabelecidos.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta matriz, cada risco é detalhado com uma análise que descreve suas possíveis consequências e um plano de ação projetado para minimizar ou eliminar os efeitos negativos. A identificação dos riscos inclui desde problemas técnicos e operacionais até questões relacionadas à comunicação e ao comprometimento da equipe. Ao implementar estratégias proativas, a matriz permite uma gestão mais eficaz, possibilitando ajustes rápidos e informados ao longo do ciclo do projeto.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O uso desta ferramenta não só facilita a tomada de decisões mais bem fundamentadas, mas também promove um ambiente de trabalho mais seguro e organizado, contribuindo para a realização bem-sucedida dos objetivos do projeto(Figura X).
 
 <div align="center">
-<sub>Figura X - Matriz de Risco do Projeto</sub>
+<sub>Figura X - Matriz de Risco do projeto Esti-Match</sub>
 <img src="/assets/negocios/matriz.png" width="100%">
-<sup>Fonte: Material produzido pelos autores (2024)</sup>
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;De acordo com o quadro abaixo, a matriz está dividida em Ameaças, onde cada risco é categorizado e avaliado com base na análise de suas possíveis consequências e no nível de risco associado. A coluna "Análise do Risco" descreve o impacto potencial de cada ameaça, enquanto a coluna "Nível de Risco" classifica a gravidade com que essa ameaça pode afetar o projeto. Finalmente, a coluna "Plano de Ação" apresenta estratégias específicas para gerenciar esses riscos de forma eficaz.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, a Matriz de Risco proporciona uma abordagem organizada e proativa para gerenciar os riscos associados ao projeto. Por exemplo, para a ameaça de "Falta de Comunicação", a implementação de reuniões regulares e a utilização de ferramentas de comunicação eficazes são cruciais para evitar mal-entendidos e erros, garantindo uma execução mais coordenada e eficiente do projeto. Essas ações ajudam a garantir a execução bem-sucedida do projeto e a satisfação das partes interessadas.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este formato estruturado facilita a identificação e o gerenciamento proativo dos riscos, assegurando que as medidas adequadas sejam tomadas para minimizar impactos negativos e maximizar a probabilidade de sucesso do projeto. A implementação bem-sucedida da Matriz de Risco ajuda a manter o projeto no caminho certo, contribuindo para a entrega dentro dos prazos e a satisfação das partes interessadas.
+
+
+<div align="center">
+<sub>Quadro 01 - Matriz de risco detalhada em forma de quadro </sub>
+</div>
+<br>
+
 
 | Ameaças                              | Análise do Risco                                                        | Nível de Risco   | Plano de Ação                                                                 |
 |--------------------------------------|-------------------------------------------------------------------------|------------------|------------------------------------------------------------------------------|
@@ -143,7 +149,15 @@ Remova este bloco ao final
 | Vazamento de dados privados           | Pode causar danos à reputação e à privacidade.                           | Muito Alto      | Adotar medidas de segurança rigorosas e realizar auditorias regulares.          |
 | Problemas com algoritmo               | Pode afetar a precisão dos resultados e a funcionalidade do projeto.     | Muito Alto      | Realizar testes rigorosos e revisões do algoritmo para garantir sua precisão e desempenho. |
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, a Matriz de Risco proporciona uma abordagem organizada e proativa para gerenciar os riscos associados ao projeto, ajudando a garantir sua execução bem-sucedida e a satisfação das partes interessadas.
+<div align="center">
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;De acordo com o quadro acima, a matriz está dividida em Ameaças, onde cada risco é categorizado e avaliado com base na análise de suas possíveis consequências e no nível de risco associado. A coluna "Análise do Risco" descreve o impacto potencial de cada ameaça, enquanto a coluna "Nível de Risco" classifica a gravidade com que essa ameaça pode afetar o projeto. Finalmente, a coluna "Plano de Ação" apresenta estratégias específicas para gerenciar esses riscos de forma eficaz.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este formato estruturado facilita a identificação e o gerenciamento proativo dos riscos, assegurando que as medidas adequadas sejam tomadas para minimizar impactos negativos e maximizar a probabilidade de sucesso do projeto. A implementação bem-sucedida da Matriz de Risco ajuda a manter o projeto no caminho certo, contribuindo para a entrega dentro dos prazos e a satisfação das partes interessadas.
+
+
 
 #### 4.1.6. Personas
 ```
