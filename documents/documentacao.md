@@ -32,11 +32,12 @@
 ## <a name="c2"></a>2. Objetivos e Justificativa
 ### 2.1 Objetivos
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O objetivo da IBM é atuar no contexto de eventos esportivos, como as partidas de futebol, a antecipação de resultados e a análise de desempenho. A aplicação de modelos preditivos permite que essas previsões sejam feitas com maior precisão, transformando dados históricos e estatísticas em informações valiosas para a tomada de decisões. Este projeto visa desenvolver uma solução preditiva que atenda a essas necessidades, utilizando técnicas avançadas de aprendizado de máquina para fornecer previsões durante os jogos.
 
 #### Objetivos Gerais:
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O objetivo geral deste projeto é criar uma solução inovadora que integre modelos preditivos em eventos esportivos, especificamente em partidas de futebol, com o intuito de fornecer previsões detalhadas para o parceiro. Essa solução será utilizada dentro de estádios para melhorar a experiência dos espectadores, fornecer insights estratégicos para equipes técnicas e aumentar o engajamento dos torcedores.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O objetivo da IBM é atuar no contexto de eventos esportivos, como as partidas de futebol, a antecipação de resultados e a análise de desempenho. A aplicação de modelos preditivos permite que essas previsões sejam feitas com maior precisão, transformando dados históricos e estatísticas em informações valiosas para a tomada de decisões. Este projeto visa desenvolver uma solução preditiva que atenda a essas necessidades, utilizando técnicas avançadas de aprendizado de máquina para fornecer previsões durante os jogos.
 
 #### Objetivos Específicos:
 - **Prever o vencedor da partida**: Desenvolver um modelo capaz de analisar dados históricos e probabilidades para prever qual time tem mais chances de ganhar a partida.
@@ -50,9 +51,9 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para cumprir com os objetivos acima, a proposta de solução consiste no desenvolvimento de um modelo preditivo robusto, baseado em técnicas de aprendizado supervisionado, capaz de analisar dados históricos de partidas e estatísticas dos jogadores para gerar previsões precisas e abrangentes sobre vários aspectos de um jogo de futebol. O modelo será treinado para responder a perguntas cruciais detalhadas nos objetivos específicos.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para garantir que as previsões sejam úteis e acionáveis, a solução incluirá a criação de um sistema de visualização interativo. Esse sistema irá apresentar os resultados das previsões de maneira clara e intuitiva, facilitando o acesso e a compreensão por parte do parceiro. Além disso, a ferramenta permitirá a realização de análises estratégicas, auxiliando na tomada de decisões tanto no contexto esportivo quanto em possíveis aplicações comerciais.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para garantir que as previsões sejam úteis e acionáveis, a solução incluirá a criação de um sistema de visualização interativo. Esse sistema irá apresentar os resultados das previsões de maneira clara e intuitiva, facilitando o acesso e a compreensão por parte do parceiro. Além disso, a ferramenta permitirá a realização de análises estratégicas, auxiliando na tomada de decisões tanto no contexto esportivo quanto em possíveis aplicações comerciais. Essa abordagem não apenas atende aos objetivos de melhorar a precisão das previsões em partidas de futebol, mas também aumenta o engajamento dos fãs, oferecendo-lhes uma experiência interativa e informativa durante os jogos.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essa abordagem não apenas atende aos objetivos de melhorar a precisão das previsões em partidas de futebol, mas também aumenta o engajamento dos fãs, oferecendo-lhes uma experiência interativa e informativa durante os jogos.
+
 
 ### 2.3 Justificativa
 
