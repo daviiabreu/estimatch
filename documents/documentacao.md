@@ -1,6 +1,6 @@
 # Documentação Modelo Preditivo - Inteli
 
-## Esti-Match
+## ESTIMATCH
 ### StrikersAI
 #### Davi Abreu, Isadora Gatto, Júlia Lika, Renan Reis, Marco Ruas, Murilo Oliveira, Vinicius Ibiapina
 
@@ -43,8 +43,39 @@
 - **Identificar o autor do primeiro gol**: Implementar algoritmos que possam prever qual jogador é mais provável de marcar o primeiro gol, com base em desempenho passado e condições de jogo.
 - **Determinar o momento do primeiro gol**: Criar previsões sobre em que etapa do jogo o primeiro gol será marcado, utilizando dados temporais e estatísticas de partidas anteriores.
 - **Estimativa do placar final**: Desenvolver um modelo preditivo que estime com precisão o placar final da partida, considerando o histórico de desempenho das equipes e jogadores.
-- **Visualização das previsões**: Construir um sistema de visualização interativo para apresentar as previsões de maneira clara e acessível, facilitando a compreensão e utilização das informações por parte dos espectadores e analistas.
-### 2.1.1. Contexto da indústria
+
+
+
+
+### 2.2 Proposta de solução
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para cumprir com os objetivos acima, a proposta de solução consiste no desenvolvimento de um modelo preditivo robusto, baseado em técnicas de aprendizado supervisionado, capaz de analisar dados históricos de partidas e estatísticas dos jogadores para gerar previsões precisas e abrangentes sobre vários aspectos de um jogo de futebol. O modelo será treinado para responder as perguntas detalhadas nos objetivos específicos.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para garantir que as previsões sejam úteis e acionáveis, a solução incluirá a criação de um sistema de visualização interativo utilizando Jupyter Notebook. O Jupyter Notebook é uma ferramenta de código aberto que permite criar e compartilhar documentos que contêm código executável, visualizações, texto explicativo e muito mais. Esse sistema apresentará os resultados das previsões de maneira clara e intuitiva, facilitando o acesso e a compreensão por parte do parceiro. Além disso, o Jupyter Notebook permitirá a realização de análises estratégicas, auxiliando na tomada de decisões tanto no contexto esportivo quanto em possíveis aplicações comerciais. Essa abordagem não apenas atende aos objetivos de melhorar a precisão das previsões em partidas de futebol, mas também aumenta o engajamento dos fãs, oferecendo-lhes uma experiência interativa e informativa durante os jogos.
+
+
+
+### 2.3 Justificativa
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A proposta de solução se destaca por sua capacidade de aplicar técnicas de aprendizado supervisionado para prever com precisão eventos esportivos, um diferencial que atende diretamente às necessidades de clubes de futebol, analistas esportivos e fãs. Ao gerar previsões detalhadas e personalizadas sobre resultados de partidas, desempenhos de jogadores e outros aspectos críticos do jogo, a solução não apenas suporta a tomada de decisões estratégicas, mas também transforma a experiência dos espectadores.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Entre os principais benefícios, destaca-se a possibilidade de oferecer insights valiosos que podem ser utilizados para antecipar estratégias de jogo, o que é fundamental tanto para os clubes quanto para os analistas. Além disso, ao envolver os fãs com visualizações interativas e acessíveis, a solução promove um maior engajamento e uma experiência mais rica durante as partidas.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A proposta se diferencia das soluções existentes no mercado pela combinação eficaz de análise preditiva de precisão e uma interface de usuário intuitiva, o que proporciona uma vantagem competitiva significativa. Essa abordagem integrada não apenas melhora a acurácia das previsões esportivas, mas também facilita o acesso e a compreensão das informações, tornando-a uma ferramenta indispensável no contexto esportivo moderno.
+
+## <a name="c3"></a>3. Metodologia
+```
+Descreva a metodologia CRISP-DM e suas etapas de desenvolvimento, 
+citando o referencial teórico. Você deve apenas enunciar os 
+métodos, sem dizer ainda como eles foram aplicados, nem quais 
+resultados foram obtidos.
+
+Remova este bloco ao final
+```
+
+## <a name="c4"></a>4. Desenvolvimento e Resultados
+### 4.1. Compreensão do Problema
+#### 4.1.1. Contexto da indústria 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A IBM, International Business Machines, é uma empresa que surgiu nos Estados Unidos com o empresário Charles Flint, e antes era chamada de CTR, ou Computing Tabulating Recording Company. Ela foi a fusão de duas outras empresas, uma que produzia máquinas de registro e outra de relógios, e seu primeiro produto foi uma balança. Isso ocorreu em 1911.
 
@@ -71,14 +102,14 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Podemos concluir, então, que a IBM é uma empresa bastante completa em relação aos serviços que oferece, tem uma gama e diversidade de concorrentes e apresenta planos futuros condizentes com a própria marca e tendências de mercado, validadas por acontecimentos e estudos recentes, como foi demonstrado acima.
 
 
-### 2.1.2. Cinco Forças de Porter
+#### 4.1.2. Cinco Forças de Porter
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As cinco forças de Porter, elaboradas por Michael Porter, permitem a compreensão da competição em uma indústria ou setor. Elas incluem o poder de barganha dos fornecedores e compradores, a rivalidade entre concorrentes existentes, a ameaça de novos entrantes e a ameaça de produtos ou serviços substitutos. Essa análise é essencial para empresas identificarem oportunidades e ameaças, capacitando-as a desenvolver estratégias que as mantenham competitivas no mercado. A figura 1 situa as 5 forças de Porter da IBM.
 
 <div align="center">
-  <p> <b>Figura 1</b> - 5 Forças de Porter</p>
+  <sub>Figura 1 - 5 Forças de Porter</sub>
 <img src="../assets/negocios/5forcas.png" alt="Cinco Forças de Porter">
- <p><b>Fonte:</b> Material elaborado pelos autores (2024)</p>
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Rivalidade entre os concorrentes:** Alta, a IBM opera em um setor altamente competitivo, enfrentando rivalidade de diversos grandes players em diferentes áreas de atuação. No setor de computação em nuvem, a IBM compete com empresas como Amazon (AWS) e Google Cloud, que têm uma presença significativa e oferecem soluções abrangentes de infraestrutura e serviços em nuvem. Essas plataformas são amplamente adotadas por empresas de todos os tamanhos devido à sua escalabilidade, inovação e custos competitivos.
@@ -105,43 +136,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A análise das Cinco Forças de Porter aplicada à IBM evidencia um ambiente altamente competitivo, com intensa rivalidade nos setores de computação em nuvem e hardware, e um elevado poder de barganha dos clientes devido às diversas alternativas no mercado. Embora a IBM tenha diversificado sua cadeia de suprimentos para mitigar riscos, o poder de barganha dos fornecedores permanece moderado. A ameaça de novos entrantes é baixa, devido aos altos custos e às barreiras de entrada, enquanto a ameaça de produtos substitutos é alta, exigindo constante inovação para manter a competitividade. Essa análise reforça a importância de estratégias para que a IBM continue a liderar em um mercado em rápida evolução.
 
 
-
-
-### 2.2 Proposta de solução
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para cumprir com os objetivos acima, a proposta de solução consiste no desenvolvimento de um modelo preditivo robusto, baseado em técnicas de aprendizado supervisionado, capaz de analisar dados históricos de partidas e estatísticas dos jogadores para gerar previsões precisas e abrangentes sobre vários aspectos de um jogo de futebol. O modelo será treinado para responder as perguntas detalhadas nos objetivos específicos.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para garantir que as previsões sejam úteis e acionáveis, a solução incluirá a criação de um sistema de visualização interativo. Esse sistema apresentará os resultados das previsões de maneira clara e intuitiva, facilitando o acesso e a compreensão por parte do parceiro. Além disso, a ferramenta permitirá a realização de análises estratégicas, auxiliando na tomada de decisões tanto no contexto esportivo quanto em possíveis aplicações comerciais. Essa abordagem não apenas atende aos objetivos de melhorar a precisão das previsões em partidas de futebol, mas também aumenta o engajamento dos fãs, oferecendo-lhes uma experiência interativa e informativa durante os jogos.
-
-
-
-### 2.3 Justificativa
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A proposta de solução se destaca por sua capacidade de aplicar técnicas de aprendizado supervisionado para prever com precisão eventos esportivos, um diferencial que atende diretamente às necessidades de clubes de futebol, analistas esportivos e fãs. Ao gerar previsões detalhadas e personalizadas sobre resultados de partidas, desempenhos de jogadores e outros aspectos críticos do jogo, a solução não apenas suporta a tomada de decisões estratégicas, mas também transforma a experiência dos espectadores.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Entre os principais benefícios, destaca-se a possibilidade de oferecer insights valiosos que podem ser utilizados para antecipar estratégias de jogo, o que é fundamental tanto para os clubes quanto para os analistas. Além disso, ao envolver os fãs com visualizações interativas e acessíveis, a solução promove um maior engajamento e uma experiência mais rica durante as partidas.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A proposta se diferencia das soluções existentes no mercado pela combinação eficaz de análise preditiva de precisão e uma interface de usuário intuitiva, o que proporciona uma vantagem competitiva significativa. Essa abordagem integrada não apenas melhora a acurácia das previsões esportivas, mas também facilita o acesso e a compreensão das informações, tornando-a uma ferramenta indispensável no contexto esportivo moderno.
-
-## <a name="c3"></a>3. Metodologia
-```
-Descreva a metodologia CRISP-DM e suas etapas de desenvolvimento, 
-citando o referencial teórico. Você deve apenas enunciar os 
-métodos, sem dizer ainda como eles foram aplicados, nem quais 
-resultados foram obtidos.
-
-Remova este bloco ao final
-```
-
-## <a name="c4"></a>4. Desenvolvimento e Resultados
-### 4.1. Compreensão do Problema
-#### 4.1.1. Contexto da indústria 
-```
-Descreva os principais players, modelos de negócio e tendências acerca 
-dos modelos preditivos.
-
-Remova este bloco ao final
-```
 #### 4.1.2. Análise SWOT 
 ```
 Posicione aqui sua análise SWOT.
@@ -178,7 +172,7 @@ Remova este bloco ao final
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O uso desta ferramenta não só facilita a tomada de decisões mais bem fundamentadas, mas também promove um ambiente de trabalho mais seguro e organizado, contribuindo para a realização bem-sucedida dos objetivos do projeto (Figura X).
 
 <div align="center">
-<sub>Figura X - Matriz de Risco do projeto Esti-Match</sub>
+<sub>Figura X - Matriz de Risco do projeto ESTIMATCH</sub>
 <img src="/assets/negocios/matriz.png" width="100%">
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
