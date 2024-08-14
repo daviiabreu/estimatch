@@ -34,6 +34,16 @@
 
 #### Objetivos Gerais:
 
+#### Objetivos Específicos:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O objetivo geral deste projeto é criar uma solução inovadora que integre modelos preditivos em eventos esportivos, especificamente em partidas de futebol, com o intuito de fornecer previsões detalhadas para o parceiro. Essa solução será utilizada dentro de estádios para melhorar a experiência dos espectadores, fornecer insights estratégicos para equipes técnicas e aumentar o engajamento dos torcedores.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O objetivo da IBM é atuar no contexto de eventos esportivos, como as partidas de futebol, na antecipação de resultados e a análise de desempenho. A aplicação de modelos preditivos permite que essas previsões sejam feitas com maior precisão, transformando dados históricos e estatísticas em informações valiosas para a tomada de decisões. Este projeto visa desenvolver uma solução preditiva que atenda a essas necessidades, utilizando técnicas avançadas de aprendizado de máquina para fornecer previsões durante os jogos.
+
+- **Prever o vencedor da partida**: Desenvolver um modelo capaz de analisar dados históricos e probabilidades para prever qual time tem mais chances de ganhar a partida.
+- **Identificar o autor do primeiro gol**: Implementar algoritmos que possam prever qual jogador é mais provável de marcar o primeiro gol, com base em desempenho passado e condições de jogo.
+- **Determinar o momento do primeiro gol**: Criar previsões sobre em que etapa do jogo o primeiro gol será marcado, utilizando dados temporais e estatísticas de partidas anteriores.
+- **Estimativa do placar final**: Desenvolver um modelo preditivo que estime com precisão o placar final da partida, considerando o histórico de desempenho das equipes e jogadores.
+- **Visualização das previsões**: Construir um sistema de visualização interativo para apresentar as previsões de maneira clara e acessível, facilitando a compreensão e utilização das informações por parte dos espectadores e analistas.
 ### 2.1.1. Contexto da indústria
 
 ### 2.1.2. Cinco Forças de Porter
@@ -69,16 +79,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A análise das Cinco Forças de Porter aplicada à IBM evidencia um ambiente altamente competitivo, com intensa rivalidade nos setores de computação em nuvem e hardware, e um elevado poder de barganha dos clientes devido às diversas alternativas no mercado. Embora a IBM tenha diversificado sua cadeia de suprimentos para mitigar riscos, o poder de barganha dos fornecedores permanece moderado. A ameaça de novos entrantes é baixa, devido aos altos custos e às barreiras de entrada, enquanto a ameaça de produtos substitutos é alta, exigindo constante inovação para manter a competitividade. Essa análise reforça a importância de estratégias para que a IBM continue a liderar em um mercado em rápida evolução.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O objetivo geral deste projeto é criar uma solução inovadora que integre modelos preditivos em eventos esportivos, especificamente em partidas de futebol, com o intuito de fornecer previsões detalhadas para o parceiro. Essa solução será utilizada dentro de estádios para melhorar a experiência dos espectadores, fornecer insights estratégicos para equipes técnicas e aumentar o engajamento dos torcedores.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O objetivo da IBM é atuar no contexto de eventos esportivos, como as partidas de futebol, na antecipação de resultados e a análise de desempenho. A aplicação de modelos preditivos permite que essas previsões sejam feitas com maior precisão, transformando dados históricos e estatísticas em informações valiosas para a tomada de decisões. Este projeto visa desenvolver uma solução preditiva que atenda a essas necessidades, utilizando técnicas avançadas de aprendizado de máquina para fornecer previsões durante os jogos.
-
-#### Objetivos Específicos:
-- **Prever o vencedor da partida**: Desenvolver um modelo capaz de analisar dados históricos e probabilidades para prever qual time tem mais chances de ganhar a partida.
-- **Identificar o autor do primeiro gol**: Implementar algoritmos que possam prever qual jogador é mais provável de marcar o primeiro gol, com base em desempenho passado e condições de jogo.
-- **Determinar o momento do primeiro gol**: Criar previsões sobre em que etapa do jogo o primeiro gol será marcado, utilizando dados temporais e estatísticas de partidas anteriores.
-- **Estimativa do placar final**: Desenvolver um modelo preditivo que estime com precisão o placar final da partida, considerando o histórico de desempenho das equipes e jogadores.
-- **Visualização das previsões**: Construir um sistema de visualização interativo para apresentar as previsões de maneira clara e acessível, facilitando a compreensão e utilização das informações por parte dos espectadores e analistas.
 
 
 ### 2.2 Proposta de solução
