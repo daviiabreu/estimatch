@@ -165,12 +165,11 @@ Remova este bloco ao final
 
 <br>
 
-<!-- Não sei se deve ser como IBM ou StrikersAI -->
-<!-- **IBM BRASIL-INDÚSTRIA E SERVIÇOS DE INFORMÁTICA LTDA.** -->
 
-<!-- Dúvidas sobre como deve ser e para quem deve ser a LGPD -->
+**IBM BRASIL-INDÚSTRIA E SERVIÇOS DE INFORMÁTICA LTDA.** -->
+
 <!-- Informações gerais sobre a empresa/organização -->
-<!-- A IBM BRASIL-INDÚSTRIA E SERVIÇOS DE INFORMÁTICA LTDA., pessoa jurídica de direito privado, com sede na Av. Paulista, 726 - 17º andar, conjunto 1707d - Bela Vista - São Paulo, Brasil, 01310-910, inscrita no CNPJ/MF sob o nº 33.372.251/0001-03, zela pela segurança e proteção de dados de todos os seus clientes, parceiros, fornecedores e usuários do site ibm.com/br-pt e qualquer outro site e/ou aplicativo operado pela empresa. -->
+A IBM BRASIL-INDÚSTRIA E SERVIÇOS DE INFORMÁTICA LTDA., pessoa jurídica de direito privado, com sede na Av. Paulista, 726 - 17º andar, conjunto 1707d - Bela Vista - São Paulo, Brasil, 01310-910, inscrita no CNPJ/MF sob o nº 33.372.251/0001-03, zela pela segurança e proteção de dados de todos os seus clientes, parceiros, fornecedores e usuários do site ibm.com/br-pt e qualquer outro site e/ou aplicativo operado pela empresa.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Esta Política de Privacidade (“Política de Privacidade”) destina-se a informá-lo sobre o modo como nós utilizamos e divulgamos informações coletadas em suas visitas à nossa empresa e em mensagens que trocamos com você (“Comunicações”).
 
