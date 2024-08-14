@@ -116,15 +116,15 @@ Remova este bloco ao final
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No segmento de hardware, a IBM enfrenta a concorrência de empresas como Microsoft e Oracle, que oferecem soluções integradas para empresas. A Microsoft, além de atuar no hardware, é uma concorrente significativa em software e serviços de nuvem, consolidando uma presença forte no mercado corporativo. Oracle, por sua vez, é conhecida por suas soluções de banco de dados e hardware.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Na área de consultoria, o IBM compete com Hewlett Packard Enterprise (HPE) e Microsoft Azure, entre outros. HPE é um player importante em serviços de tecnologia e consultoria, oferecendo soluções para otimização de infraestrutura e modernização digital. A Microsoft Azure, além de sua atuação em nuvem, também se destacou com sua plataforma esportiva digital baseada em nuvem, que possibilita a criação de campanhas promocionais direcionadas e o uso de dados para rastrear e analisar o comportamento dos fãs para o Real Madrid[1].
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Na área de consultoria, o IBM compete com Hewlett Packard Enterprise (HPE) e Microsoft Azure, entre outros. HPE é um player importante em serviços de tecnologia e consultoria, oferecendo soluções para otimização de infraestrutura e modernização digital. A Microsoft Azure, além de sua atuação em nuvem, também se destacou com sua plataforma esportiva digital baseada em nuvem, que possibilita a criação de campanhas promocionais direcionadas e o uso de dados para rastrear e analisar o comportamento dos fãs para o Real Madrid[[8]](#6-referências).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Poder de barganha dos fornecedores:** Moderado, a IBM mantém algumas redes de fornecedores para seus diversos produtos e serviços, que vão desde hardware até serviços de TI[2]. A empresa estabelece parcerias fortes e estratégicas, como a parceria com a Samsung Electronics para a fabricação de semicondutores, para minimizar a dependência de fornecedores específicos e garantir um fornecimento contínuo de componentes críticos. No entanto, a dependência desses produtos ainda representa um desafio. Durante a pandemia, a escassez global de microchips[3] afetou a capacidade de fornecimento da IBM e resultou em uma queda de receita de 5,4%[4], evidenciando a importância de diversificar a cadeia de suprimentos para reduzir riscos.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Poder de barganha dos fornecedores:** Moderado, a IBM mantém algumas redes de fornecedores para seus diversos produtos e serviços, que vão desde hardware até serviços de TI[[9]](#6-referências). A empresa estabelece parcerias fortes e estratégicas, como a parceria com a Samsung Electronics para a fabricação de semicondutores, para minimizar a dependência de fornecedores específicos e garantir um fornecimento contínuo de componentes críticos. No entanto, a dependência desses produtos ainda representa um desafio. Durante a pandemia, a escassez global de microchips[[10]](#6-referências) afetou a capacidade de fornecimento da IBM e resultou em uma queda de receita de 5,4%[[11]](#6-referências), evidenciando a importância de diversificar a cadeia de suprimentos para reduzir riscos.
 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No setor de consultoria, o poder de barganha dos fornecedores é menos significativo. O IBM, nesse segmento, conta mais com sua expertise e o valor agregado de seus serviços do que com fornecedores externos. Isso confere à empresa um maior controle sobre suas ofertas de consultoria e reduz o impacto das variações no poder de barganha dos fornecedores, permitindo-lhe manter uma posição mais forte nesse mercado.
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Poder de barganha dos clientes:**  Alto. Os clientes da IBM, que incluem desde grandes corporações até governos, possuem um poder de barganha significativo devido à ampla variedade de alternativas disponíveis no mercado. A competição é acirrada, com grandes players como Amazon, Google Cloud e Microsoft Azure. No primeiro trimestre de 2024, o Google Cloud registrou uma receita superior a 9 bilhões de dólares[5]. As receitas da AWS, a unidade de serviços na nuvem da Amazon, aumentaram 19%, alcançando 26,3 bilhões de dólares apenas no segundo trimestre de 2024[6]. Além disso, a Microsoft Azure teve uma receita que superou 31,8 bilhões de dólares no terceiro trimestre[7]. Dessa forma, os dados demonstram a grande influência que essas empresas possuem no mesmo mercado que a IBM.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Poder de barganha dos clientes:**  Alto. Os clientes da IBM, que incluem desde grandes corporações até governos, possuem um poder de barganha significativo devido à ampla variedade de alternativas disponíveis no mercado. A competição é acirrada, com grandes players como Amazon, Google Cloud e Microsoft Azure. No primeiro trimestre de 2024, o Google Cloud registrou uma receita superior a 9 bilhões de dólares[[12]](#6-referências). As receitas da AWS, a unidade de serviços na nuvem da Amazon, aumentaram 19%, alcançando 26,3 bilhões de dólares apenas no segundo trimestre de 2024[[13]](#6-referências). Além disso, a Microsoft Azure teve uma receita que superou 31,8 bilhões de dólares no terceiro trimestre[[14]](#6-referências). Dessa forma, os dados demonstram a grande influência que essas empresas possuem no mesmo mercado que a IBM.
 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Portanto, esses concorrentes têm uma presença significativa no mercado e oferecem soluções robustas, o que amplia as opções dos clientes na escolha de fornecedores e serviços. Assim, a empresa deve garantir que suas soluções sejam competitivas tanto em termos de preço quanto de desempenho para manter uma posição sólida diante dos concorrentes.
@@ -144,18 +144,29 @@ Remova este bloco ao final
 ```
 
 #### 4.1.3. Planejamento Geral da Solução
-```
-a) quais os dados disponíveis (fonte e conteúdo - exemplo: dados da 
-   área de Compras da empresa descrevendo seus fornecedores).
-b) qual a solução proposta (pode ser um resumo do texto da Seção 2.2).
-c) qual o tipo de tarefa (regressão ou classificação).
-d) como a solução proposta deverá ser utilizada.
-e) quais os benefícios trazidos pela solução proposta.
-f) qual será o critério de sucesso e qual métrica será utilizada 
-   para avaliá-lo.
 
-Remova este bloco ao final
-```
+**4.1.3.1 Qual é o problema a ser resolvido?**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Atualmente, apesar de existirem diversas ferramentas no mercado que calculam probabilidades relacionadas ao futebol, nenhuma delas está ligada diretamente ao público do esporte de forma acessível e direta. Nesse caso, no futebol, faltam dados que sejam coletados, analisados e, especialmente, transmitidos aos espectadores de forma a agregar à sua experiência com o esporte, fornecendo referências como, por exemplo: “Qual time tem mais chances de marcar o primeiro gol?” ou então, “Em qual etapa do jogo é mais provável que o primeiro gol seja marcado?”, que podem agregar para diversos públicos, desde a transmissão de TV, espectadores, atletas, treinadores, até mesmo olheiros, que adorariam ter essas informações, já que, como dizia o CEO do LinkedIn, Jeff Weiner: “Data really powers everything that we do”. Além disso, será aproveitada a oportunidade de utilizar o camarote do parceiro no Allianz Park para mostrar esses dados durante partidas em que o espaço estiver sendo ocupado por possíveis decisores e equipes de empresas que estejam em processo de negociação com a IBM para estimular a negociação.
+
+**4.1.3.2. Qual é a solução proposta (visão de negócios)?**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sendo assim, visando atingir especialmente os torcedores fanáticos pelo futebol e os visitantes do camarote da IBM no Allianz Park com essas informações, a proposta foi desenvolver uma solução que, a partir de modelos preditivos que utilizem técnicas de aprendizado supervisionado e inteligência artificial, consiga prever informações relevantes, como as mencionadas no parágrafo anterior, com base em dados estatísticos passados dos campeonatos analisados, com visualização facilitada e exibida de maneira criativa para gerar essa atração dos públicos visados com o projeto.
+
+**4.1.3.3. Como a solução proposta deverá ser utilizada?**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Esses dados poderão ser utilizados para diversos fins, desde medições de desempenho para uma substituição na partida até para torcedores definirem as apostas que vão fazer nos jogos, já que essa solução será disponibilizada ao público, e eles podem fazer o uso que quiserem. No entanto, como principais usos podemos citar: maior envolvimento dos torcedores em estádios de futebol, incentivo para que prováveis empresas que decidam fechar negócio com a IBM, entre outros.
+
+**4.1.3.4. Quais são os benefícios trazidos pela solução proposta?**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, a solução proposta trará inúmeros benefícios, tais como um aumento no engajamento e na experiência dos torcedores durante as partidas, a melhoria na qualidade das análises esportivas, e a otimização do desempenho dos jogadores com base em dados concretos, e o aumento da taxa de vendas da IBM. Esses benefícios não só melhoram a experiência geral do futebol, mas também aumentam o valor comercial do esporte ao atrair mais investimentos e patrocinadores interessados em tecnologias inovadoras no esporte, como foi o caso do surgimento do VAR, que foi utilizado no Brasil pela primeira vez no Campeonato Pernambucano, em 2018[[15]](#6-referências).
+
+**4.1.3.5. Qual será o critério de sucesso e qual medida será utilizada para avaliar?**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Por fim, com relação ao critério de sucesso do projeto, como ainda não temos uma abordagem certa de como isso será desenvolvido, também não podemos afirmar com certeza qual métrica será utilizada, visto que não existe uma métrica padrão, já que podem ser analisados diversos dados para diferentes intuitos em uma partida de futebol. Sendo assim, de forma mais generalista, o que será considerado é a metodologia que estará por trás das variáveis usadas, levando em conta o modelo de negócio que definimos para o projeto, e como o modelo se traduz nesse modelo adotado. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Entretanto, para não deixar tão em aberto, será adotado, por enquanto, que o critério de sucesso será a capacidade do modelo em realizar previsões consistentes em diferentes cenários, e o quanto ele consegue generalizar e ser específico nessas previsões. Somente assim o objetivo do projeto será atingido.
+
 
 #### 4.1.4. Value Proposition Canvas
 ```
@@ -484,11 +495,27 @@ Remova este bloco ao final
 
 [4] IBM apresenta 5 tendências que vão transformar os negócios no Brasil e na América Latina - IBM Comunica. Disponível em: <https://www.ibm.com/blogs/ibm-comunica/ibm-apresenta-5-tendencias-que-vao-transformar-os-negocios-no-brasil-e-na-america-latina/>. Acesso em: 14 ago. 2024.
 
-[5] IBM oferece a primeira certificação quântica da indústria para desenvolvedores. Disponível em: <https://www.ibm.com/blogs/ibm-comunica/certificacao-quantica/>.
+[5] IBM oferece a primeira certificação quântica da indústria para desenvolvedores. Disponível em: <https://www.ibm.com/blogs/ibm-comunica/certificacao-quantica/>. Acesso em: 14 ago. 2024.
 
-[6] CrowdStrike e Microsoft: entenda a interrupção cibernética que deu “tela azul” em vários países. Disponível em: <https://g1.globo.com/mundo/noticia/2024/07/19/crowdstrike-falcon-microsoft-apagao-mundo.ghtml>.
+[6] CrowdStrike e Microsoft: entenda a interrupção cibernética que deu “tela azul” em vários países. Disponível em: <https://g1.globo.com/mundo/noticia/2024/07/19/crowdstrike-falcon-microsoft-apagao-mundo.ghtml>. Acesso em: 14 ago. 2024.
 
-[7] Preocupação dos brasileiros com o planeta afeta consumo e 73% estão mudando para opções sustentáveis. Disponível em: <https://exame.com/esg/preocupacao-dos-brasileiros-com-o-planeta-afeta-consumo-e-73-estao-mudando-para-opcoes-sustentaveis/>.
+[7] Preocupação dos brasileiros com o planeta afeta consumo e 73% estão mudando para opções sustentáveis. Disponível em: <https://exame.com/esg/preocupacao-dos-brasileiros-com-o-planeta-afeta-consumo-e-73-estao-mudando-para-opcoes-sustentaveis/>. Acesso em: 14 ago. 2024.
+
+[8] 
+
+[9]
+
+[10]
+
+[11]
+
+[12]
+
+[13]
+
+[14]
+
+[15] NOGUEIRA, P. VAR estreou no Brasil há 6 anos: veja em qual jogo foi e a 1a polêmica. Disponível em: <https://gizmodo.uol.com.br/var-estreou-no-brasil-ha-6-anos-veja-em-qual-jogo-foi-e-a-1a-polemica/>. Acesso em: 14 ago. 2024.
 
 ## <a name="attachments"></a>Anexos
 ```
