@@ -210,99 +210,116 @@ Remova este bloco ao final
 ```
 
 #### 4.1.8 Política de Privacidade
+**Última atualização: Agosto de 2024.**
 
-Última atualização: Agosto de 2024.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A Política de Privacidade é um documento que descreve como uma empresa coleta, usa, compartilha e protege as informações pessoais dos usuários. Sendo importante para garantir transparência nas práticas de tratamento dos dados, auxiliando as pessoas a entenderem como suas informações serão utilizadas e quais direitos possuem em relação a esses dados. A Política abrange amplamente sobre assuntos como, quais tipos de dados são coletados, as finalidades dessa coleta, com quem essas informações podem ser compartilhados e as medidas de segurança adotadas para protegê-los.
 
-**IBM BRASIL-INDÚSTRIA E SERVIÇOS DE INFORMÁTICA LTDA.**
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este documento é valioso ao usuário, por estabelecer confiança entre a companhia e seus clientes, demonstrando o compromisso da empresa com a privacidade e a proteção das informações pessoais. Ela também detalha os direitos dos indivíduos sobre seus dados, como o acesso, correção e a exclusão deles, além de explicar como a organização atende às exigências legais em relação à proteção de dados.
 
-A IBM BRASIL-INDÚSTRIA E SERVIÇOS DE INFORMÁTICA LTDA., pessoa jurídica de direito privado, com sede na Av. Paulista, 726 - 17º andar, conjunto 1707d - Bela Vista - São Paulo, Brasil, 01310-910, inscrita no CNPJ/MF sob o nº 33.372.251/0001-03 (“IBM” ou “nós”), leva a sua privacidade a sério e zela pela segurança e proteção de dados de todos os seus clientes, parceiros, fornecedores e usuários (“Usuários” ou “você”) do site ibm.com/br-pt e qualquer outro site, loja, aplicativo operado pela IBM.
+<br>
 
-Esta Política de Privacidade (“Política de Privacidade”) destina-se a informá-lo sobre o modo como nós utilizamos e divulgamos informações coletadas em suas visitas à nossa Loja e em mensagens que trocamos com você (“Comunicações”).
 
-AO ACESSAR A LOJA, ENVIAR COMUNICAÇÕES OU FORNECER QUALQUER TIPO DE DADO PESSOAL, VOCÊ DECLARA ESTAR CIENTE E DE ACORDO COM ESTA POLÍTICA DE PRIVACIDADE, A QUAL DESCREVE AS FINALIDADES E FORMAS DE TRATAMENTO DE SEUS DADOS PESSOAIS QUE VOCÊ DISPONIBILIZAR NA LOJA.
+**IBM BRASIL-INDÚSTRIA E SERVIÇOS DE INFORMÁTICA LTDA.** -->
 
-Esta Política de Privacidade fornece uma visão geral de nossas práticas de privacidade e das escolhas que você pode fazer, bem como direitos que você pode exercer em relação aos Dados Pessoais tratados por nós. Se você tiver alguma dúvida sobre o uso de Dados Pessoais, entre em contato com ibmidsupport@ibm.com.
+<!-- Informações gerais sobre a empresa/organização -->
+A IBM BRASIL-INDÚSTRIA E SERVIÇOS DE INFORMÁTICA LTDA., pessoa jurídica de direito privado, com sede na Av. Paulista, 726 - 17º andar, conjunto 1707d - Bela Vista - São Paulo, Brasil, 01310-910, inscrita no CNPJ/MF sob o nº 33.372.251/0001-03, zela pela segurança e proteção de dados de todos os seus clientes, parceiros, fornecedores e usuários do site ibm.com/br-pt e qualquer outro site e/ou aplicativo operado pela empresa.
 
-Além disso, a Política de Privacidade não se aplica a quaisquer aplicativos, produtos, serviços, site ou recursos de mídia social de terceiros que possam ser oferecidos ou acessados por meio da Loja. O acesso a esses links fará com que você deixe a Loja e possa resultar na coleta ou compartilhamento de informações sobre você por terceiros. Nós não controlamos, endossamos ou fazemos quaisquer representações sobre esses sites de terceiros ou suas práticas de privacidade, que podem ser diferentes das nossas. Recomendamos que você revise a política de privacidade de qualquer site com o qual você interaja antes de permitir a coleta e o uso de seus Dados Pessoais.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Esta Política de Privacidade (“Política de Privacidade”) destina-se a informá-lo sobre o modo como nós utilizamos e divulgamos informações coletadas em suas visitas à nossa empresa e em mensagens que trocamos com você (“Comunicações”).
 
-Caso você nos envie Dados Pessoais referentes a outras pessoas físicas, você declara ter a competência para fazê-lo e declara ter obtido o consentimento necessário para autorizar o uso de tais informações nos termos desta Política de Privacidade.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ter seus dados pessoais bem cuidados é um direito protegido pela Lei 13.709, conhecida como a Lei Geral de Proteção de Dados Pessoais (LGPD).
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;AO ACESSAR O CONTEÚDO, ENVIAR COMUNICAÇÕES OU FORNECER QUALQUER TIPO DE DADO PESSOAL, VOCÊ DECLARA ESTAR CIENTE E DE ACORDO COM ESTA POLÍTICA DE PRIVACIDADE, A QUAL DESCREVE AS FINALIDADES E FORMAS DE TRATAMENTO DE SEUS DADOS PESSOAIS QUE VOCÊ DISPONIBILIZAR À EMPRESA.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Esta Política de Privacidade fornece uma visão geral de nossas práticas de privacidade e das escolhas que você pode fazer, bem como direitos que você pode exercer em relação aos Dados Pessoais tratados por nós. Se você tiver alguma dúvida sobre o uso de Dados Pessoais, entre em contato com nosso DPO (Data Protection Officer) ao final do documento.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Além disso, a Política de Privacidade não se aplica a quaisquer aplicativos, produtos, serviços, site ou recursos de mídia social de terceiros que possam ser oferecidos ou acessados por meio da empresa. O acesso a esses links fará com que você deixe a empresa e possa resultar na coleta ou compartilhamento de informações sobre você por terceiros. Nós não controlamos, endossamos ou fazemos quaisquer representações sobre esses sites de terceiros ou suas práticas de privacidade, que podem ser diferentes das nossas. Recomendamos que você revise a política de privacidade de qualquer site com o qual você interaja antes de permitir a coleta e o uso de seus Dados Pessoais.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Caso você nos envie Dados Pessoais referentes a outras pessoas físicas, você declara ter a competência para fazê-lo e declara ter obtido o consentimento necessário para autorizar o uso de tais informações nos termos desta Política de Privacidade.
+
+<!-- Informações sobre o tratamento de dados -->
 ### Definições
 
-Para os fins desta Política de Privacidade:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para os fins desta Política de Privacidade:
 
-- **“Dados Pessoais”** significa qualquer informação que, direta ou indiretamente, identifique ou possa identificar uma pessoa natural, como por exemplo, nome, CPF, data de nascimento, endereço IP, dentre outros;
-- **“Dados Pessoais Sensíveis”** significa qualquer informação que revele, em relação a uma pessoa natural, origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou a organização de caráter religioso, filosófico ou político, dado referente à saúde ou à vida sexual, dado genético ou biométrico;
-- **“Tratamento de Dados Pessoais”** significa qualquer operação efetuada no âmbito dos Dados Pessoais, por meio de meios automáticos ou não, tal como a coleta, gravação, organização, estruturação, armazenamento, adaptação ou alteração, recuperação, consulta, utilização, divulgação por transmissão, disseminação ou, alternativamente, disponibilização, harmonização ou associação, restrição, eliminação ou destruição. Também é considerado Tratamento de Dados Pessoais qualquer outra operação prevista nos termos da legislação aplicável;
-- **“Leis de Proteção de Dados”** significa todas as disposições legais que regulem o Tratamento de Dados Pessoais, incluindo, porém sem se limitar, a Lei nº 13.709/18, Lei Geral de Proteção de Dados Pessoais (“LGPD”).
+- **“Dados Pessoais”**: significa qualquer informação que, direta ou indiretamente, identifique ou possa identificar uma pessoa natural, como por exemplo, nome, CPF, data de nascimento, endereço IP, dentre outros;
+- **“Dados Pessoais Sensíveis”**: significa qualquer informação que revele, em relação a uma pessoa natural, origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou a organização de caráter religioso, filosófico ou político, dado referente à saúde ou à vida sexual, dado genético ou biométrico;
+- **“Tratamento de Dados Pessoais”**: significa qualquer operação efetuada no âmbito dos Dados Pessoais, por meio de meios automáticos ou não, tal como a coleta, gravação, organização, estruturação, armazenamento, adaptação ou alteração, recuperação, consulta, utilização, divulgação por transmissão, disseminação ou, alternativamente, disponibilização, harmonização ou associação, restrição, eliminação ou destruição. Também é considerado Tratamento de Dados Pessoais qualquer outra operação prevista nos termos da legislação aplicável;
+- **“Leis de Proteção de Dados”**: significa todas as disposições legais que regulem o Tratamento de Dados Pessoais, incluindo, porém sem se limitar, a Lei nº 13.709/18, Lei Geral de Proteção de Dados Pessoais (“LGPD”).
 
+<!-- Para quais finalidades os dados são utilizados -->
 ### Uso de Dados Pessoais
 
-Coletamos e usamos Dados Pessoais para gerenciar seu relacionamento conosco e melhor atendê-lo quando você estiver adquirindo produtos e/ou serviços na Loja, personalizando e melhorando sua experiência. Exemplos de como usamos os dados incluem:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Coletamos e usamos Dados Pessoais para gerenciar seu relacionamento conosco e melhor atendê-lo quando você estiver adquirindo produtos e/ou serviços na empresa, personalizando e melhorando sua experiência.
 
-- Viabilizar que você adquira produtos e/ou serviços na Loja;
+Exemplos de como usamos os dados incluem:
+
+- Viabilizar que você adquira produtos e/ou serviços na empresa;
 - Confirmar ou corrigir as informações que temos sobre você;
 - Enviar informações que acreditamos ser do seu interesse;
-- Personalizar sua experiência de uso da Loja;
-- Personalizar o envio de publicidades para você, baseada em seu interesse em nossa Loja;
-- Entrar em contato por um número de telefone e/ou endereço de e-mail fornecido. Podemos entrar em contato com você pessoalmente, por mensagem de voz, através de equipamentos de discagem automática, por mensagens de texto (SMS), por e-mail, ou por qualquer outro meio de comunicação que seu dispositivo seja capaz de receber, nos termos da lei e para fins comerciais razoáveis.
+- Personalizar sua experiência;
+- Personalizar o envio de publicidades para você, baseada em seu interesse em nossa empresa;
+- Entrar em contato por um número de telefone e/ou endereço de e-mail fornecido. Podemos entrar em contato com você através de equipamentos de discagem automática, por mensagens de texto (SMS), por e-mail, ou por qualquer outro meio de comunicação que seu dispositivo seja capaz de receber, nos termos da lei e para fins comerciais razoáveis.
 
 Além disso, os Dados Pessoais fornecidos também podem ser utilizados na forma que julgarmos necessária ou adequada:
 - Nos termos das Leis de Proteção de Dados;
 - Para atender exigências de processo judicial;
 - Para cumprir decisão judicial, decisão regulatória ou decisão de autoridades competentes, incluindo autoridades fora do país de residência;
 - Para proteger nossas operações;
-- Para proteger direitos, privacidade, segurança nossos, seus ou de terceiros;
+- Para proteger direitos, privacidade, segurança nossos, seus e/ou de terceiros;
 - Para detectar e prevenir fraude;
 - Permitir-nos usar as ações disponíveis ou limitar danos que venhamos a sofrer;
 - De outros modos permitidos por lei.
 
-**A NOSSA LOJA NÃO SE DESTINA A PESSOAS COM MENOS DE 18 (DEZOITO) ANOS E PEDIMOS QUE TAIS PESSOAS NÃO NOS FORNEÇAM QUALQUER DADO PESSOAL.**
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**A NOSSA EMPRESA NÃO SE DESTINA A PESSOAS COM MENOS DE 18 (DEZOITO) ANOS E PEDIMOS QUE TAIS PESSOAS NÃO NOS FORNEÇAM QUALQUER DADO PESSOAL.**
 
 ### Não fornecimento de Dados Pessoais
 
-Você não é obrigado a compartilhar os Dados Pessoais que solicitamos. No entanto, se você optar por não os compartilhar, em alguns casos, não poderemos fornecer a você acesso completo à Loja, alguns recursos especializados ou ser capaz de prestar a assistência necessária ou, ainda, viabilizar a entrega do produto ou prestar o serviço contratado por você.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Você não é obrigado a compartilhar os Dados Pessoais que solicitamos. No entanto, se você optar por não os compartilhar, em alguns casos, não poderemos fornecer a você acesso completo à empresa, alguns recursos especializados ou ser capaz de prestar a assistência necessária ou, ainda, viabilizar a entrega do produto ou prestar o serviço contratado por você.
 
+<!-- Onde os dados são coletados (fonte) -->
 ### Dados coletados
 
-O público em geral poderá navegar na Loja sem necessidade de qualquer cadastro e envio de Dados Pessoais. No entanto, algumas das funcionalidades da Loja poderão depender de cadastro e envio de Dados Pessoais como concluir a compra/contratação do serviço e/ou a viabilizar a entrega do produto/prestação do serviço por nós.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O público em geral poderá navegar na empresa sem necessidade de qualquer cadastro e envio de Dados Pessoais. No entanto, algumas das funcionalidades da empresa poderão depender de cadastro e envio de Dados Pessoais como concluir a compra/contratação do serviço e/ou a viabilizar a entrega do produto/prestação do serviço por nós.
 
-No contato com a Loja, nós podemos coletar:
+<!-- Quais dados pessoais são coletados (inclusive os dados não informados pelo usuário, como IP, localização, etc) -->
+No contato com a empresa, nós podemos coletar:
 
 - **Dados de contato**: Nome, sobrenome, número de telefone, cidade, Estado e endereço de e-mail;
 - **Informações que você envia**: Informações que você envia via formulário (dúvidas, reclamações, sugestões, críticas, elogios etc.).
 
-Na navegação geral na Loja, nós poderemos coletar:
+Na navegação geral na empresa, nós poderemos coletar:
 
-- **Dados de localização**: Dados de geolocalização quando você acessa a Loja;
+- **Dados de localização**: Dados de geolocalização quando você acessa a empresa;
 - **Preferências**: Informações sobre suas preferências e interesses em relação aos produtos/serviços (quando você nos diz o que eles são ou quando os deduzimos do que sabemos sobre você);
-- **Dados de navegação na Loja**: Informações sobre suas visitas e atividades na Loja, incluindo o conteúdo (e quaisquer anúncios) com os quais você visualiza e interage, informações sobre o navegador e o dispositivo que você está usando, seu endereço IP, sua localização, o endereço do site a partir do qual você chegou. Algumas dessas informações são coletadas usando nossas Ferramentas de Coleta Automática de Dados, que incluem cookies, web beacons e links da web incorporados. Para saber mais, leia como nós usamos Ferramentas de Coleta Automática de Dados no item abaixo;
-- **Dados anônimos ou agregados**: Respostas anônimas para pesquisas ou informações anônimas e agregadas sobre como a Loja é usufruída. Durante nossas operações, em certos casos, aplicamos um processo de desidentificação ou pseudonimização aos seus dados para que seja razoavelmente improvável que você seja identificado através do uso desses dados com a tecnologia disponível;
-- **Outras informações que podemos coletar**: Outras informações que não revelem especificamente a sua identidade ou que não são diretamente relacionadas a um indivíduo, tais como informações sobre navegador e dispositivo; dados de uso da Loja; e informações coletadas por meio de cookies, pixel tags e outras tecnologias.
+- **Dados de navegação na empresa**: Informações sobre suas visitas e atividades na empresa, incluindo o conteúdo (e quaisquer anúncios) com os quais você visualiza e interage, informações sobre o navegador e o dispositivo que você está usando, seu endereço IP, sua localização, o endereço do site a partir do qual você chegou. Algumas dessas informações são coletadas usando nossas Ferramentas de Coleta Automática de Dados, que incluem cookies, web beacons e links da web incorporados. Para saber mais, leia como nós usamos Ferramentas de Coleta Automática de Dados no item abaixo;
+- **Dados anônimos ou agregados**: Respostas anônimas para pesquisas ou informações anônimas e agregadas sobre como a empresa é usufruída. Durante nossas operações, em certos casos, aplicamos um processo de desidentificação ou pseudonimização aos seus dados para que seja razoavelmente improvável que você seja identificado através do uso desses dados com a tecnologia disponível;
+- **Outras informações que podemos coletar**: Outras informações que não revelem especificamente a sua identidade ou que não são diretamente relacionadas a um indivíduo, tais como informações sobre navegador e dispositivo; dados de uso da empresa; e informações coletadas por meio de cookies, pixel tags e outras tecnologias.
 
-A menos que você informe em algum formulário livre preenchido por você, nós não coletamos Dados Pessoais Sensíveis.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A MENOS QUE VOCÊ INFORME EM ALGUM FORMULÁRIO LIVRE PREENCHIDO POR VOCÊ, NÓS NÃO COLETAMOS DADOS PESSOAIS SENSÍVEIS.
 
+<!-- Com quem esses dados são compartilhados (parceiros, fornecedores, subcontratados) -->
 ### Compartilhamento de Dados Pessoais com terceiros
 
-Nós poderemos compartilhar seus Dados Pessoais:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nós poderemos compartilhar seus Dados Pessoais:
 
-- Com a(s) empresa(s) parceira(s) que você selecionar ou optar em enviar os seus dados, dúvidas, perguntas etc., bem como com provedores de serviços ou parceiros para gerenciar ou suportar certos aspectos de nossas operações comerciais em nosso nome. Esses provedores de serviços ou parceiros podem estar localizados nos Estados Unidos, na Argentina, no Brasil ou em outros locais globais, incluindo servidores para homologação e produção, e prestadores de serviços de hospedagem e armazenamento de dados, gerenciamento de fraudes, suporte ao cliente, vendas em nosso nome, atendimento de pedidos, personalização de conteúdo, atividades de publicidade e marketing (incluindo publicidade digital e personalizada) e serviços de TI, por exemplo;
-- Com terceiros, com o objetivo de nos ajudar a gerenciar a Loja;
--
+- Com a(s) empresa(s) parceira(s) que você selecionar ou optar em enviar os seus dados, dúvidas, perguntas, etc, bem como com provedores de serviços ou parceiros para gerenciar ou suportar certos aspectos de nossas operações comerciais em nosso nome. Esses provedores de serviços ou parceiros podem estar localizados nos Estados Unidos, na Argentina, no Brasil ou em outros locais globais, incluindo servidores para homologação e produção, e prestadores de serviços de hospedagem e armazenamento de dados, gerenciamento de fraudes, suporte ao cliente, personalização de conteúdo, atividades de publicidade e marketing (incluindo publicidade digital e personalizada) e serviços de TI, por exemplo;
+- Com terceiros, com o objetivo de nos ajudar a gerenciar a empresa;
 
- Com terceiros, na hipótese de qualquer reorganização, fusão, venda, joint venture, cessão, transferência ou outra disposição de toda ou qualquer parte do nosso negócio, ativos ou ações (inclusive em relação a qualquer falência ou processos semelhantes);
+- Com terceiros, na hipótese de qualquer reorganização, fusão, venda, joint venture, cessão, transferência ou outra disposição de toda ou qualquer parte do nosso negócio, ativos ou ações (inclusive em relação a qualquer falência ou processos semelhantes);
 - Para atender a solicitações de autoridades públicas e governamentais, bem como atender a exigências de órgãos regulatórios, processos judiciais ou quando a lei assim o exigir;
 - Para outras finalidades, com o seu consentimento específico e prévio.
 
 ### Transferência internacional de Dados Pessoais
 
-Devido à natureza global do nosso negócio, é possível que precisemos transferir seus Dados Pessoais para empresas localizadas em outros países, inclusive fora do Brasil, especialmente para servidores de homologação e produção, e prestadores de serviços de hospedagem e armazenamento de dados.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Devido à natureza global do nosso negócio, é possível que precisemos transferir seus Dados Pessoais para empresas localizadas em outros países, inclusive fora do Brasil, especialmente para servidores de homologação e produção, e prestadores de serviços de hospedagem e armazenamento de dados.
 
-Nestes casos, a IBM tomará as medidas necessárias para assegurar que as suas informações sejam protegidas de acordo com as Leis de Proteção de Dados e em conformidade com esta Política de Privacidade.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nestes casos, a StrikersAI tomará as medidas necessárias para assegurar que as suas informações sejam protegidas de acordo com as Leis de Proteção de Dados e em conformidade com esta Política de Privacidade.
 
+<!-- Informações sobre como o titular de dados pode solicitar e exercer os seus direitos -->
 ### Direitos dos titulares de dados
 
-Respeitamos os direitos de privacidade e proteção de dados e estamos empenhados em cumprir a legislação aplicável. Conforme previsto na LGPD, você tem o direito de:
+<!-- Orientações sobre como a empresa/organização atende aos direitos dos usuários -->
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Respeitamos os direitos de privacidade e proteção de dados e estamos empenhados em cumprir a legislação aplicável. Conforme previsto na LGPD, você tem o direito de:
 
 - Confirmar a existência de Tratamento de Dados Pessoais;
 - Acessar seus Dados Pessoais;
@@ -314,29 +331,35 @@ Respeitamos os direitos de privacidade e proteção de dados e estamos empenhado
 - Obter informações sobre a possibilidade de não fornecer o seu consentimento e sobre as consequências dessa negativa;
 - Revogar seu consentimento, quando o Tratamento de Dados Pessoais for baseado no consentimento, na forma da lei.
 
-Caso deseje exercer algum desses direitos, entre em contato com ibmidsupport@ibm.com. Responderemos a sua solicitação conforme exigido pela legislação aplicável.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Caso deseje exercer algum desses direitos, entre em contato conosco. Responderemos a sua solicitação conforme exigido pela legislação aplicável.
 
+<!-- Informações sobre medidas de segurança adotadas pela empresa -->
 ### Segurança de Dados Pessoais
 
-Implementamos medidas técnicas e organizacionais apropriadas para proteger os Dados Pessoais que coletamos e tratamos. As medidas que usamos são projetadas para fornecer um nível de segurança adequado ao risco de Tratamento de seus Dados Pessoais e incluem procedimentos e diretrizes para assegurar a proteção de seus dados, medidas tecnológicas para mitigar riscos cibernéticos, proteção contra acesso não autorizado, uso indevido e divulgação, bem como medidas de proteção contra perda, alteração ou destruição de Dados Pessoais.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Implementamos medidas técnicas e organizacionais apropriadas para proteger os Dados Pessoais que coletamos e tratamos. As medidas que usamos são projetadas para fornecer um nível de segurança adequado ao risco de Tratamento de seus Dados Pessoais e incluem procedimentos e diretrizes para assegurar a proteção de seus dados, medidas tecnológicas para mitigar riscos cibernéticos, proteção contra acesso não autorizado, uso indevido e divulgação, bem como medidas de proteção contra perda, alteração ou destruição de Dados Pessoais. Seus dados são armazenados em servidores em nuvem ("AWS, por exemplo"), os quais são geridos de acordo com as melhores práticas de segurança da informação. <!-- Onde os dados ficam armazenados; -->
 
+<!-- Qual o período de armazenamento dos dados (retenção) -->
 ### Retenção de Dados Pessoais
 
-Reteremos seus Dados Pessoais pelo período necessário para cumprir as finalidades para as quais foram coletados, conforme descrito nesta Política de Privacidade, a menos que um período de retenção mais longo seja exigido por lei.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Reteremos seus Dados Pessoais pelo período de no máximo 12 meses, cumprindo as finalidades para as quais foram coletados, conforme descrito nesta Política de Privacidade, a menos que um período de retenção mais longo seja exigido por lei.
 
+<!-- Uso de cookies e/ou tecnologias semelhantes -->
 ### Ferramentas de Coleta Automática de Dados
 
-Podemos usar cookies, web beacons, pixel tags, log files, objetos locais compartilhados (flash cookies), ferramentas de análise e outras tecnologias de coleta automática de dados para coletar, armazenar e analisar certas informações. Para saber mais sobre como usamos essas tecnologias e como você pode controlá-las, consulte nossa Política de Cookies.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Podemos usar cookies, web beacons, pixel tags, log files, objetos locais compartilhados (flash cookies), ferramentas de análise e outras tecnologias de coleta automática de dados para coletar, armazenar e analisar certas informações.
 
 ### Mudanças na Política de Privacidade
 
-Podemos alterar esta Política de Privacidade a qualquer momento. Quando o fizermos, publicaremos a Política de Privacidade atualizada na Loja e alteraremos a data da "Última atualização" no topo desta página. Recomendamos que você revise a Política de Privacidade periodicamente para se manter informado sobre como estamos protegendo seus dados.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Podemos alterar esta Política de Privacidade a qualquer momento. Quando o fizermos, publicaremos a Política de Privacidade atualizada na empresa e informaremos pelo meio de contato de preferência. Recomendamos que você revise a Política de Privacidade periodicamente para se manter informado sobre como estamos protegendo seus dados.
 
+<!-- Informações de contato do Data Protection Officer (DPO) ou encarregado de proteção de dados da organização. -->
 ### Contato
 
-Se você tiver qualquer dúvida sobre esta Política de Privacidade ou nossas práticas de privacidade, entre em contato conosco em ibmidsupport@ibm.com.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Se você tiver qualquer dúvida sobre esta Política de Privacidade ou nossas práticas de privacidade, entre em contato com nosso DPO (Data Protection Officer).<br>
+Linkedin do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fabiol/ 
+<br>(Acesso em: 13 ago. 2024).
 
-**Fico à disposição para quaisquer esclarecimentos adicionais e agradeço pela confiança na IBM.**
+**Estamos à disposição para quaisquer esclarecimentos adicionais e agradeço pela confiança na StrikersAI.**
 
 ### 4.2. Compreensão dos Dados
 
