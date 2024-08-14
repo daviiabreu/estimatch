@@ -46,6 +46,31 @@
 - **Visualização das previsões**: Construir um sistema de visualização interativo para apresentar as previsões de maneira clara e acessível, facilitando a compreensão e utilização das informações por parte dos espectadores e analistas.
 ### 2.1.1. Contexto da indústria
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A IBM, International Business Machines, é uma empresa que surgiu nos Estados Unidos com o empresário Charles Flint, e antes era chamada de CTR, ou Computing Tabulating Recording Company. Ela foi a fusão de duas outras empresas, uma que produzia máquinas de registro e outra de relógios, e seu primeiro produto foi uma balança. Isso ocorreu em 1911.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Alguns anos mais tarde, em 1917, a IBM (CTR na época) começou sua expansão para o mundo, e, curiosamente, a empresa que atua atualmente na área de informática esteve diretamente ligada ao início da informática no Brasil, visto que essa expansão que começou em 1917 teve o Brasil como primeiro “alvo”. O país recebeu sua primeira máquina mecânica automática de processamento de dados, a máquina de Hollerith (Hollerith Tabulating Machine), fornecida pela CTR[[1]](#6-referências).
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essa expansão, quase que prematura, da IBM para o mundo é um dos motivos pelos quais ela hoje é reconhecida como o principal player do mercado de informática, estando presente em mais de 150 países, além de possuir produtos em diversos segmentos dentro de tecnologia, como IA’s e softwares para empresas, nuvem híbrida, produtos de segurança da informação, e ainda na computação quântica e consultoria.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesse sentido, por possuir diversos produtos, a IBM também tem muitos concorrentes, que vão desde empresas multinacionais que estão entre as maiores do mundo, como Microsoft, AWS, Google Cloud, e Oracle, até pequenos concorrentes que suprem necessidades locais de consumidores, como a Resource IT Solutions, empresa brasileira de desenvolvimento de softwares empresariais.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para concorrer com as grandes empresas citadas acima, e também com empresas menores, a IBM possui um modelo de negócios abrangente e interconectado, integrando esses elementos para oferecer soluções completas aos clientes. Esse modelo será abordado e explicado abaixo.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Podemos citar, em relação às suas principais áreas de atuação, que são: AI and Data Analytics, Cloud Computing, e Consulting, que a IBM oferece diversas soluções de IA, destacando-se o IBM Watson, que abrange desde assistentes virtuais até análise preditiva, automação de processos e ferramentas de Business Intelligence (BI). Eles geram receita através de assinaturas e licenças.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Em relação à Cloud Computing, a IBM tem um forte foco em soluções de nuvem híbrida e multicloud, com o IBM Cloud. Isso inclui tanto IaaS quanto PaaS e também SaaS. A aquisição da Red Hat pela IBM em 2019[[2]](#6-referências), por exemplo, foi uma jogada estratégica para fortalecer sua oferta de soluções de nuvem híbrida. As receitas nessa área são geradas pela provisão de infraestrutura em nuvem, em que os clientes pagam pelo uso de capacidade computacional, armazenamento e outros recursos.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Finalizando a abordagem dos principais produtos e serviços da IBM, temos a consultoria, em que ela ajuda outras empresas a integrar e otimizar suas operações com tecnologia. A IBM Consulting é a divisão que lidera essas iniciativas e vem focando atualmente em IA, como sugeriu a revista Exame[[3]](#6-referências). Nesse serviço, a receita é interessante para a IBM, uma vez que ela não apenas implementa soluções, mas também continua a gerenciá-las e a fornecer suporte contínuo.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Assim, dispondo de uma grande quantidade de serviços, produtos e soluções, a IBM consegue atuar em uma grande parte do mercado, oferecendo soluções tecnológicas para seus clientes, que são os mais diversos, visto que estão dentro de várias indústrias, desde saúde, finanças, manufatura, varejo, e governo.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Em relação ao futuro da empresa, a IBM publicou, em 2022, um texto sobre as tendências que acredita que se consolidarão nos próximos anos[[4]](#6-referências). Nele, pode-se entender que a IBM está investindo tanto em tecnologias já consolidadas no mercado quanto em novas e mais arriscadas áreas, como é o caso da computação quântica[[5]](#6-referências). Para isso, ela tem aplicado cada vez mais recursos na contratação e capacitação de colaboradores qualificados e espera que, desta ação, sejam cultivados frutos, como inovações em geral nas áreas em que atua e uma maior conexão entre as empresas de seu ecossistema, o que é muito positivo para o futuro da marca.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Por fim, ela também tem investido em aumentar a confiabilidade em relação à cibersegurança, área que, após o caso da CrowdStrike[[6]](#6-referências), empresa norte-americana de cibersegurança, no primeiro semestre deste ano, ficou ainda mais no radar do público em geral, e a sustentabilidade, que tem ganhado maior influência nas decisões de consumo de produtos do público, como aponta a pesquisa Future Consumer Index[[7]](#6-referências).
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Podemos concluir, então, que a IBM é uma empresa bastante completa em relação aos serviços que oferece, tem uma gama e diversidade de concorrentes e apresenta planos futuros condizentes com a própria marca e tendências de mercado, validadas por acontecimentos e estudos recentes, como foi demonstrado acima.
+
+
 ### 2.1.2. Cinco Forças de Porter
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As cinco forças de Porter, elaboradas por Michael Porter, permitem a compreensão da competição em uma indústria ou setor. Elas incluem o poder de barganha dos fornecedores e compradores, a rivalidade entre concorrentes existentes, a ameaça de novos entrantes e a ameaça de produtos ou serviços substitutos. Essa análise é essencial para empresas identificarem oportunidades e ameaças, capacitando-as a desenvolver estratégias que as mantenham competitivas no mercado. A figura 1 situa as 5 forças de Porter da IBM.
@@ -456,13 +481,20 @@ Remova este bloco ao final
 ```
 
 ## <a name="c6"></a>6. Referências
-```
-Incluir as principais referências de seu projeto, para que seu 
-parceiro possa consultar caso ele se interessar em aprofundar.
-Não se esqueça de formatar as referências conforme a ABNT.
 
-Remova este bloco ao final
-```
+[1] Linha do Tempo 2. Disponível em: <https://museu-informatica.com.br/linhatempo.php>. Acesso em: 14 ago. 2024.
+
+[2] IBM Completes Acquisition of Red Hat. Disponível em: <https://www.ibm.com/investor/news/ibm-completes-acquisition-of-red-hat#:~:text=On%20July%209%2C%202019%2C%20IBM>. Acesso em: 14 ago. 2024.
+
+[3] LOPES, A. IBM Consulting troca gerente geral para renovar foco em projetos de inteligência artificial. Disponível em: <https://exame.com/tecnologia/ibm-consulting-troca-gerente-geral-para-renovar-foco-em-projetos-de-inteligencia-artificial/>. Acesso em: 14 ago. 2024.
+
+[4] IBM apresenta 5 tendências que vão transformar os negócios no Brasil e na América Latina - IBM Comunica. Disponível em: <https://www.ibm.com/blogs/ibm-comunica/ibm-apresenta-5-tendencias-que-vao-transformar-os-negocios-no-brasil-e-na-america-latina/>. Acesso em: 14 ago. 2024.
+
+[5] IBM oferece a primeira certificação quântica da indústria para desenvolvedores. Disponível em: <https://www.ibm.com/blogs/ibm-comunica/certificacao-quantica/>.
+
+[6] CrowdStrike e Microsoft: entenda a interrupção cibernética que deu “tela azul” em vários países. Disponível em: <https://g1.globo.com/mundo/noticia/2024/07/19/crowdstrike-falcon-microsoft-apagao-mundo.ghtml>.
+
+[7] Preocupação dos brasileiros com o planeta afeta consumo e 73% estão mudando para opções sustentáveis. Disponível em: <https://exame.com/esg/preocupacao-dos-brasileiros-com-o-planeta-afeta-consumo-e-73-estao-mudando-para-opcoes-sustentaveis/>.
 
 ## <a name="attachments"></a>Anexos
 ```
