@@ -52,7 +52,7 @@
 
 <div align="center">
   <p> <b>Figura 1</b> - 5 Forças de Porter</p>
-<img src="../documents/images_docs/5forcas.png" alt="Cinco Forças de Porter">
+<img src="../assets/negocios/5forcas.png" alt="Cinco Forças de Porter">
  <p><b>Fonte:</b> Material elaborado pelos autores (2024)</p>
 </div>
 
