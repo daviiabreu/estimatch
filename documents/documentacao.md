@@ -145,27 +145,31 @@ Remova este bloco ao final
 
 #### 4.1.3. Planejamento Geral da Solução
 
-**4.1.3.1 Qual é o problema a ser resolvido?**
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ao longo dessa seção será abordado o planejamento de forma geral da solução, passando pelo problema, motivo pelo qual a este projeto será desenvolvida, até o critério de sucesso para metrificar que o problema foi solucionado com tal ferramenta. Essas informações dão um norte geral à você, leitor, que quer saber de forma resumida sobre o EstiMatch.
+
+##### 4.1.3.1 Qual é o problema a ser resolvido?
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Atualmente, apesar de existirem diversas ferramentas no mercado que calculam probabilidades relacionadas ao futebol, nenhuma delas está ligada diretamente ao público do esporte de forma acessível e direta. Nesse caso, no futebol, faltam dados que sejam coletados, analisados e, especialmente, transmitidos aos espectadores de forma a agregar à sua experiência com o esporte, fornecendo referências como, por exemplo: “Qual time tem mais chances de marcar o primeiro gol?” ou então, “Em qual etapa do jogo é mais provável que o primeiro gol seja marcado?”, que podem agregar para diversos públicos, desde a transmissão de TV, espectadores, atletas, treinadores, até mesmo olheiros, que adorariam ter essas informações, já que, como dizia o CEO do LinkedIn, Jeff Weiner: “Data really powers everything that we do”. Além disso, será aproveitada a oportunidade de utilizar o camarote do parceiro no Allianz Park para mostrar esses dados durante partidas em que o espaço estiver sendo ocupado por possíveis decisores e equipes de empresas que estejam em processo de negociação com a IBM para estimular a negociação.
 
-**4.1.3.2. Qual é a solução proposta (visão de negócios)?**
+##### 4.1.3.2. Qual é a solução proposta (visão de negócios)?
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sendo assim, visando atingir especialmente os torcedores fanáticos pelo futebol e os visitantes do camarote da IBM no Allianz Park com essas informações, a proposta foi desenvolver uma solução que, a partir de modelos preditivos que utilizem técnicas de aprendizado supervisionado e inteligência artificial, consiga prever informações relevantes, como as mencionadas no parágrafo anterior, com base em dados estatísticos passados dos campeonatos analisados, com visualização facilitada e exibida de maneira criativa para gerar essa atração dos públicos visados com o projeto.
 
-**4.1.3.3. Como a solução proposta deverá ser utilizada?**
+##### 4.1.3.3. Como a solução proposta deverá ser utilizada?
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Esses dados poderão ser utilizados para diversos fins, desde medições de desempenho para uma substituição na partida até para torcedores definirem as apostas que vão fazer nos jogos, já que essa solução será disponibilizada ao público, e eles podem fazer o uso que quiserem. No entanto, como principais usos podemos citar: maior envolvimento dos torcedores em estádios de futebol, incentivo para que prováveis empresas que decidam fechar negócio com a IBM, entre outros.
 
-**4.1.3.4. Quais são os benefícios trazidos pela solução proposta?**
+##### 4.1.3.4. Quais são os benefícios trazidos pela solução proposta?
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, a solução proposta trará inúmeros benefícios, tais como um aumento no engajamento e na experiência dos torcedores durante as partidas, a melhoria na qualidade das análises esportivas, e a otimização do desempenho dos jogadores com base em dados concretos, e o aumento da taxa de vendas da IBM. Esses benefícios não só melhoram a experiência geral do futebol, mas também aumentam o valor comercial do esporte ao atrair mais investimentos e patrocinadores interessados em tecnologias inovadoras no esporte, como foi o caso do surgimento do VAR, que foi utilizado no Brasil pela primeira vez no Campeonato Pernambucano, em 2018[[15]](#6-referências).
 
-**4.1.3.5. Qual será o critério de sucesso e qual medida será utilizada para avaliar?**
+##### 4.1.3.5. Qual será o critério de sucesso e qual medida será utilizada para avaliar?
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Por fim, com relação ao critério de sucesso do projeto, como ainda não temos uma abordagem certa de como isso será desenvolvido, também não podemos afirmar com certeza qual métrica será utilizada, visto que não existe uma métrica padrão, já que podem ser analisados diversos dados para diferentes intuitos em uma partida de futebol. Sendo assim, de forma mais generalista, o que será considerado é a metodologia que estará por trás das variáveis usadas, levando em conta o modelo de negócio que definimos para o projeto, e como o modelo se traduz nesse modelo adotado. 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Entretanto, para não deixar tão em aberto, será adotado, por enquanto, que o critério de sucesso será a capacidade do modelo em realizar previsões consistentes em diferentes cenários, e o quanto ele consegue generalizar e ser específico nessas previsões. Somente assim o objetivo do projeto será atingido.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Concluindo, o EstiMatch entra em campo como uma resposta inovadora à carência de ferramentas preditivas acessíveis e integradas diretamente ao público do futebol. Combinando técnicas avançadas de aprendizado supervisionado e inteligência artificial, a solução visa melhorar a experiência dos torcedores durante os campeonatos e, ainda, auxiliar a IBM em negociações, visto a oportunidade existente com o camarote do Allianz Park. A reverberação (sucesso) desse gol será medido pela capacidade de realizar previsões consistentes e aplicáveis em diversos cenários nas partidas, resultado que, caso alcançado, pode mudar a forma como o futebol é assistido, contribuindo, assim, para o esporte.
 
 
 #### 4.1.4. Value Proposition Canvas
@@ -225,12 +229,41 @@ Remova este bloco ao final
 
 
 #### 4.1.6. Personas
-```
-Posicione aqui suas Personas (indique se são personas que utilizam o 
-modelo e/ou se são afetadas pelo modelo).
 
-Remova este bloco ao final
-```
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; As personas são representações fictícias de usuários ideais baseadas em pesquisas, fundamentais para guiar estratégias no desenvolvimento de um produto. Elas permitem que empresas e equipes compreendam profundamente as necessidades, comportamentos e objetivos de seus clientes, facilitando a criação de experiências mais personalizadas e eficazes. Ao alinhar produtos e serviços à produção das personas, as organizações podem melhorar a conformidade do projeto com as expectativas do cliente, tornando-se mais próximas de um mercado cada vez mais orientado pelo consumidor.
+
+<div align="center">
+  <sub>Figura X - Persona 1 (Rafael Silva)</sub>
+<img src="../assets/negocios/personas/persona1.png" alt="Persona 1 (Rafael Silva)">
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+<div align="center">
+  <sub>Figura X - Persona 2 (Ryan Ramos)</sub>
+<img src="../assets/negocios/personas/persona2.png" alt="Persona 2 (Ryan Ramos)">
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+<div align="center">
+  <sub>Figura X - Persona 3 (Ricardo Lenz)</sub>
+<img src="../assets/negocios/personas/persona3.png" alt="Persona 3 (Ricarod Lenz)">
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Sendo assim, a partir das personas é possível “prever” as experiências e comportamentos dos usuários, de maneira que foi produzido três personas, tal qual todas possuem seus propósitos e dores. Nessa perspectiva, é viável perceber que tais representações fazem uma tangente com o desenvolvimento do projeto e  cada uma conecta suas necessidades com as tecnologias que serão apresentadas dessa forma:
+
+- Rafael Silva
+Rafael como um fã e acompanhador de futebol, representa o utilizador do modelo que usaria suas previsões e estatísticas para conseguir melhor eficiência em seus palpites.
+
+- Ryan Ramos
+Ryan, como um Analista de Desempenho, seria um usuário ávido da previsão e avaliação de dados da ferramenta. Nesse sentido, potencializaria a eficiência do seu trabalho, pois aumentaria o número de informações e conhecimento sobre os atletas e dados sobre sua área de trabalho.
+
+- Ricardo Lenz 
+Formado em Engenharia Agronômica, Ricardo usaria o modelo preditivo para integrar com seu atual negócio agropecuário, prevendo possíveis pragas e falhas em equipamentos.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Portanto, a utilização das personas aumenta a proximidade do serviço com seus usuários, fazendo com que a tecnologia desenvolvida alcance uma maior eficácia na tomada de decisões e na personalização da experiência do usuário.
+
+
 
 #### 4.1.7. Jornadas do Usuário
 ```
