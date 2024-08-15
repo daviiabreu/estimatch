@@ -229,12 +229,41 @@ Remova este bloco ao final
 
 
 #### 4.1.6. Personas
-```
-Posicione aqui suas Personas (indique se são personas que utilizam o 
-modelo e/ou se são afetadas pelo modelo).
 
-Remova este bloco ao final
-```
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; As personas são representações fictícias de usuários ideais baseadas em pesquisas, fundamentais para guiar estratégias no desenvolvimento de um produto. Elas permitem que empresas e equipes compreendam profundamente as necessidades, comportamentos e objetivos de seus clientes, facilitando a criação de experiências mais personalizadas e eficazes. Ao alinhar produtos e serviços à produção das personas, as organizações podem melhorar a conformidade do projeto com as expectativas do cliente, tornando-se mais próximas de um mercado cada vez mais orientado pelo consumidor.
+
+<div align="center">
+  <sub>Figura X - Persona 1 (Rafael Silva)</sub>
+<img src="../assets/negocios/personas/persona1.png" alt="Persona 1 (Rafael Silva)">
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+<div align="center">
+  <sub>Figura X - Persona 2 (Ryan Ramos)</sub>
+<img src="../assets/negocios/personas/persona2.png" alt="Persona 2 (Ryan Ramos)">
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+<div align="center">
+  <sub>Figura X - Persona 3 (Ricardo Lenz)</sub>
+<img src="../assets/negocios/personas/persona3.png" alt="Persona 3 (Ricarod Lenz)">
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Sendo assim, a partir das personas é possível “prever” as experiências e comportamentos dos usuários, de maneira que foi produzido três personas, tal qual todas possuem seus propósitos e dores. Nessa perspectiva, é viável perceber que tais representações fazem uma tangente com o desenvolvimento do projeto e  cada uma conecta suas necessidades com as tecnologias que serão apresentadas dessa forma:
+
+- Rafael Silva
+Rafael como um fã e acompanhador de futebol, representa o utilizador do modelo que usaria suas previsões e estatísticas para conseguir melhor eficiência em seus palpites.
+
+- Ryan Ramos
+Ryan, como um Analista de Desempenho, seria um usuário ávido da previsão e avaliação de dados da ferramenta. Nesse sentido, potencializaria a eficiência do seu trabalho, pois aumentaria o número de informações e conhecimento sobre os atletas e dados sobre sua área de trabalho.
+
+- Ricardo Lenz 
+Formado em Engenharia Agronômica, Ricardo usaria o modelo preditivo para integrar com seu atual negócio agropecuário, prevendo possíveis pragas e falhas em equipamentos.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Portanto, a utilização das personas aumenta a proximidade do serviço com seus usuários, fazendo com que a tecnologia desenvolvida alcance uma maior eficácia na tomada de decisões e na personalização da experiência do usuário.
+
+
 
 #### 4.1.7. Jornadas do Usuário
 ```
