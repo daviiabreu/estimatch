@@ -331,9 +331,9 @@ Remova este bloco ao final
 #### 4.1.8 Política de Privacidade
 **Última atualização: Agosto de 2024.**
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A Política de Privacidade é um documento que descreve como uma empresa coleta, usa, compartilha e protege as informações pessoais dos usuários[[8]](#6-referências). Sendo importante para garantir transparência nas práticas de tratamento dos dados, auxiliando as pessoas a entenderem como suas informações serão utilizadas e quais direitos possuem em relação a esses dados. A Política abrange amplamente sobre assuntos como, quais tipos de dados são coletados, as finalidades dessa coleta, com quem essas informações podem ser compartilhados e as medidas de segurança adotadas para protegê-los.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A Política de Privacidade é um documento que descreve como uma empresa coleta, usa, compartilha e protege as informações pessoais dos usuários[[15]](#6-referências). Sendo importante para garantir transparência nas práticas de tratamento dos dados, auxiliando as pessoas a entenderem como suas informações serão utilizadas e quais direitos possuem em relação a esses dados. A Política abrange amplamente sobre assuntos como, quais tipos de dados são coletados, as finalidades dessa coleta, com quem essas informações podem ser compartilhados e as medidas de segurança adotadas para protegê-los.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este documento é valioso ao usuário, por estabelecer confiança entre a companhia e seus clientes, demonstrando o compromisso da empresa com a privacidade e a proteção das informações pessoais. Ela também detalha os direitos dos indivíduos sobre seus dados, como o acesso, correção e a exclusão deles, além de explicar como a organização atende às exigências legais em relação à proteção de dados[[9]](#6-referências).
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este documento é valioso ao usuário, por estabelecer confiança entre a companhia e seus clientes, demonstrando o compromisso da empresa com a privacidade e a proteção das informações pessoais. Ela também detalha os direitos dos indivíduos sobre seus dados, como o acesso, correção e a exclusão deles, além de explicar como a organização atende às exigências legais em relação à proteção de dados[[16]](#6-referências).
 
 <br>
 
@@ -609,9 +609,9 @@ Remova este bloco ao final
 
 [14] NOGUEIRA, P. VAR estreou no Brasil há 6 anos: veja em qual jogo foi e a 1a polêmica. Disponível em: <https://gizmodo.uol.com.br/var-estreou-no-brasil-ha-6-anos-veja-em-qual-jogo-foi-e-a-1a-polemica/>. Acesso em: 14 ago. 2024.
 
-[8] Lei Geral de Proteção de Dados Pessoais (LGPD), LEI Nº 13.709, DE 14 DE AGOSTO DE 2018. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm>. Acesso em: 15 ago. 2024.
+[15] Lei Geral de Proteção de Dados Pessoais (LGPD), LEI Nº 13.709, DE 14 DE AGOSTO DE 2018. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm>. Acesso em: 15 ago. 2024.
 
-[9] LGPD: 13 conceitos básicos para começar a entender. Disponível em: <https://institutolegado.org/blog/lgpd-13-conceitos-basicos-para-comecar-a-entender/?gad_source=1&gclid=Cj0KCQjwq_G1BhCSARIsACc7NxqYlWyJx62AVPXQGt7EtpAkqxGrWZiQGooHsws1PukPo-k3KdeiE1oaAuflEALw_wcB>. Acesso em: 15 ago. 2024.
+[16] LGPD: 13 conceitos básicos para começar a entender. Disponível em: <https://institutolegado.org/blog/lgpd-13-conceitos-basicos-para-comecar-a-entender/?gad_source=1&gclid=Cj0KCQjwq_G1BhCSARIsACc7NxqYlWyJx62AVPXQGt7EtpAkqxGrWZiQGooHsws1PukPo-k3KdeiE1oaAuflEALw_wcB>. Acesso em: 15 ago. 2024.
 
 ## <a name="attachments"></a>Anexos
 ```
