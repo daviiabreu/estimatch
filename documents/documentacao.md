@@ -234,7 +234,7 @@ Remova este bloco ao final
 
 <div align="center">
   <sub>Figura X - Persona 1 (Rafael Silva)</sub>
-<img src="../assets/negocios/personas/persona1.png" alt="Persona 1 (Rafael Silva)">
+<img src="../assets/negocios/personas/rafael.png" alt="Persona 1 (Rafael Silva)">
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
@@ -246,7 +246,7 @@ Remova este bloco ao final
 
 <div align="center">
   <sub>Figura X - Persona 3 (Ricardo Lenz)</sub>
-<img src="../assets/negocios/personas/persona3.png" alt="Persona 3 (Ricarod Lenz)">
+<img src="../assets/negocios/personas/ricardo.png" alt="Persona 3 (Ricarod Lenz)">
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
