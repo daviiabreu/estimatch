@@ -590,21 +590,20 @@ Remova este bloco ao final
 
 [7] Preocupação dos brasileiros com o planeta afeta consumo e 73% estão mudando para opções sustentáveis. Disponível em: <https://exame.com/esg/preocupacao-dos-brasileiros-com-o-planeta-afeta-consumo-e-73-estao-mudando-para-opcoes-sustentaveis/>. Acesso em: 14 ago. 2024.
 
-[8] 
+[8]https://www.geospatialworld.net/prime/case-study/location-and-business-intelligence/how-location-technology-helps-real-madrid-improve-team-performance-2/
 
-[9]
 
-[10]
+[9]https://dcf.fm/pt/products/ibm-porters-five-forces-analysis
 
-[11]
+[10]https://www.cnnbrasil.com.br/tecnologia/pandemia-impacta-producao-de-microchips-e-faz-preco-de-eletroeletronico-subir/
 
-[12]
+[11]https://www.cnnbrasil.com.br/tecnologia/receita-da-ibm-cai-5-4-no-2-trimestre-mas-servicos-de-nuvem-crescem-30/
 
-[13]
+[12]https://www.datacenterdynamics.com/br/not%C3%ADcias/google-espera-gastar-12-bilhoes-de-dolares-por-trimestre-em-infraestrutura-tecnica/#:~:text=A%20empresa%20matriz%20do%20Google,(49%20bilh%C3%B5es%20de%20reais).
 
-[14]
+[13]https://www.datacenterdynamics.com/br/not%C3%ADcias/receita-da-microsoft-cloud-supera-318-bilhoes-de-dolares-no-trimestre/
 
-[15] NOGUEIRA, P. VAR estreou no Brasil há 6 anos: veja em qual jogo foi e a 1a polêmica. Disponível em: <https://gizmodo.uol.com.br/var-estreou-no-brasil-ha-6-anos-veja-em-qual-jogo-foi-e-a-1a-polemica/>. Acesso em: 14 ago. 2024.
+[14] NOGUEIRA, P. VAR estreou no Brasil há 6 anos: veja em qual jogo foi e a 1a polêmica. Disponível em: <https://gizmodo.uol.com.br/var-estreou-no-brasil-ha-6-anos-veja-em-qual-jogo-foi-e-a-1a-polemica/>. Acesso em: 14 ago. 2024.
 
 ## <a name="attachments"></a>Anexos
 ```
