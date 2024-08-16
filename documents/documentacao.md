@@ -358,7 +358,7 @@ Remova este bloco ao final
 
 <br>
 
-**IBM BRASIL-INDÚSTRIA E SERVIÇOS DE INFORMÁTICA LTDA.** -->
+**IBM BRASIL-INDÚSTRIA E SERVIÇOS DE INFORMÁTICA LTDA.**
 
 <!-- Informações gerais sobre a empresa/organização -->
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A IBM BRASIL-INDÚSTRIA E SERVIÇOS DE INFORMÁTICA LTDA., pessoa jurídica de direito privado, com sede na Av. Paulista, 726 - 17º andar, conjunto 1707d - Bela Vista - São Paulo, Brasil, 01310-910, inscrita no CNPJ/MF sob o nº 33.372.251/0001-03, zela pela segurança e proteção de dados de todos os seus clientes, parceiros, fornecedores e usuários do site ibm.com/br-pt e qualquer outro site e/ou aplicativo operado pela empresa.
@@ -496,7 +496,7 @@ Na navegação geral na empresa, nós poderemos coletar:
 ### Contato
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Se você tiver qualquer dúvida sobre esta Política de Privacidade ou nossas práticas de privacidade, entre em contato com nosso DPO (Data Protection Officer).<br>
-Linkedin do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fabiol/ 
+LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fabiol/ 
 <br>(Acesso em: 13 ago. 2024).
 
 **Estamos à disposição para quaisquer esclarecimentos adicionais e agradeço pela confiança na StrikersAI.**
