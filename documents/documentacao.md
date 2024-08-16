@@ -208,12 +208,63 @@ Remova este bloco ao final
 
 
 #### 4.1.4. Value Proposition Canvas
-```
-Posicione aqui seu canvas.
 
-Remova este bloco ao final
-```
 
+O Canvas de Proposta de Valor, é essencial para análise do por que nosso produto é relevante para o consumidor. Ele nos permite identificar e compreender os desafios enfrentados pelos clientes e como criar uma solução que atendada às suas necessidades. Para isso, utilizamos essa ferramenta para examinar as dores do nosso público-alvo, resultando em uma solução que abordará os seus principais problemas. Na imagem a seguir está uma representação do nosso Canvas e após ela terá uma explicação sobre cada tópico representado no templete.
+
+
+<div align="center">
+  <sub>Figura x - Templete do Canvas de Proposta de Valor  </sub>
+<img src="../assets/negocios/canvas.png" alt="canvas">
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+1. Tarefas do Cliente: <br>
+   Aqui, descrevemos as principais atividades ou tarefas que os clientes precisam realizar relacionadas ao problema que estão enfrentando. Isso nos ajuda a entender melhor as necessidades dos clientes e como nosso produto pode ajudá-los.<br>
+Aqui estão as tarefas do Cliente:
+- **Envolver espectadores com a narração:** As transmissões têm como objetivo envolver os espectadores com a narração porque isso cria uma experiência mais imersiva e emocionante, fazendo com que o público se sinta parte do evento. Uma narração envolvente mantém a atenção dos espectadores, aumenta sua conexão com o conteúdo e os ajuda a compreender melhor o que está acontecendo. Isso não apenas melhora a satisfação dos espectadores, mas também os incentiva a continuar assistindo e a retornar para futuras transmissões garantindo uma audiência mais engajada. <br>
+- **Análise de dados dos jogadores:** Os analistas do time precisam analisar dados para prever o rendimento dos jogadores, utilizando essa análise para identificar padrões de desempenho e antecipar como os atletas podem se comportar em jogos futuros. No entanto, o grande volume de dados pode levar a análises inconsistentes. Ao considerar dados históricos, como estatísticas de jogos anteriores, condições físicas e outros fatores relevantes, os analistas fornecem informações para a equipe técnica. Essas previsões auxiliam na tomada de decisões, como ajustar táticas, planejar treinos específicos e determinar a melhor forma de escalar o time, visando maximizar o desempenho individual e coletivo em partidas futuras.
+- **Demonstração de tecnologias IBM:** O funcionário da IBM que leva seu cliente ao camarote do Allianz Parque para assistir aos jogos do Palmeiras comenta sobre as tecnologias da empresa, destacando o uso de inteligência artificial. No entanto, ele não apresenta algo físico e funcional para o cliente.
+- **Previsões de apostas esportivas:** O fã de futebol utiliza dados passados fornecidos por um aplicativo para tentar acertar os resultados de apostas esportivas. Ele analisa estatísticas, desempenhos anteriores dos times e outras informações relevantes na esperança de fazer previsões precisas. No entanto, mesmo com esses dados, ele raramente consegue uma boa margem de acerto.<br><br>
+
+2. Dores do Cliente:<br>
+ Aqui, representamos as frustações que o cliente enfrenta ao tentar realizar suas tarefa. Identificar essas dores é crucial para desenvolver soluções eficazes que atendam às necessidades dos clientes.<br>
+Aqui estão as dores do cliente:<br>
+- **Falta de Previsões e Estatísticas Precisas:** Os fãs de esportes enfrentam dificuldades para prever resultados e melhorar sua experiência durante as partidas ou obter sucesso em suas apostas devido à falta de acesso a dados completos e previsões detalhadas.
+- **Desengajamento Durante as Transmissões:** Transmissões esportivas muitas vezes não conseguem manter o público engajado, resultando em uma experiência menos emocionante, devido à falta de análises e previsões dos jogos.
+- **Falta de Demonstrações Funcionais:** A IBM não consegue impressionar seus clientes quando não apresentam demonstrações físicas e funcionais de suas tecnologias, por exemplo, sua capacidade em conseguir utilizar a inteligência artificial para realizar previsões.
+- **Análises Inconsistentes:** O excesso de dados, combinado com a falta de ferramentas eficientes para que treinadores e analistas dos times realizem suas avaliações, podem resultar em previsões imprecisas, prejudicando o desempenho da equipe.<br><br>
+
+3. Ganhos do Cliente:<br>
+Aqui destacamos os benefícios ou ganhos que os clientes desejam alcançar ao resolver seus problemas. Esses ganhos podem ser funcionais, emocionais ou sociais e ajudam a direcionar o desenvolvimento do produto para atender às expectativas dos clientes.<br>
+Aqui estão os ganhos dos Clientes:
+- **Melhor Qualidade na Narração e Análise:** Informações precisas ajudam a melhorar a narração e a análise dos jogos, criando uma experiência mais informativa para o público. Assim, os narradores podem oferecer comentários mais profundos e contextualizados, explicando estratégias e possíveis resultados com maior clareza. 
+- **Engajamento Aumentado Durante as Partidas:** Transmissões mais envolventes e dados anteriores aumentam o engajamento do público. Com isso, os fãs se sentem mais conectados aos jogos e entendem melhor o que está acontecendo na partida. Isso torna a experiência mais emocionante e mantém o público mais atento e interessado ao longo da transmissão.
+- **Demonstrações eficazes:** O funcionário da IBM pode levar seu cliente ao jogo do Palmeiras, comentar sobre as tecnologias da empresa, destacando o uso de inteligência artificial, e apresentar algo físico e funcional para o cliente, pois apresentações práticas das tecnologias aumentam a confiança e o interesse dos clientes nas soluções oferecidas. Por isso, quando os clientes veem as soluções em ação, conseguem visualizar como elas atenderão às suas necessidades, o que intensifica a confiança e o interesse.
+- **Decisões Informadas e Precisas:** Análises de dados confiáveis permitem aos analistas e treinadores fazer previsões mais precisas e tomar decisões mais informadas para o planejamento das partidas e do time. Isso resulta em melhores desempenhos, com uma identificação mais clara de oportunidades e riscos.<br><br>
+
+4. Produto e Serviço:<br>
+Aqui descrevemos o produto em si e como ele se encaixa nas necessidades, desejos e expectativas dos clientes. Esta seção oferece uma visão geral do que está sendo oferecido e como ele aborda as tarefas, dores, ganhos, criadores de ganho e avaliador.<br>
+Aqui estão o produtos:<br>
+- **Inteligência artificial de previsão de resultados:** Uma IA que oferece previsões de resultados com base na análise de dados antes dos jogos, acessível a analistas, narradores, fãs de futebol e clientes da IBM. Isso melhora a experiência dos torcedores, permite planejamentos mais precisos para as equipes e aumenta a eficiência nas apostas esportivas.
+- **Ferramenta de Demonstração de IA:** Uma solução tecnológica que permite a IBM realizar demonstrações funcionais e interativas de suas tecnologias, especialmente em jogos de futebol.<br><br>
+  
+5. Aliviadores de Dores:<br>
+Aqui listamos como o produto vai solucionar as dores do cliente diretamente. Esses aliviadores são os recursos que eliminam ou reduzem os problemas enfrentados pelo cliente, tornando a oferta mais atraente e valiosa.<br>
+Aqui estão os avaliadores de Dores:<br>
+- **Redução de Erros nas Transmissões:** Acesso a informações precisas durante os jogos diminui a probabilidade de erros na narração e na análise. Assim, garantindo que as informações transmitidas ao público sejam exatas, melhorando a qualidade e a credibilidade da transmissão.
+- **Confiança Aumentada para Narradores:** Com dados confiáveis, os narradores podem se sentir mais seguros ao discutir estatísticas durante as transmissões, reduzindo a chance de cometer erros. Isso se reflete em uma narração mais fluida e informativa, melhorando a qualidade geral da transmissão.
+- **Demonstração Interativa:** A IA proporciona visibilidade prática ao exibir as tecnologias da IBM em ação, aumentando a confiança dos clientes ao mostrar aplicações reais e funcionais. Ela permite interação direta com as soluções em um ambiente ao vivo, abordando a falta de demonstrações físicas e proporcionando uma experiência prática que supera a ausência de provas tangíveis.<br><br>
+
+6. Criadores de Ganhos:<br>
+Por fim, essa seção descreve como o produto oferece valor aos clientes, criando benefícios ou ganhos desejados. São os elementos que tornam a proposta de valor única e atraente em comparação com outras soluções disponíveis no mercado.<br>
+Aqui estão os criadores de ganhos:<br>
+- **Qualidade Superior na Narração:** A solução melhora a qualidade da narração esportiva, tornando as transmissões mais informativas e envolventes. Isso enriquece a transmissão, tornando-a mais informativa e envolvente para o público, que passa a entender melhor e participar mais dos jogos.
+- **Engajamento do público:** Ferramentas interativas e previsões específicas aumentam o engajamento do público durante os jogos. Fazendo com que os torcedores se sintam mais envolvidos e conectados aos jogos, tornando a experiência mais dinâmica e envolvente.
+- **Demonstração prática:** A ferramenta oferece uma experiência imersiva e interativa, melhorando o entendimento e o interesse nas tecnologias da IBM. Ao demonstrar claramente os benefícios e aplicações das soluções, ela evidencia o valor da tecnologia, aumentando o engajamento dos clientes e promovendo uma conexão mais forte com a marca e suas inovações.
+<br>
+
+Com essa profunda análise percebemos que nossa solução responde diretamente às principais necessidades dos narradores esportivos, cuja maior dificuldade é a falta de estatísticas dos jogos e o desafio de manter o público engajado. Com isso, fica claro que nossa ferramenta será essencial para elevar a qualidade das transmissões ao vivo, tornando-as mais informativas e envolventes, e assim oferecendo uma vantagem no mercado de narrações esportivas.
 #### 4.1.5. Matriz de Riscos
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A Matriz de Risco é uma ferramenta essencial para a gestão de projetos, ajudando equipes e gestores a identificar, analisar e mitigar potenciais riscos que podem impactá-los. O objetivo principal é antecipar e reduzir a probabilidade e o impacto de eventos adversos, garantindo que o projeto avance de forma eficiente e dentro dos parâmetros estabelecidos.
 
