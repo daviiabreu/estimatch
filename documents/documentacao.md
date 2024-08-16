@@ -22,11 +22,11 @@
 
 ## <a name="c1"></a>1. Introdução
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este documento apresenta o modelo preditivo desenvolvido pelo grupo StrikersAI em parceria com a International Business Machines Corporation (IBM). O projeto tem como objetivo criar previsões e análises detalhadas para o futebol brasileiro durante as partidas, proporcionando estatísticas sobre os jogos e enriquecendo a experiência dos espectadores.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este documento apresenta o modelo preditivo desenvolvido pelo grupo StrikersAI em parceria com a International Business Machines Corporation (IBM). O projeto tem como objetivo criar previsões e análises para o futebol brasileiro durante as partidas, proporcionando estatísticas sobre os jogos e melhorando a experiência dos espectadores.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sobre o parceiro, a IBM é uma empresa de atuação global, com sede nos Estados Unidos, e líder nos setores de nuvem híbrida, inteligência artificial e consultoria especializada. Operando em mais de 175 países e auxiliando seus clientes a otimizar processos de negócios, reduzir custos e obter uma vantagem competitiva em suas indústrias. A empresa se destaca por integrar soluções tecnológicas completas com profundo conhecimento de negócios, oferecendo serviços personalizados e de alto valor agregado para uma ampla gama de setores industriais.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sobre o parceiro, a IBM é uma empresa de atuação global, com sede nos Estados Unidos, e líder nos setores de nuvem híbrida, inteligência artificial e consultoria especializada. Operando em mais de 175 países e auxiliando seus clientes a otimizar processos de negócios, reduzir custos e obter uma vantagem competitiva em suas indústrias. A empresa se destaca por integrar soluções tecnológicas com conhecimento de negócios, oferecendo serviços personalizados e de valor agregado para uma ampla gama de setores industriais.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No contexto do projeto, o problema apresentado pelo parceiro é a carência de informações estratégicas e previsões precisas durante os jogos, o que limita a experiência dos espectadores e a capacidade de análise. A falta de dados, como as chances de vitória, previsões sobre quem marcará o primeiro gol e projeções do placar final, prejudica a experiência dos telespectadores e impede a obtenção de informações valiosas para todos os envolvidos no evento. No decorrer deste documento, será apresentado de forma detalhada o problema, os objetivos, a solução e as etapas de desenvolvimento do projeto.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No contexto do projeto, o problema apresentado pelo parceiro é a carência de informações estratégicas e previsões precisas durante os jogos, o que limita a experiência dos espectadores e a capacidade de análise. A falta de dados, como as chances de vitória, previsões sobre quem marcará o primeiro gol e projeções do placar final, prejudica a experiência dos telespectadores e impede a obtenção de informações para todos os envolvidos no evento. No decorrer deste documento, será apresentado o problema, os objetivos, a solução e as etapas de desenvolvimento do projeto.
 
 ## <a name="c2"></a>2. Objetivos e Justificativa
 ### 2.1 Objetivos
@@ -35,23 +35,21 @@
 #### Objetivos Gerais:
 
 #### Objetivos Específicos:
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O objetivo geral deste projeto é criar uma solução inovadora que integre modelos preditivos em eventos esportivos, especificamente em partidas de futebol, com o intuito de fornecer previsões detalhadas para o parceiro. Essa solução será utilizada dentro de estádios para melhorar a experiência dos espectadores, fornecer insights estratégicos para equipes técnicas e aumentar o engajamento dos torcedores.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O objetivo geral deste projeto é criar uma solução que integre modelos preditivos em eventos esportivos, especificamente em partidas de futebol, com o intuito de fornecer previsões para o parceiro. Essa solução será utilizada dentro de estádios para melhorar a experiência dos espectadores, trazendo informações que não são normalmente transmitidas durante as partidas, aumentando o engajamento dos torcedores. Além de, fornecer dados para equipes técnicas, com informações técnica e físicas para prever o desempenho de determinado jogador.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O objetivo da IBM é atuar no contexto de eventos esportivos, como as partidas de futebol, na antecipação de resultados e a análise de desempenho. A aplicação de modelos preditivos permite que essas previsões sejam feitas com maior precisão, transformando dados históricos e estatísticas em informações valiosas para a tomada de decisões. Este projeto visa desenvolver uma solução preditiva que atenda a essas necessidades, utilizando técnicas avançadas de aprendizado de máquina para fornecer previsões durante os jogos.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O objetivo da IBM é atuar no contexto de eventos esportivos, como as partidas de futebol, na antecipação de resultados e a análise de desempenho. A aplicação de modelos preditivos permite que essas previsões sejam feitas com precisão, transformando dados históricos e estatísticas em informações para a tomada de decisões. Este projeto visa desenvolver uma solução preditiva que atenda a essas necessidades, utilizando técnicas de aprendizado de máquina para fornecer previsões durante os jogos.
 
 - **Prever o vencedor da partida**: Desenvolver um modelo capaz de analisar dados históricos e probabilidades para prever qual time tem mais chances de ganhar a partida.
 - **Identificar o autor do primeiro gol**: Implementar algoritmos que possam prever qual jogador é mais provável de marcar o primeiro gol, com base em desempenho passado e condições de jogo.
 - **Determinar o momento do primeiro gol**: Criar previsões sobre em que etapa do jogo o primeiro gol será marcado, utilizando dados temporais e estatísticas de partidas anteriores.
-- **Estimativa do placar final**: Desenvolver um modelo preditivo que estime com precisão o placar final da partida, considerando o histórico de desempenho das equipes e jogadores.
-
-
+- **Estimativa do placar final**: Desenvolver um modelo preditivo que estime o placar final da partida, considerando o histórico de desempenho das equipes e jogadores.
 
 
 ### 2.2 Proposta de solução
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para cumprir com os objetivos acima, a proposta de solução consiste no desenvolvimento de um modelo preditivo robusto, baseado em técnicas de aprendizado supervisionado, capaz de analisar dados históricos de partidas e estatísticas dos jogadores para gerar previsões precisas e abrangentes sobre vários aspectos de um jogo de futebol. O modelo será treinado para responder as perguntas detalhadas nos objetivos específicos.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para cumprir com os objetivos acima, a proposta de solução consiste no desenvolvimento de um modelo preditivo, baseado em técnicas de aprendizado supervisionado, capaz de analisar dados históricos de partidas e estatísticas dos jogadores para gerar previsões sobre vários aspectos de um jogo de futebol. O modelo será treinado para responder as perguntas nos objetivos específicos.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para garantir que as previsões sejam úteis e acionáveis, a solução incluirá a criação de um sistema de visualização interativo utilizando Jupyter Notebook. O Jupyter Notebook é uma ferramenta de código aberto que permite criar e compartilhar documentos que contêm código executável, visualizações, texto explicativo e muito mais. Esse sistema apresentará os resultados das previsões de maneira clara e intuitiva, facilitando o acesso e a compreensão por parte do parceiro. Além disso, o Jupyter Notebook permitirá a realização de análises estratégicas, auxiliando na tomada de decisões tanto no contexto esportivo quanto em possíveis aplicações comerciais. Essa abordagem não apenas atende aos objetivos de melhorar a precisão das previsões em partidas de futebol, mas também aumenta o engajamento dos fãs, oferecendo-lhes uma experiência interativa e informativa durante os jogos.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para garantir que as previsões sejam úteis e acionáveis, a solução incluirá a criação de um sistema de visualização interativo utilizando Jupyter Notebook. O Jupyter Notebook é uma ferramenta de código aberto que permite criar e compartilhar documentos que contêm código executável, visualizações, texto explicativo e muito mais. Esse sistema apresentará os resultados das previsões de maneira clara e intuitiva, facilitando o acesso e a compreensão por parte do parceiro. Além disso, o Jupyter Notebook permitirá a realização de análises, auxiliando na tomada de decisões tanto no contexto esportivo quanto em possíveis aplicações comerciais. Essa abordagem não apenas atende aos objetivos de melhorar a precisão das previsões em partidas de futebol, mas também aumenta o engajamento dos fãs, oferecendo-lhes uma experiência interativa e informativa durante os jogos.
 
 
 
@@ -59,9 +57,9 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A proposta de solução se destaca por sua capacidade de aplicar técnicas de aprendizado supervisionado para prever com precisão eventos esportivos, um diferencial que atende diretamente às necessidades de clubes de futebol, analistas esportivos e fãs. Ao gerar previsões detalhadas e personalizadas sobre resultados de partidas, desempenhos de jogadores e outros aspectos críticos do jogo, a solução não apenas suporta a tomada de decisões estratégicas, mas também transforma a experiência dos espectadores.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Entre os principais benefícios, destaca-se a possibilidade de oferecer insights valiosos que podem ser utilizados para antecipar estratégias de jogo, o que é fundamental tanto para os clubes quanto para os analistas. Além disso, ao envolver os fãs com visualizações interativas e acessíveis, a solução promove um maior engajamento e uma experiência mais rica durante as partidas.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Entre os principais benefícios, destaca-se a possibilidade de oferecer dados que podem ser utilizados para antecipar estratégias de jogo, o que é fundamental tanto para os clubes quanto para os analistas. Além disso, ao envolver os fãs com visualizações interativas e acessíveis, a solução promove um maior engajamento e uma experiência maior durante as partidas.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A proposta se diferencia das soluções existentes no mercado pela combinação eficaz de análise preditiva de precisão e uma interface de usuário intuitiva, o que proporciona uma vantagem competitiva significativa. Essa abordagem integrada não apenas melhora a acurácia das previsões esportivas, mas também facilita o acesso e a compreensão das informações, tornando-a uma ferramenta indispensável no contexto esportivo moderno.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A proposta se diferencia das soluções existentes no mercado pela combinação de análise preditiva e uma interface de usuário intuitiva, o que proporciona uma vantagem competitiva no mercado. Essa abordagem integrada não apenas melhora a acurácia das previsões esportivas, mas também facilita o acesso e a compreensão das informações, tornando-a uma ferramenta indispensável no contexto esportivo moderno.
 
 ## <a name="c3"></a>3. Metodologia
 ```
@@ -145,7 +143,7 @@ Remova este bloco ao final
 
 #### 4.1.3. Planejamento Geral da Solução
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ao longo dessa seção será abordado o planejamento de forma geral da solução, passando pelo problema, motivo pelo qual a este projeto será desenvolvida, até o critério de sucesso para metrificar que o problema foi solucionado com tal ferramenta. Essas informações dão um norte geral à você, leitor, que quer saber de forma resumida sobre o EstiMatch.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ao longo dessa seção será abordado o planejamento de forma geral da solução, passando pelo problema, motivo pelo qual a este projeto será desenvolvido, até o critério de sucesso para metrificar que o problema foi solucionado com tal ferramenta. Essas informações dão um norte geral à você, leitor, que quer saber de forma resumida sobre o EstiMatch.
 
 ##### 4.1.3.1 Qual é o problema a ser resolvido?
 
@@ -333,9 +331,9 @@ Remova este bloco ao final
 #### 4.1.8 Política de Privacidade
 **Última atualização: Agosto de 2024.**
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A Política de Privacidade é um documento que descreve como uma empresa coleta, usa, compartilha e protege as informações pessoais dos usuários[[8]](#6-referências). Sendo importante para garantir transparência nas práticas de tratamento dos dados, auxiliando as pessoas a entenderem como suas informações serão utilizadas e quais direitos possuem em relação a esses dados. A Política abrange amplamente sobre assuntos como, quais tipos de dados são coletados, as finalidades dessa coleta, com quem essas informações podem ser compartilhados e as medidas de segurança adotadas para protegê-los.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A Política de Privacidade é um documento que descreve como uma empresa coleta, usa, compartilha e protege as informações pessoais dos usuários[[15]](#6-referências). Sendo importante para garantir transparência nas práticas de tratamento dos dados, auxiliando as pessoas a entenderem como suas informações serão utilizadas e quais direitos possuem em relação a esses dados. A Política abrange amplamente sobre assuntos como, quais tipos de dados são coletados, as finalidades dessa coleta, com quem essas informações podem ser compartilhados e as medidas de segurança adotadas para protegê-los.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este documento é valioso ao usuário, por estabelecer confiança entre a companhia e seus clientes, demonstrando o compromisso da empresa com a privacidade e a proteção das informações pessoais. Ela também detalha os direitos dos indivíduos sobre seus dados, como o acesso, correção e a exclusão deles, além de explicar como a organização atende às exigências legais em relação à proteção de dados[[9]](#6-referências).
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este documento é valioso ao usuário, por estabelecer confiança entre a companhia e seus clientes, demonstrando o compromisso da empresa com a privacidade e a proteção das informações pessoais. Ela também detalha os direitos dos indivíduos sobre seus dados, como o acesso, correção e a exclusão deles, além de explicar como a organização atende às exigências legais em relação à proteção de dados[[16]](#6-referências).
 
 <br>
 
@@ -594,25 +592,26 @@ Remova este bloco ao final
 
 [7] Preocupação dos brasileiros com o planeta afeta consumo e 73% estão mudando para opções sustentáveis. Disponível em: <https://exame.com/esg/preocupacao-dos-brasileiros-com-o-planeta-afeta-consumo-e-73-estao-mudando-para-opcoes-sustentaveis/>. Acesso em: 14 ago. 2024.
 
-[8] 
+[8]PRIME, G. W. How Location Technology Helps Real Madrid Improve Team Performance. Disponível em: <https://www.geospatialworld.net/prime/case-study/location-and-business-intelligence/how-location-technology-helps-real-madrid-improve-team-performance-2/>. Acesso em: 15 ago. 2024.
 
-[9]
 
-[10]
+[9]THE4. Quais são as cinco forças de Porter da International Business Machines Corporation (IBM)? Disponível em: <https://dcf.fm/pt/products/ibm-porters-five-forces-analysis>. Acesso em: 16 ago. 2024.
 
-[11]
 
-[12]
+[10]ADRIANA DE LUCA. Pandemia impacta produção de microchips e faz preço de eletroeletrônico subir. Disponível em: <https://www.cnnbrasil.com.br/tecnologia/pandemia-impacta-producao-de-microchips-e-faz-preco-de-eletroeletronico-subir/>. Acesso em: 16 ago. 2024.
 
-[13]
+‌
+[11]Receita da IBM cai 5,4% no 2º trimestre; mas serviços de nuvem crescem 30%. Disponível em: https://www.cnnbrasil.com.br/tecnologia/receita-da-ibm-cai-5-4-no-2-trimestre-mas-servicos-de-nuvem-crescem-30/. Acesso em: 15 ago. 2024.
 
-[14]
+[12]DatacenterDynamics. Receita da Microsoft Cloud supera 31.8 bilhões de dólares no trimestre. Disponível em: https://www.datacenterdynamics.com/br/not%C3%ADcias/receita-da-microsoft-cloud-supera-318-bilhoes-de-dolares-no-trimestre/. Acesso em: 15 ago. 2024.
 
-[15] NOGUEIRA, P. VAR estreou no Brasil há 6 anos: veja em qual jogo foi e a 1a polêmica. Disponível em: <https://gizmodo.uol.com.br/var-estreou-no-brasil-ha-6-anos-veja-em-qual-jogo-foi-e-a-1a-polemica/>. Acesso em: 14 ago. 2024.
+[13] DatacenterDynamics. Receita da Microsoft Cloud supera 31.8 bilhões de dólares no trimestre. Disponível em: https://www.datacenterdynamics.com/br/not%C3%ADcias/receita-da-microsoft-cloud-supera-318-bilhoes-de-dolares-no-trimestre/. Acesso em: 15 ago. 2024.
 
-[8] Lei Geral de Proteção de Dados Pessoais (LGPD), LEI Nº 13.709, DE 14 DE AGOSTO DE 2018. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm>. Acesso em: 15 ago. 2024.
+[14] NOGUEIRA, P. VAR estreou no Brasil há 6 anos: veja em qual jogo foi e a 1a polêmica. Disponível em: <https://gizmodo.uol.com.br/var-estreou-no-brasil-ha-6-anos-veja-em-qual-jogo-foi-e-a-1a-polemica/>. Acesso em: 14 ago. 2024.
 
-[9] LGPD: 13 conceitos básicos para começar a entender. Disponível em: <https://institutolegado.org/blog/lgpd-13-conceitos-basicos-para-comecar-a-entender/?gad_source=1&gclid=Cj0KCQjwq_G1BhCSARIsACc7NxqYlWyJx62AVPXQGt7EtpAkqxGrWZiQGooHsws1PukPo-k3KdeiE1oaAuflEALw_wcB>. Acesso em: 15 ago. 2024.
+[15] Lei Geral de Proteção de Dados Pessoais (LGPD), LEI Nº 13.709, DE 14 DE AGOSTO DE 2018. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm>. Acesso em: 15 ago. 2024.
+
+[16] LGPD: 13 conceitos básicos para começar a entender. Disponível em: <https://institutolegado.org/blog/lgpd-13-conceitos-basicos-para-comecar-a-entender/?gad_source=1&gclid=Cj0KCQjwq_G1BhCSARIsACc7NxqYlWyJx62AVPXQGt7EtpAkqxGrWZiQGooHsws1PukPo-k3KdeiE1oaAuflEALw_wcB>. Acesso em: 15 ago. 2024.
 
 ## <a name="attachments"></a>Anexos
 ```
