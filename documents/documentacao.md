@@ -135,12 +135,30 @@ Remova este bloco ao final
 
 
 #### 4.1.2. Análise SWOT 
-```
-Posicione aqui sua análise SWOT.
 
-Remova este bloco ao final
-```
+&nbsp;&nbsp;&nbsp;&nbsp;A análise SWOT é uma ferramenta estratégica amplamente utilizada para avaliar os aspectos internos e externos de uma empresa ou projeto. "SWOT" representa Strengths (Forças), Weaknesses (Fraquezas), Opportunities (Oportunidades) e Threats (Ameaças). As forças e fraquezas são fatores internos, como recursos e capacidades da empresa, enquanto as oportunidades e ameaças são fatores externos, como tendências de mercado. Essa ferramenta permite às empresas identificarem pontos de melhoria, explorarem novas oportunidades e mitigarem riscos, facilitando a tomada de decisões estratégicas. Com a finalidade de compreender o cenário em que a empresa se encontra e como ela se posiciona, a análise SWOT foi criada e está representada na imagem e no quadro explicativo abaixo:
 
+<div align="center">
+  <sub>Figura X - Analise SWOT</sub>
+<img src="../assets/negocios/swot.png" alt="Cinco Forças de Porter">
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+| **Forças (Strengths)** | **Fraquezas (Weaknesses)** | **Oportunidades (Opportunities)** | **Ameaças (Threats)** |
+|-------------------------|---------------------------|----------------------------------|-----------------------|
+| **Marca Global e Reputação:** Marca global e boa reputação: A IBM é amplamente reconhecida como uma das marcas mais confiáveis e respeitadas no setor de tecnologia, posicionando-se em 6º lugar no ranking das 50 empresas mais admiradas do mundo[1]. Sua longa história de inovação e qualidade a posiciona como uma líder no mercado de tecnologia. | **Queda de Receita em Segmentos-chave:** Com a mudança de foco para outras áreas, a IBM viu seu antigo foco principal, o hardware, perder relevância, impactando o desempenho financeiro geral da empresa. A IBM tem enfrentado dificuldades em revitalizar esses setores em meio à transição para modelos de negócios digitais[6]. | **Expansão da Computação em Nuvem:** Com a aquisição da Red Hat, a IBM está bem posicionada para se beneficiar do crescimento contínuo do mercado de computação em nuvem, especialmente em soluções de nuvem híbrida. A demanda por infraestrutura em nuvem que combina ambientes públicos e privados é uma grande oportunidade. | **Segurança Cibernética:** À medida que a IBM aumenta sua oferta de serviços em nuvem, os riscos associados a ameaças cibernéticas se intensificam. Uma falha de segurança pode prejudicar gravemente a reputação da empresa e levar a custos elevados com recuperação e proteção. |
+| **Portfólio Diversificado:** A IBM possui um portfólio abrangente que inclui software, hardware, serviços de TI, consultoria, soluções de computação em nuvem e inteligência artificial. Exemplos incluem o IBM Watson, que trouxe mudanças significativas ao vencer o Jeopardy!, uma competição de conhecimentos gerais transmitida na televisão em 2011[2], e o IBM Cloud, que oferece uma plataforma de nuvem híbrida. | **Imitabilidade de Produtos:** Muitos produtos e serviços da IBM podem ser facilmente imitados por concorrentes, especialmente em um mercado competitivo como o de TI. Por exemplo, o IBM Power Systems enfrenta concorrência direta da Dell EMC PowerEdge, enquanto o IBM zSystems compete com o HPE Superdome Flex. No campo da nuvem, a IBM Cloud disputa espaço com gigantes como AWS, Microsoft Azure e Google Cloud Platform, o que reduz sua vantagem competitiva e pressiona suas margens de lucro. | **Transformação Digital:** Apesar de terem algumas dificuldades no quesito de aderência da transformação digital, por conta das mudanças bruscas da gestão organizacional das empresas[7], a necessidade de transformação digital em indústrias como saúde, finanças e manufatura oferece uma grande oportunidade para os serviços de consultoria da IBM. A crescente digitalização desses setores demanda soluções inovadoras que a IBM está bem posicionada para oferecer. Um exemplo disso é a plataforma bancária inteligente de integração de dados em parceria com o State Bank of India (SBI)[8], onde foram envolvidos processos de modernização de infraestrutura, IA, segurança e compliance, automação de processos e resiliência operacional. | **Regulamentações Governamentais:** As regulamentações crescentes, especialmente em privacidade de dados e uso de IA, podem impor restrições e aumentar os custos operacionais da IBM. A conformidade com normas e regulações globais pode se tornar cada vez mais complexa e onerosa. |
+| **Inovação e Pesquisa:** A IBM é conhecida por seu compromisso com a inovação, evidenciado por seu investimento em pesquisa e desenvolvimento (P&D). A empresa frequentemente lidera o número de patentes registradas[3], especialmente em áreas como IA e computação quântica, onde o IBM Quantum é um exemplo de liderança tecnológica. | **Alto custo de serviços personalizados:** As soluções personalizadas da IBM têm um alto custo, limitando sua aderência entre pequenas e médias empresas que ainda não estão estabelecidas no mercado. Essa concentração em grandes corporações pode deixar a empresa vulnerável a mudanças no comportamento de compra desses clientes. | **Soluções Sustentáveis:** A demanda crescente por tecnologias sustentáveis oferece à IBM a oportunidade de desenvolver soluções ecológicas, como o uso de IA para otimizar operações e reduzir emissões de gases do efeito estufa. Iniciativas como o IBM Green Horizon mostram o compromisso da empresa com a sustentabilidade[9]. | **Impactos Econômicos:** Crises econômicas globais ou regionais podem reduzir a demanda por serviços e produtos da IBM, especialmente em mercados emergentes onde a volatilidade é maior. As flutuações econômicas podem afetar negativamente os investimentos das grandes corporações em novas tecnologias. |
+| **Aquisições Estratégicas:** A aquisição da Red Hat é um exemplo de como a IBM se posiciona para ser uma líder em tecnologias emergentes, especialmente em nuvem híbrida, mercado considerado estratégico e transformado em uma das principais fontes de renda da empresa[4]. | | **Computação Quântica:** A IBM é pioneira na computação quântica[10]. Com o IBM Quantum, a empresa tem a oportunidade de liderar essa revolução tecnológica. À medida que a computação quântica se aproxima da comercialização, a IBM está em uma posição estratégica para dominar este novo campo. | |
+| **Parcerias e Alianças:** A IBM possui uma vasta rede de parcerias que fortalece sua oferta de serviços, expande seu alcance global e destaca sua capacidade de adaptação e colaboração em diferentes setores. Um exemplo famoso é a cooperação com a Apple para o desenvolvimento de soluções empresariais móveis. | | **Transformação constante do mercado tecnológico:** O crescimento da demanda por soluções de IA em diversos setores, como saúde e finanças, oferece uma oportunidade substancial para a empresa ampliar sua participação de mercado, visto que em diversos cenários, a IBM se adaptou rapidamente ao mercado. Um exemplo recente é a criação da Kyndryl em 2021, quando a IBM separou sua divisão de serviços de infraestrutura gerenciada. Essa decisão estratégica permitiu à IBM concentrar seus recursos e esforços em áreas de alto crescimento, como inteligência artificial, nuvem híbrida e computação quântica, ao invés de continuar operando em um negócio tradicional de menor crescimento. Essa movimentação exemplifica a capacidade da IBM de reorientar seu foco para capturar novas oportunidades no mercado tecnológico em constante evolução. | |
+| **Amplo Alcance Global:** A IBM opera em mais de 170 países[5], o que lhe confere uma base sólida e presença significativa em mercados emergentes e desenvolvidos. Sua infraestrutura global a coloca em uma posição vantajosa para atender grandes corporações multinacionais. | | | |
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;Apesar da rápida transformação do mercado tecnológico ser vista como uma fraqueza — devido ao enfraquecimento de segmentos tradicionais, como hardware — essa mesma transformação oferece oportunidades significativas para a IBM se destacar em áreas emergentes, como inteligência artificial e computação em nuvem. A IBM demonstrou sua capacidade de se adaptar a tais mudanças, como evidenciado pela transição bem-sucedida do cenário de construção de computadores pessoais para o desenvolvimento do Watson, que se tornou uma plataforma líder em IA. Portanto, mesmo com a visão da transformação do mercado como uma fraqueza em segmentos menos adaptáveis, a equipe trabalhará com o ponto de vista de que, para a IBM, esse fator é uma oportunidade de crescimento em áreas inovadoras.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Concluindo, a análise SWOT da IBM revela uma empresa com uma marca global forte, um portfólio diversificado e um compromisso com a inovação, que se posiciona como líder em várias áreas tecnológicas. No entanto, enfrenta desafios como a queda de receita em segmentos tradicionais e a imitabilidade de seus produtos. O cenário externo apresenta grandes oportunidades, especialmente na computação em nuvem e quântica, enquanto as ameaças incluem a segurança cibernética e regulamentações governamentais. A IBM tem mostrado resiliência e capacidade de adaptação em um mercado em constante evolução, convertendo fraquezas em oportunidades de crescimento, particularmente em áreas emergentes como a inteligência artificial e a sustentabilidade. Esse potencial para inovação contínua sugere que a IBM está bem posicionada para manter sua relevância e liderança no setor tecnológico.
+
+<br><br>
 #### 4.1.3. Planejamento Geral da Solução
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ao longo dessa seção será abordado o planejamento de forma geral da solução, passando pelo problema, motivo pelo qual a este projeto será desenvolvido, até o critério de sucesso para metrificar que o problema foi solucionado com tal ferramenta. Essas informações dão um norte geral à você, leitor, que quer saber de forma resumida sobre o EstiMatch.
@@ -635,6 +653,29 @@ Remova este bloco ao final
 [15] Lei Geral de Proteção de Dados Pessoais (LGPD), LEI Nº 13.709, DE 14 DE AGOSTO DE 2018. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm>. Acesso em: 15 ago. 2024.
 
 [16] LGPD: 13 conceitos básicos para começar a entender. Disponível em: <https://institutolegado.org/blog/lgpd-13-conceitos-basicos-para-comecar-a-entender/?gad_source=1&gclid=Cj0KCQjwq_G1BhCSARIsACc7NxqYlWyJx62AVPXQGt7EtpAkqxGrWZiQGooHsws1PukPo-k3KdeiE1oaAuflEALw_wcB>. Acesso em: 15 ago. 2024.
+
+<!-- referências da seção da analise swot -->
+[1] Akhtar, Omar, et al. “World’s Most Admired Companies: IBM Ranks No. 6.” CNNMoney, money.cnn.com/magazines/fortune/most-admired/2013/snapshots/225.html.
+
+[2] ---. “Watson, Jeopardy! Champion | IBM.” Www.ibm.com, www.ibm.com/history/watson-jeopardy.
+
+[3] “IBM Lidera O Ranking de Patentes Dos EUA Pelo 28o Ano Consecutivo, Com Inovações Em Inteligência Artificial, Nuvem Híbrida, Computação Quântica E Cibersegurança.” IBM Comunica, 12 Jan. 2021, www.ibm.com/blogs/ibm-comunica/ibm-lidera-ranking-de-patentes-dos-eua/.
+
+[4] da. “IBM Conclui a Compra Da Red Hat Por US$ 34 Bilhões.” G1, 9 July 2019, g1.globo.com/economia/tecnologia/noticia/2019/07/09/ibm-conclui-a-compra-da-red-hat-por-us-34-bilhoes.ghtml. Accessed 16 Aug. 2024.
+
+[5] IBM. “International Scope of IBM | IBM.” Www.ibm.com, www.ibm.com/history/international-scope.
+
+[6] “How IBM Makes Most of Its Money Might Surprise You, and Excite You.” Yahoo Finance, 18 Mar. 2024, finance.yahoo.com/news/ibm-makes-most-money-might-131500463.html.
+
+[7] “Leading a Digital Transformation: The Challenges and the Promise.” IBM Blogs - Canada, 1 Feb. 2021, www.ibm.com/blogs/ibm-canada/2021/02/leading-a-digital-transformation-the-challenges-and-the-promise/.
+
+[8] Finn, Teaganne. “Digital Transformation Examples.” IBM Blog, 29 Jan. 2024, www.ibm.com/blog/digital-transformation-examples/.
+
+[9] “Soluções de Sustentabilidade Empresarial | IBM.” Www.ibm.com, www.ibm.com/br-pt/sustainability.
+
+[10] chm. “A Brief History of IBM’s Quantum Computers.” Livebook, 19 Aug. 2022, livebookai.com/post/7q9epv6bm3vd4zma. Accessed 16 Aug. 2024.
+
+
 
 ## <a name="attachments"></a>Anexos
 ```
