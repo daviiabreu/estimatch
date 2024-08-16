@@ -261,6 +261,13 @@ Ryan, como um Analista de Desempenho, seria um usuário ávido da previsão e av
 - Ricardo Lenz 
 Formado em Engenharia Agronômica, Ricardo usaria o modelo preditivo para integrar com seu atual negócio agropecuário, prevendo possíveis pragas e falhas em equipamentos.
 
+<div align="center">
+  <sub>Figura X - Descrição da Solução</sub>
+<img src="../assets/negocios/solução.png" alt="Persona 3 (Ricarod Lenz)">
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Portanto, a utilização das personas aumenta a proximidade do serviço com seus usuários, fazendo com que a tecnologia desenvolvida alcance uma maior eficácia na tomada de decisões e na personalização da experiência do usuário.
 
 
