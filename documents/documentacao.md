@@ -22,11 +22,11 @@
 
 ## <a name="c1"></a>1. Introdução
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este documento apresenta o modelo preditivo desenvolvido pelo grupo StrikersAI em parceria com a International Business Machines Corporation (IBM). O projeto tem como objetivo criar previsões e análises detalhadas para o futebol brasileiro durante as partidas, proporcionando estatísticas sobre os jogos e enriquecendo a experiência dos espectadores.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este documento apresenta o modelo preditivo desenvolvido pelo grupo StrikersAI em parceria com a International Business Machines Corporation (IBM). O projeto tem como objetivo criar previsões e análises para o futebol brasileiro durante as partidas, proporcionando estatísticas sobre os jogos e melhorando a experiência dos espectadores.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sobre o parceiro, a IBM é uma empresa de atuação global, com sede nos Estados Unidos, e líder nos setores de nuvem híbrida, inteligência artificial e consultoria especializada. Operando em mais de 175 países e auxiliando seus clientes a otimizar processos de negócios, reduzir custos e obter uma vantagem competitiva em suas indústrias. A empresa se destaca por integrar soluções tecnológicas completas com profundo conhecimento de negócios, oferecendo serviços personalizados e de alto valor agregado para uma ampla gama de setores industriais.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sobre o parceiro, a IBM é uma empresa de atuação global, com sede nos Estados Unidos, e líder nos setores de nuvem híbrida, inteligência artificial e consultoria especializada. Operando em mais de 175 países e auxiliando seus clientes a otimizar processos de negócios, reduzir custos e obter uma vantagem competitiva em suas indústrias. A empresa se destaca por integrar soluções tecnológicas com conhecimento de negócios, oferecendo serviços personalizados e de valor agregado para uma ampla gama de setores industriais.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No contexto do projeto, o problema apresentado pelo parceiro é a carência de informações estratégicas e previsões precisas durante os jogos, o que limita a experiência dos espectadores e a capacidade de análise. A falta de dados, como as chances de vitória, previsões sobre quem marcará o primeiro gol e projeções do placar final, prejudica a experiência dos telespectadores e impede a obtenção de informações valiosas para todos os envolvidos no evento. No decorrer deste documento, será apresentado de forma detalhada o problema, os objetivos, a solução e as etapas de desenvolvimento do projeto.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No contexto do projeto, o problema apresentado pelo parceiro é a carência de informações estratégicas e previsões precisas durante os jogos, o que limita a experiência dos espectadores e a capacidade de análise. A falta de dados, como as chances de vitória, previsões sobre quem marcará o primeiro gol e projeções do placar final, prejudica a experiência dos telespectadores e impede a obtenção de informações para todos os envolvidos no evento. No decorrer deste documento, será apresentado o problema, os objetivos, a solução e as etapas de desenvolvimento do projeto.
 
 ## <a name="c2"></a>2. Objetivos e Justificativa
 ### 2.1 Objetivos
@@ -35,23 +35,21 @@
 #### Objetivos Gerais:
 
 #### Objetivos Específicos:
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O objetivo geral deste projeto é criar uma solução inovadora que integre modelos preditivos em eventos esportivos, especificamente em partidas de futebol, com o intuito de fornecer previsões detalhadas para o parceiro. Essa solução será utilizada dentro de estádios para melhorar a experiência dos espectadores, fornecer insights estratégicos para equipes técnicas e aumentar o engajamento dos torcedores.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O objetivo geral deste projeto é criar uma solução que integre modelos preditivos em eventos esportivos, especificamente em partidas de futebol, com o intuito de fornecer previsões para o parceiro. Essa solução será utilizada dentro de estádios para melhorar a experiência dos espectadores, trazendo informações que não são normalmente transmitidas durante as partidas, aumentando o engajamento dos torcedores. Além de, fornecer dados para equipes técnicas, com informações técnica e físicas para prever o desempenho de determinado jogador.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O objetivo da IBM é atuar no contexto de eventos esportivos, como as partidas de futebol, na antecipação de resultados e a análise de desempenho. A aplicação de modelos preditivos permite que essas previsões sejam feitas com maior precisão, transformando dados históricos e estatísticas em informações valiosas para a tomada de decisões. Este projeto visa desenvolver uma solução preditiva que atenda a essas necessidades, utilizando técnicas avançadas de aprendizado de máquina para fornecer previsões durante os jogos.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O objetivo da IBM é atuar no contexto de eventos esportivos, como as partidas de futebol, na antecipação de resultados e a análise de desempenho. A aplicação de modelos preditivos permite que essas previsões sejam feitas com precisão, transformando dados históricos e estatísticas em informações para a tomada de decisões. Este projeto visa desenvolver uma solução preditiva que atenda a essas necessidades, utilizando técnicas de aprendizado de máquina para fornecer previsões durante os jogos.
 
 - **Prever o vencedor da partida**: Desenvolver um modelo capaz de analisar dados históricos e probabilidades para prever qual time tem mais chances de ganhar a partida.
 - **Identificar o autor do primeiro gol**: Implementar algoritmos que possam prever qual jogador é mais provável de marcar o primeiro gol, com base em desempenho passado e condições de jogo.
 - **Determinar o momento do primeiro gol**: Criar previsões sobre em que etapa do jogo o primeiro gol será marcado, utilizando dados temporais e estatísticas de partidas anteriores.
-- **Estimativa do placar final**: Desenvolver um modelo preditivo que estime com precisão o placar final da partida, considerando o histórico de desempenho das equipes e jogadores.
-
-
+- **Estimativa do placar final**: Desenvolver um modelo preditivo que estime o placar final da partida, considerando o histórico de desempenho das equipes e jogadores.
 
 
 ### 2.2 Proposta de solução
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para cumprir com os objetivos acima, a proposta de solução consiste no desenvolvimento de um modelo preditivo robusto, baseado em técnicas de aprendizado supervisionado, capaz de analisar dados históricos de partidas e estatísticas dos jogadores para gerar previsões precisas e abrangentes sobre vários aspectos de um jogo de futebol. O modelo será treinado para responder as perguntas detalhadas nos objetivos específicos.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para cumprir com os objetivos acima, a proposta de solução consiste no desenvolvimento de um modelo preditivo, baseado em técnicas de aprendizado supervisionado, capaz de analisar dados históricos de partidas e estatísticas dos jogadores para gerar previsões sobre vários aspectos de um jogo de futebol. O modelo será treinado para responder as perguntas nos objetivos específicos.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para garantir que as previsões sejam úteis e acionáveis, a solução incluirá a criação de um sistema de visualização interativo utilizando Jupyter Notebook. O Jupyter Notebook é uma ferramenta de código aberto que permite criar e compartilhar documentos que contêm código executável, visualizações, texto explicativo e muito mais. Esse sistema apresentará os resultados das previsões de maneira clara e intuitiva, facilitando o acesso e a compreensão por parte do parceiro. Além disso, o Jupyter Notebook permitirá a realização de análises estratégicas, auxiliando na tomada de decisões tanto no contexto esportivo quanto em possíveis aplicações comerciais. Essa abordagem não apenas atende aos objetivos de melhorar a precisão das previsões em partidas de futebol, mas também aumenta o engajamento dos fãs, oferecendo-lhes uma experiência interativa e informativa durante os jogos.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para garantir que as previsões sejam úteis e acionáveis, a solução incluirá a criação de um sistema de visualização interativo utilizando Jupyter Notebook. O Jupyter Notebook é uma ferramenta de código aberto que permite criar e compartilhar documentos que contêm código executável, visualizações, texto explicativo e muito mais. Esse sistema apresentará os resultados das previsões de maneira clara e intuitiva, facilitando o acesso e a compreensão por parte do parceiro. Além disso, o Jupyter Notebook permitirá a realização de análises, auxiliando na tomada de decisões tanto no contexto esportivo quanto em possíveis aplicações comerciais. Essa abordagem não apenas atende aos objetivos de melhorar a precisão das previsões em partidas de futebol, mas também aumenta o engajamento dos fãs, oferecendo-lhes uma experiência interativa e informativa durante os jogos.
 
 
 
@@ -59,9 +57,9 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A proposta de solução se destaca por sua capacidade de aplicar técnicas de aprendizado supervisionado para prever com precisão eventos esportivos, um diferencial que atende diretamente às necessidades de clubes de futebol, analistas esportivos e fãs. Ao gerar previsões detalhadas e personalizadas sobre resultados de partidas, desempenhos de jogadores e outros aspectos críticos do jogo, a solução não apenas suporta a tomada de decisões estratégicas, mas também transforma a experiência dos espectadores.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Entre os principais benefícios, destaca-se a possibilidade de oferecer insights valiosos que podem ser utilizados para antecipar estratégias de jogo, o que é fundamental tanto para os clubes quanto para os analistas. Além disso, ao envolver os fãs com visualizações interativas e acessíveis, a solução promove um maior engajamento e uma experiência mais rica durante as partidas.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Entre os principais benefícios, destaca-se a possibilidade de oferecer dados que podem ser utilizados para antecipar estratégias de jogo, o que é fundamental tanto para os clubes quanto para os analistas. Além disso, ao envolver os fãs com visualizações interativas e acessíveis, a solução promove um maior engajamento e uma experiência maior durante as partidas.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A proposta se diferencia das soluções existentes no mercado pela combinação eficaz de análise preditiva de precisão e uma interface de usuário intuitiva, o que proporciona uma vantagem competitiva significativa. Essa abordagem integrada não apenas melhora a acurácia das previsões esportivas, mas também facilita o acesso e a compreensão das informações, tornando-a uma ferramenta indispensável no contexto esportivo moderno.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A proposta se diferencia das soluções existentes no mercado pela combinação de análise preditiva e uma interface de usuário intuitiva, o que proporciona uma vantagem competitiva no mercado. Essa abordagem integrada não apenas melhora a acurácia das previsões esportivas, mas também facilita o acesso e a compreensão das informações, tornando-a uma ferramenta indispensável no contexto esportivo moderno.
 
 ## <a name="c3"></a>3. Metodologia
 ```
@@ -137,15 +135,33 @@ Remova este bloco ao final
 
 
 #### 4.1.2. Análise SWOT 
-```
-Posicione aqui sua análise SWOT.
 
-Remova este bloco ao final
-```
+&nbsp;&nbsp;&nbsp;&nbsp;A análise SWOT é uma ferramenta estratégica amplamente utilizada para avaliar os aspectos internos e externos de uma empresa ou projeto. "SWOT" representa Strengths (Forças), Weaknesses (Fraquezas), Opportunities (Oportunidades) e Threats (Ameaças). As forças e fraquezas são fatores internos, como recursos e capacidades da empresa, enquanto as oportunidades e ameaças são fatores externos, como tendências de mercado. Essa ferramenta permite às empresas identificarem pontos de melhoria, explorarem novas oportunidades e mitigarem riscos, facilitando a tomada de decisões estratégicas. Com a finalidade de compreender o cenário em que a empresa se encontra e como ela se posiciona, a análise SWOT foi criada e está representada na imagem e no quadro explicativo abaixo:
 
+<div align="center">
+  <sub>Figura X - Analise SWOT</sub>
+<img src="../assets/negocios/swot.png" alt="Cinco Forças de Porter">
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+| **Forças (Strengths)** | **Fraquezas (Weaknesses)** | **Oportunidades (Opportunities)** | **Ameaças (Threats)** |
+|-------------------------|---------------------------|----------------------------------|-----------------------|
+| **Marca Global e Reputação:** Marca global e boa reputação: A IBM é amplamente reconhecida como uma das marcas mais confiáveis e respeitadas no setor de tecnologia, posicionando-se em 6º lugar no ranking das 50 empresas mais admiradas do mundo[1]. Sua longa história de inovação e qualidade a posiciona como uma líder no mercado de tecnologia. | **Queda de Receita em Segmentos-chave:** Com a mudança de foco para outras áreas, a IBM viu seu antigo foco principal, o hardware, perder relevância, impactando o desempenho financeiro geral da empresa. A IBM tem enfrentado dificuldades em revitalizar esses setores em meio à transição para modelos de negócios digitais[6]. | **Expansão da Computação em Nuvem:** Com a aquisição da Red Hat, a IBM está bem posicionada para se beneficiar do crescimento contínuo do mercado de computação em nuvem, especialmente em soluções de nuvem híbrida. A demanda por infraestrutura em nuvem que combina ambientes públicos e privados é uma grande oportunidade. | **Segurança Cibernética:** À medida que a IBM aumenta sua oferta de serviços em nuvem, os riscos associados a ameaças cibernéticas se intensificam. Uma falha de segurança pode prejudicar gravemente a reputação da empresa e levar a custos elevados com recuperação e proteção. |
+| **Portfólio Diversificado:** A IBM possui um portfólio abrangente que inclui software, hardware, serviços de TI, consultoria, soluções de computação em nuvem e inteligência artificial. Exemplos incluem o IBM Watson, que trouxe mudanças significativas ao vencer o Jeopardy!, uma competição de conhecimentos gerais transmitida na televisão em 2011[2], e o IBM Cloud, que oferece uma plataforma de nuvem híbrida. | **Imitabilidade de Produtos:** Muitos produtos e serviços da IBM podem ser facilmente imitados por concorrentes, especialmente em um mercado competitivo como o de TI. Por exemplo, o IBM Power Systems enfrenta concorrência direta da Dell EMC PowerEdge, enquanto o IBM zSystems compete com o HPE Superdome Flex. No campo da nuvem, a IBM Cloud disputa espaço com gigantes como AWS, Microsoft Azure e Google Cloud Platform, o que reduz sua vantagem competitiva e pressiona suas margens de lucro. | **Transformação Digital:** Apesar de terem algumas dificuldades no quesito de aderência da transformação digital, por conta das mudanças bruscas da gestão organizacional das empresas[7], a necessidade de transformação digital em indústrias como saúde, finanças e manufatura oferece uma grande oportunidade para os serviços de consultoria da IBM. A crescente digitalização desses setores demanda soluções inovadoras que a IBM está bem posicionada para oferecer. Um exemplo disso é a plataforma bancária inteligente de integração de dados em parceria com o State Bank of India (SBI)[8], onde foram envolvidos processos de modernização de infraestrutura, IA, segurança e compliance, automação de processos e resiliência operacional. | **Regulamentações Governamentais:** As regulamentações crescentes, especialmente em privacidade de dados e uso de IA, podem impor restrições e aumentar os custos operacionais da IBM. A conformidade com normas e regulações globais pode se tornar cada vez mais complexa e onerosa. |
+| **Inovação e Pesquisa:** A IBM é conhecida por seu compromisso com a inovação, evidenciado por seu investimento em pesquisa e desenvolvimento (P&D). A empresa frequentemente lidera o número de patentes registradas[3], especialmente em áreas como IA e computação quântica, onde o IBM Quantum é um exemplo de liderança tecnológica. | **Alto custo de serviços personalizados:** As soluções personalizadas da IBM têm um alto custo, limitando sua aderência entre pequenas e médias empresas que ainda não estão estabelecidas no mercado. Essa concentração em grandes corporações pode deixar a empresa vulnerável a mudanças no comportamento de compra desses clientes. | **Soluções Sustentáveis:** A demanda crescente por tecnologias sustentáveis oferece à IBM a oportunidade de desenvolver soluções ecológicas, como o uso de IA para otimizar operações e reduzir emissões de gases do efeito estufa. Iniciativas como o IBM Green Horizon mostram o compromisso da empresa com a sustentabilidade[9]. | **Impactos Econômicos:** Crises econômicas globais ou regionais podem reduzir a demanda por serviços e produtos da IBM, especialmente em mercados emergentes onde a volatilidade é maior. As flutuações econômicas podem afetar negativamente os investimentos das grandes corporações em novas tecnologias. |
+| **Aquisições Estratégicas:** A aquisição da Red Hat é um exemplo de como a IBM se posiciona para ser uma líder em tecnologias emergentes, especialmente em nuvem híbrida, mercado considerado estratégico e transformado em uma das principais fontes de renda da empresa[4]. | | **Computação Quântica:** A IBM é pioneira na computação quântica[10]. Com o IBM Quantum, a empresa tem a oportunidade de liderar essa revolução tecnológica. À medida que a computação quântica se aproxima da comercialização, a IBM está em uma posição estratégica para dominar este novo campo. | |
+| **Parcerias e Alianças:** A IBM possui uma vasta rede de parcerias que fortalece sua oferta de serviços, expande seu alcance global e destaca sua capacidade de adaptação e colaboração em diferentes setores. Um exemplo famoso é a cooperação com a Apple para o desenvolvimento de soluções empresariais móveis. | | **Transformação constante do mercado tecnológico:** O crescimento da demanda por soluções de IA em diversos setores, como saúde e finanças, oferece uma oportunidade substancial para a empresa ampliar sua participação de mercado, visto que em diversos cenários, a IBM se adaptou rapidamente ao mercado. Um exemplo recente é a criação da Kyndryl em 2021, quando a IBM separou sua divisão de serviços de infraestrutura gerenciada. Essa decisão estratégica permitiu à IBM concentrar seus recursos e esforços em áreas de alto crescimento, como inteligência artificial, nuvem híbrida e computação quântica, ao invés de continuar operando em um negócio tradicional de menor crescimento. Essa movimentação exemplifica a capacidade da IBM de reorientar seu foco para capturar novas oportunidades no mercado tecnológico em constante evolução. | |
+| **Amplo Alcance Global:** A IBM opera em mais de 170 países[5], o que lhe confere uma base sólida e presença significativa em mercados emergentes e desenvolvidos. Sua infraestrutura global a coloca em uma posição vantajosa para atender grandes corporações multinacionais. | | | |
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;Apesar da rápida transformação do mercado tecnológico ser vista como uma fraqueza — devido ao enfraquecimento de segmentos tradicionais, como hardware — essa mesma transformação oferece oportunidades significativas para a IBM se destacar em áreas emergentes, como inteligência artificial e computação em nuvem. A IBM demonstrou sua capacidade de se adaptar a tais mudanças, como evidenciado pela transição bem-sucedida do cenário de construção de computadores pessoais para o desenvolvimento do Watson, que se tornou uma plataforma líder em IA. Portanto, mesmo com a visão da transformação do mercado como uma fraqueza em segmentos menos adaptáveis, a equipe trabalhará com o ponto de vista de que, para a IBM, esse fator é uma oportunidade de crescimento em áreas inovadoras.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Concluindo, a análise SWOT da IBM revela uma empresa com uma marca global forte, um portfólio diversificado e um compromisso com a inovação, que se posiciona como líder em várias áreas tecnológicas. No entanto, enfrenta desafios como a queda de receita em segmentos tradicionais e a imitabilidade de seus produtos. O cenário externo apresenta grandes oportunidades, especialmente na computação em nuvem e quântica, enquanto as ameaças incluem a segurança cibernética e regulamentações governamentais. A IBM tem mostrado resiliência e capacidade de adaptação em um mercado em constante evolução, convertendo fraquezas em oportunidades de crescimento, particularmente em áreas emergentes como a inteligência artificial e a sustentabilidade. Esse potencial para inovação contínua sugere que a IBM está bem posicionada para manter sua relevância e liderança no setor tecnológico.
+
+<br><br>
 #### 4.1.3. Planejamento Geral da Solução
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ao longo dessa seção será abordado o planejamento de forma geral da solução, passando pelo problema, motivo pelo qual a este projeto será desenvolvida, até o critério de sucesso para metrificar que o problema foi solucionado com tal ferramenta. Essas informações dão um norte geral à você, leitor, que quer saber de forma resumida sobre o EstiMatch.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ao longo dessa seção será abordado o planejamento de forma geral da solução, passando pelo problema, motivo pelo qual a este projeto será desenvolvido, até o critério de sucesso para metrificar que o problema foi solucionado com tal ferramenta. Essas informações dão um norte geral à você, leitor, que quer saber de forma resumida sobre o EstiMatch.
 
 ##### 4.1.3.1 Qual é o problema a ser resolvido?
 
@@ -173,13 +189,82 @@ Remova este bloco ao final
 
 
 #### 4.1.4. Value Proposition Canvas
-```
-Posicione aqui seu canvas.
 
-Remova este bloco ao final
-```
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Canvas de Proposta de Valor, é essencial para análise do por que nosso produto é relevante para o consumidor. Ele nos permite identificar e compreender os desafios enfrentados pelos clientes e como criar uma solução que atendada às suas necessidades. Para isso, utilizamos essa ferramenta para examinar as dores do nosso público-alvo, resultando em uma solução que abordará os seus principais problemas. Na imagem a seguir está uma representação do nosso Canvas e após ela terá uma explicação sobre cada tópico representado no templete.
+
+
+<div align="center">
+  <sub>Figura x - Templete do Canvas de Proposta de Valor  </sub>
+<img src="../assets/negocios/canvas.png" alt="canvas">
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+#### 1. Tarefas do Cliente: 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Aqui, descrevemos as principais atividades ou tarefas que os clientes precisam realizar relacionadas ao problema que estão enfrentando. Isso nos ajuda a entender melhor as necessidades dos clientes e como nosso produto pode ajudá-los. Aqui estão as tarefas do Cliente:
+
+- **Envolver espectadores com a narração:** As transmissões têm como objetivo envolver os espectadores com a narração porque isso cria uma experiência mais imersiva e emocionante, fazendo com que o público se sinta parte do evento. Uma narração envolvente mantém a atenção dos espectadores, aumenta sua conexão com o conteúdo e os ajuda a compreender melhor o que está acontecendo. Isso não apenas melhora a satisfação dos espectadores, mas também os incentiva a continuar assistindo e a retornar para futuras transmissões garantindo uma audiência mais engajada. 
+
+- **Análise de dados dos jogadores:** Os analistas do time precisam analisar dados para prever o rendimento dos jogadores, utilizando essa análise para identificar padrões de desempenho e antecipar como os atletas podem se comportar em jogos futuros. No entanto, o grande volume de dados pode levar a análises inconsistentes. Ao considerar dados históricos, como estatísticas de jogos anteriores, condições físicas e outros fatores relevantes, os analistas fornecem informações para a equipe técnica. Essas previsões auxiliam na tomada de decisões, como ajustar táticas, planejar treinos específicos e determinar a melhor forma de escalar o time, visando maximizar o desempenho individual e coletivo em partidas futuras.
+
+- **Demonstração de tecnologias IBM:** O funcionário da IBM que leva seu cliente ao camarote do Allianz Parque para assistir aos jogos do Palmeiras comenta sobre as tecnologias da empresa, destacando o uso de inteligência artificial. No entanto, ele não apresenta algo físico e funcional para o cliente.
+
+- **Previsões de apostas esportivas:** O fã de futebol utiliza dados passados fornecidos por um aplicativo para tentar acertar os resultados de apostas esportivas. Ele analisa estatísticas, desempenhos anteriores dos times e outras informações relevantes na esperança de fazer previsões precisas. No entanto, mesmo com esses dados, ele raramente consegue uma boa margem de acerto.<br><br>
+
+#### 2. Dores do Cliente:
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Aqui, representamos as frustações que o cliente enfrenta ao tentar realizar suas tarefa. Identificar essas dores é crucial para desenvolver soluções eficazes que atendam às necessidades dos clientes. Aqui estão as dores do cliente:
+
+- **Falta de Previsões e Estatísticas Precisas:** Os fãs de esportes enfrentam dificuldades para prever resultados e melhorar sua experiência durante as partidas ou obter sucesso em suas apostas devido à falta de acesso a dados completos e previsões detalhadas.
+- **Desengajamento Durante as Transmissões:** Transmissões esportivas muitas vezes não conseguem manter o público engajado, resultando em uma experiência menos emocionante, devido à falta de análises e previsões dos jogos.
+- **Falta de Demonstrações Funcionais:** A IBM não consegue impressionar seus clientes quando não apresentam demonstrações físicas e funcionais de suas tecnologias, por exemplo, sua capacidade em conseguir utilizar a inteligência artificial para realizar previsões.
+- **Análises Inconsistentes:** O excesso de dados, combinado com a falta de ferramentas eficientes para que treinadores e analistas dos times realizem suas avaliações, podem resultar em previsões imprecisas, prejudicando o desempenho da equipe.<br><br>
+
+#### 3. Ganhos do Cliente:
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Aqui destacamos os benefícios ou ganhos que os clientes desejam alcançar ao resolver seus problemas. Esses ganhos podem ser funcionais, emocionais ou sociais e ajudam a direcionar o desenvolvimento do produto para atender às expectativas dos clientes. Aqui estão os ganhos dos Clientes:
+
+- **Melhor Qualidade na Narração e Análise:** Informações precisas ajudam a melhorar a narração e a análise dos jogos, criando uma experiência mais informativa para o público. Assim, os narradores podem oferecer comentários mais profundos e contextualizados, explicando estratégias e possíveis resultados com maior clareza.
+
+- **Engajamento Aumentado Durante as Partidas:** Transmissões mais envolventes e dados anteriores aumentam o engajamento do público. Com isso, os fãs se sentem mais conectados aos jogos e entendem melhor o que está acontecendo na partida. Isso torna a experiência mais emocionante e mantém o público mais atento e interessado ao longo da transmissão.
+
+- **Demonstrações eficazes:** O funcionário da IBM pode levar seu cliente ao jogo do Palmeiras, comentar sobre as tecnologias da empresa, destacando o uso de inteligência artificial, e apresentar algo físico e funcional para o cliente, pois apresentações práticas das tecnologias aumentam a confiança e o interesse dos clientes nas soluções oferecidas. Por isso, quando os clientes veem as soluções em ação, conseguem visualizar como elas atenderão às suas necessidades, o que intensifica a confiança e o interesse.
+
+- **Decisões Informadas e Precisas:** Análises de dados confiáveis permitem aos analistas e treinadores fazer previsões mais precisas e tomar decisões mais informadas para o planejamento das partidas e do time. Isso resulta em melhores desempenhos, com uma identificação mais clara de oportunidades e riscos.<br><br>
+
+#### 4. Produto e Serviço:
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Aqui descrevemos o produto em si e como ele se encaixa nas necessidades, desejos e expectativas dos clientes. Esta seção oferece uma visão geral do que está sendo oferecido e como ele aborda as tarefas, dores, ganhos, criadores de ganho e avaliador. Aqui estão o produtos:
+
+- **Inteligência artificial de previsão de resultados:** Uma IA que oferece previsões de resultados com base na análise de dados antes dos jogos, acessível a analistas, narradores, fãs de futebol e clientes da IBM. Isso melhora a experiência dos torcedores, permite planejamentos mais precisos para as equipes e aumenta a eficiência nas apostas esportivas.
+
+- **Ferramenta de Demonstração de IA:** Uma solução tecnológica que permite a IBM realizar demonstrações funcionais e interativas de suas tecnologias, especialmente em jogos de futebol.<br><br>
+  
+#### 5. Aliviadores de Dores:
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Aqui listamos como o produto vai solucionar as dores do cliente diretamente. Esses aliviadores são os recursos que eliminam ou reduzem os problemas enfrentados pelo cliente, tornando a oferta mais atraente e valiosa. Aqui estão os avaliadores de Dores:
+
+- **Redução de Erros nas Transmissões:** Acesso a informações precisas durante os jogos diminui a probabilidade de erros na narração e na análise. Assim, garantindo que as informações transmitidas ao público sejam exatas, melhorando a qualidade e a credibilidade da transmissão.
+
+- **Confiança Aumentada para Narradores:** Com dados confiáveis, os narradores podem se sentir mais seguros ao discutir estatísticas durante as transmissões, reduzindo a chance de cometer erros. Isso se reflete em uma narração mais fluida e informativa, melhorando a qualidade geral da transmissão.
+
+- **Demonstração Interativa:** A IA proporciona visibilidade prática ao exibir as tecnologias da IBM em ação, aumentando a confiança dos clientes ao mostrar aplicações reais e funcionais. Ela permite interação direta com as soluções em um ambiente ao vivo, abordando a falta de demonstrações físicas e proporcionando uma experiência prática que supera a ausência de provas tangíveis.<br><br>
+
+#### 6. Criadores de Ganhos:
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Por fim, essa seção descreve como o produto oferece valor aos clientes, criando benefícios ou ganhos desejados. São os elementos que tornam a proposta de valor única e atraente em comparação com outras soluções disponíveis no mercado. Aqui estão os criadores de ganhos:
+
+- **Qualidade Superior na Narração:** A solução melhora a qualidade da narração esportiva, tornando as transmissões mais informativas e envolventes. Isso enriquece a transmissão, tornando-a mais informativa e envolvente para o público, que passa a entender melhor e participar mais dos jogos.
+
+- **Engajamento do público:** Ferramentas interativas e previsões específicas aumentam o engajamento do público durante os jogos. Fazendo com que os torcedores se sintam mais envolvidos e conectados aos jogos, tornando a experiência mais dinâmica e envolvente.
+
+- **Demonstração prática:** A ferramenta oferece uma experiência imersiva e interativa, melhorando o entendimento e o interesse nas tecnologias da IBM. Ao demonstrar claramente os benefícios e aplicações das soluções, ela evidencia o valor da tecnologia, aumentando o engajamento dos clientes e promovendo uma conexão mais forte com a marca e suas inovações.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com essa análise, percebemos que nossa solução responde diretamente às principais necessidades dos narradores esportivos, cuja maior dificuldade é a falta de estatísticas dos jogos e o desafio de manter o público engajado. Com isso, fica claro que nossa ferramenta será essencial para elevar a qualidade das transmissões ao vivo, tornando-as mais informativas e envolventes, e assim oferecendo uma vantagem no mercado de narrações esportivas.
 
 #### 4.1.5. Matriz de Riscos
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A Matriz de Risco é uma ferramenta essencial para a gestão de projetos, ajudando equipes e gestores a identificar, analisar e mitigar potenciais riscos que podem impactá-los. O objetivo principal é antecipar e reduzir a probabilidade e o impacto de eventos adversos, garantindo que o projeto avance de forma eficiente e dentro dos parâmetros estabelecidos.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta matriz, cada risco é detalhado com uma análise que descreve suas possíveis consequências e um plano de ação projetado para minimizar ou eliminar os efeitos negativos. A identificação dos riscos inclui desde problemas técnicos e operacionais até questões relacionadas à comunicação e ao comprometimento da equipe. Ao implementar estratégias proativas, a matriz permite uma gestão mais eficaz, possibilitando ajustes rápidos e informados ao longo do ciclo do projeto.
@@ -229,12 +314,56 @@ Remova este bloco ao final
 
 
 #### 4.1.6. Personas
-```
-Posicione aqui suas Personas (indique se são personas que utilizam o 
-modelo e/ou se são afetadas pelo modelo).
 
-Remova este bloco ao final
-```
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; As personas são representações fictícias de usuários ideais baseadas em pesquisas, fundamentais para guiar estratégias no desenvolvimento de um produto. Elas permitem que empresas e equipes compreendam profundamente as necessidades, comportamentos e objetivos de seus clientes, facilitando a criação de experiências mais personalizadas e eficazes. Ao alinhar produtos e serviços à produção das personas, as organizações podem melhorar a conformidade do projeto com as expectativas do cliente, tornando-se mais próximas de um mercado cada vez mais orientado pelo consumidor.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Em uma pesquisa de campo realizada no dia 12/08, entrevistamos especialistas no contexto do futebol, como Eudes Viana, narrador da Band, e Carlos Vinícius, técnico do River Plate de Andrelândia, Minas Gerais. No entanto, as respostas dos entrevistados indicaram que as personas mencionadas não foram selecionadas com base nas suas contribuições. Ao entrar em contato com Eudes Viana, narrador da Band, ele afirmou que, atualmente, não vê aplicabilidade para o nosso projeto em seu trabalho. Ele explicou que utiliza apenas um pequeno banco de dados com informações passadas dos jogadores e não considera relevante fazer previsões durante as partidas. Da mesma forma, Carlos Vinícius mencionou que o uso de inteligência artificial para auxiliar nos treinos dos jogadores apresenta dificuldades práticas. Ele citou como exemplo o caso dos atacantes, que costumam receber mais bolas, mas observou que com a IA, isso se torna mais complicado.
+
+
+
+
+<div align="center">
+  <sub>Figura X - Persona 1 (Rafael Silva)</sub>
+<img src="../assets/negocios/personas/rafael.png" alt="Persona 1 (Rafael Silva)">
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+<div align="center">
+  <sub>Figura X - Persona 2 (Ryan Ramos)</sub>
+<img src="../assets/negocios/personas/persona2.png" alt="Persona 2 (Ryan Ramos)">
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+<div align="center">
+  <sub>Figura X - Persona 3 (Ricardo Lenz)</sub>
+<img src="../assets/negocios/personas/ricardo.png" alt="Persona 3 (Ricarod Lenz)">
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Sendo assim, a partir das personas é possível “prever” as experiências e comportamentos dos usuários, de maneira que foi produzido três personas, tal qual todas possuem seus propósitos e dores. Nessa perspectiva, é viável perceber que tais representações fazem uma tangente com o desenvolvimento do projeto e  cada uma conecta suas necessidades com as tecnologias que serão apresentadas dessa forma:
+
+- Rafael Silva
+Rafael como um fã e acompanhador de futebol, representa o utilizador do modelo que usaria suas previsões e estatísticas para conseguir melhor eficiência em seus palpites.
+
+- Ryan Ramos
+Ryan, como um Analista de Desempenho, seria um usuário ávido da previsão e avaliação de dados da ferramenta. Nesse sentido, potencializaria a eficiência do seu trabalho, pois aumentaria o número de informações e conhecimento sobre os atletas e dados sobre sua área de trabalho.
+
+- Ricardo Lenz 
+Formado em Engenharia Agronômica, Ricardo usaria o modelo preditivo para integrar com seu atual negócio agropecuário, prevendo possíveis pragas e falhas em equipamentos.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sendo assim, visando atingir as personas abordadas acima com nosso projeto de forma a mitigar suas dores e suprir suas motivações e objetivos, a solução que discutimos e foi proposta foi a seguinte:
+
+<div align="center">
+  <sub>Figura X - Descrição da Solução</sub>
+<img src="../assets/negocios/solução.png" alt="Persona 3 (Ricarod Lenz)">
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, a partir de um modelo preditivo e inteligência artificial poderemos prever os dados das partidas, fornecendo importantes informações para as personas, o que, no fim, resultará em um projeto analgésico para as dores dessas personas e que vise atingir seus objetivos.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Portanto, a utilização das personas aumenta a proximidade do serviço com seus usuários, fazendo com que a tecnologia desenvolvida alcance uma maior eficácia na tomada de decisões e na personalização da experiência do usuário.
+
+
 
 #### 4.1.7. Jornadas do Usuário
 ```
@@ -246,17 +375,18 @@ Remova este bloco ao final
 #### 4.1.8 Política de Privacidade
 **Última atualização: Agosto de 2024.**
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A Política de Privacidade é um documento que descreve como uma empresa coleta, usa, compartilha e protege as informações pessoais dos usuários. Sendo importante para garantir transparência nas práticas de tratamento dos dados, auxiliando as pessoas a entenderem como suas informações serão utilizadas e quais direitos possuem em relação a esses dados. A Política abrange amplamente sobre assuntos como, quais tipos de dados são coletados, as finalidades dessa coleta, com quem essas informações podem ser compartilhados e as medidas de segurança adotadas para protegê-los.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A Política de Privacidade é um documento que descreve como uma empresa coleta, usa, compartilha e protege as informações pessoais dos usuários[[15]](#6-referências). Sendo importante para garantir transparência nas práticas de tratamento dos dados, auxiliando as pessoas a entenderem como suas informações serão utilizadas e quais direitos possuem em relação a esses dados. A Política abrange amplamente sobre assuntos como, quais tipos de dados são coletados, as finalidades dessa coleta, com quem essas informações podem ser compartilhados e as medidas de segurança adotadas para protegê-los.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este documento é valioso ao usuário, por estabelecer confiança entre a companhia e seus clientes, demonstrando o compromisso da empresa com a privacidade e a proteção das informações pessoais. Ela também detalha os direitos dos indivíduos sobre seus dados, como o acesso, correção e a exclusão deles, além de explicar como a organização atende às exigências legais em relação à proteção de dados.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este documento é valioso ao usuário, por estabelecer confiança entre a companhia e seus clientes, demonstrando o compromisso da empresa com a privacidade e a proteção das informações pessoais. Ela também detalha os direitos dos indivíduos sobre seus dados, como o acesso, correção e a exclusão deles, além de explicar como a organização atende às exigências legais em relação à proteção de dados[[16]](#6-referências).
 
 <br>
 
-
-**IBM BRASIL-INDÚSTRIA E SERVIÇOS DE INFORMÁTICA LTDA.** -->
+**IBM BRASIL-INDÚSTRIA E SERVIÇOS DE INFORMÁTICA LTDA.**
 
 <!-- Informações gerais sobre a empresa/organização -->
-A IBM BRASIL-INDÚSTRIA E SERVIÇOS DE INFORMÁTICA LTDA., pessoa jurídica de direito privado, com sede na Av. Paulista, 726 - 17º andar, conjunto 1707d - Bela Vista - São Paulo, Brasil, 01310-910, inscrita no CNPJ/MF sob o nº 33.372.251/0001-03, zela pela segurança e proteção de dados de todos os seus clientes, parceiros, fornecedores e usuários do site ibm.com/br-pt e qualquer outro site e/ou aplicativo operado pela empresa.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A IBM BRASIL-INDÚSTRIA E SERVIÇOS DE INFORMÁTICA LTDA., pessoa jurídica de direito privado, com sede na Av. Paulista, 726 - 17º andar, conjunto 1707d - Bela Vista - São Paulo, Brasil, 01310-910, inscrita no CNPJ/MF sob o nº 33.372.251/0001-03, zela pela segurança e proteção de dados de todos os seus clientes, parceiros, fornecedores e usuários do site ibm.com/br-pt e qualquer outro site e/ou aplicativo operado pela empresa.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O grupo StrikersAI, estudantes na faculdade Inteli (Instituto de Tecnologia e Liderança), em parceria com a IBM BRASIL-INDÚSTRIA E SERVIÇOS DE INFORMÁTICA LTDA., está comprometida com a proteção dos dados pessoais em conformidade com a Lei Geral de Proteção de Dados Pessoais (LGPD). Trabalhamos em conjunto com a IBM para assegurar que todas as práticas de tratamento de dados, desde a coleta até o armazenamento, sigam rigorosamente as disposições legais aplicáveis. Nosso objetivo é garantir que as informações dos usuários sejam tratadas de forma transparente, segura e em conformidade com as exigências regulatórias, oferecendo total confiança aos nossos clientes e parceiros.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Esta Política de Privacidade (“Política de Privacidade”) destina-se a informá-lo sobre o modo como nós utilizamos e divulgamos informações coletadas em suas visitas à nossa empresa e em mensagens que trocamos com você (“Comunicações”).
 
@@ -338,7 +468,6 @@ Na navegação geral na empresa, nós poderemos coletar:
 
 - Com a(s) empresa(s) parceira(s) que você selecionar ou optar em enviar os seus dados, dúvidas, perguntas, etc, bem como com provedores de serviços ou parceiros para gerenciar ou suportar certos aspectos de nossas operações comerciais em nosso nome. Esses provedores de serviços ou parceiros podem estar localizados nos Estados Unidos, na Argentina, no Brasil ou em outros locais globais, incluindo servidores para homologação e produção, e prestadores de serviços de hospedagem e armazenamento de dados, gerenciamento de fraudes, suporte ao cliente, personalização de conteúdo, atividades de publicidade e marketing (incluindo publicidade digital e personalizada) e serviços de TI, por exemplo;
 - Com terceiros, com o objetivo de nos ajudar a gerenciar a empresa;
-
 - Com terceiros, na hipótese de qualquer reorganização, fusão, venda, joint venture, cessão, transferência ou outra disposição de toda ou qualquer parte do nosso negócio, ativos ou ações (inclusive em relação a qualquer falência ou processos semelhantes);
 - Para atender a solicitações de autoridades públicas e governamentais, bem como atender a exigências de órgãos regulatórios, processos judiciais ou quando a lei assim o exigir;
 - Para outras finalidades, com o seu consentimento específico e prévio.
@@ -390,10 +519,12 @@ Na navegação geral na empresa, nós poderemos coletar:
 ### Contato
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Se você tiver qualquer dúvida sobre esta Política de Privacidade ou nossas práticas de privacidade, entre em contato com nosso DPO (Data Protection Officer).<br>
-Linkedin do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fabiol/ 
+LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fabiol/ 
 <br>(Acesso em: 13 ago. 2024).
 
 **Estamos à disposição para quaisquer esclarecimentos adicionais e agradeço pela confiança na StrikersAI.**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A Política de Privacidade da StrikersAI, desenvolvida em conjunto com a IBM, tem como objetivo principal assegurar a proteção dos dados pessoais de nossos usuários, de acordo com a Lei Geral de Proteção de Dados Pessoais (LGPD). O nosso objetivo é assegurar que as informações sejam tratadas de forma transparente e segura, seguindo as normas legais vigentes. Dessa forma, queremos aumentar a confiança dos usuários, demonstrando nosso empenho em proteger seus dados e respeitar os direitos de cada um.
 
 ### 4.2. Compreensão dos Dados
 
@@ -505,21 +636,49 @@ Remova este bloco ao final
 
 [7] Preocupação dos brasileiros com o planeta afeta consumo e 73% estão mudando para opções sustentáveis. Disponível em: <https://exame.com/esg/preocupacao-dos-brasileiros-com-o-planeta-afeta-consumo-e-73-estao-mudando-para-opcoes-sustentaveis/>. Acesso em: 14 ago. 2024.
 
-[8] 
+[8]PRIME, G. W. How Location Technology Helps Real Madrid Improve Team Performance. Disponível em: <https://www.geospatialworld.net/prime/case-study/location-and-business-intelligence/how-location-technology-helps-real-madrid-improve-team-performance-2/>. Acesso em: 15 ago. 2024.
 
-[9]
 
-[10]
+[9]THE4. Quais são as cinco forças de Porter da International Business Machines Corporation (IBM)? Disponível em: <https://dcf.fm/pt/products/ibm-porters-five-forces-analysis>. Acesso em: 16 ago. 2024.
 
-[11]
 
-[12]
+[10]ADRIANA DE LUCA. Pandemia impacta produção de microchips e faz preço de eletroeletrônico subir. Disponível em: <https://www.cnnbrasil.com.br/tecnologia/pandemia-impacta-producao-de-microchips-e-faz-preco-de-eletroeletronico-subir/>. Acesso em: 16 ago. 2024.
 
-[13]
+‌
+[11]Receita da IBM cai 5,4% no 2º trimestre; mas serviços de nuvem crescem 30%. Disponível em: https://www.cnnbrasil.com.br/tecnologia/receita-da-ibm-cai-5-4-no-2-trimestre-mas-servicos-de-nuvem-crescem-30/. Acesso em: 15 ago. 2024.
 
-[14]
+[12]DatacenterDynamics. Receita da Microsoft Cloud supera 31.8 bilhões de dólares no trimestre. Disponível em: https://www.datacenterdynamics.com/br/not%C3%ADcias/receita-da-microsoft-cloud-supera-318-bilhoes-de-dolares-no-trimestre/. Acesso em: 15 ago. 2024.
 
-[15] NOGUEIRA, P. VAR estreou no Brasil há 6 anos: veja em qual jogo foi e a 1a polêmica. Disponível em: <https://gizmodo.uol.com.br/var-estreou-no-brasil-ha-6-anos-veja-em-qual-jogo-foi-e-a-1a-polemica/>. Acesso em: 14 ago. 2024.
+[13] DatacenterDynamics. Receita da Microsoft Cloud supera 31.8 bilhões de dólares no trimestre. Disponível em: https://www.datacenterdynamics.com/br/not%C3%ADcias/receita-da-microsoft-cloud-supera-318-bilhoes-de-dolares-no-trimestre/. Acesso em: 15 ago. 2024.
+
+[14] NOGUEIRA, P. VAR estreou no Brasil há 6 anos: veja em qual jogo foi e a 1a polêmica. Disponível em: <https://gizmodo.uol.com.br/var-estreou-no-brasil-ha-6-anos-veja-em-qual-jogo-foi-e-a-1a-polemica/>. Acesso em: 14 ago. 2024.
+
+[15] Lei Geral de Proteção de Dados Pessoais (LGPD), LEI Nº 13.709, DE 14 DE AGOSTO DE 2018. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm>. Acesso em: 15 ago. 2024.
+
+[16] LGPD: 13 conceitos básicos para começar a entender. Disponível em: <https://institutolegado.org/blog/lgpd-13-conceitos-basicos-para-comecar-a-entender/?gad_source=1&gclid=Cj0KCQjwq_G1BhCSARIsACc7NxqYlWyJx62AVPXQGt7EtpAkqxGrWZiQGooHsws1PukPo-k3KdeiE1oaAuflEALw_wcB>. Acesso em: 15 ago. 2024.
+
+<!-- referências da seção da analise swot -->
+[1] Akhtar, Omar, et al. “World’s Most Admired Companies: IBM Ranks No. 6.” CNNMoney, money.cnn.com/magazines/fortune/most-admired/2013/snapshots/225.html.
+
+[2] ---. “Watson, Jeopardy! Champion | IBM.” Www.ibm.com, www.ibm.com/history/watson-jeopardy.
+
+[3] “IBM Lidera O Ranking de Patentes Dos EUA Pelo 28o Ano Consecutivo, Com Inovações Em Inteligência Artificial, Nuvem Híbrida, Computação Quântica E Cibersegurança.” IBM Comunica, 12 Jan. 2021, www.ibm.com/blogs/ibm-comunica/ibm-lidera-ranking-de-patentes-dos-eua/.
+
+[4] da. “IBM Conclui a Compra Da Red Hat Por US$ 34 Bilhões.” G1, 9 July 2019, g1.globo.com/economia/tecnologia/noticia/2019/07/09/ibm-conclui-a-compra-da-red-hat-por-us-34-bilhoes.ghtml. Accessed 16 Aug. 2024.
+
+[5] IBM. “International Scope of IBM | IBM.” Www.ibm.com, www.ibm.com/history/international-scope.
+
+[6] “How IBM Makes Most of Its Money Might Surprise You, and Excite You.” Yahoo Finance, 18 Mar. 2024, finance.yahoo.com/news/ibm-makes-most-money-might-131500463.html.
+
+[7] “Leading a Digital Transformation: The Challenges and the Promise.” IBM Blogs - Canada, 1 Feb. 2021, www.ibm.com/blogs/ibm-canada/2021/02/leading-a-digital-transformation-the-challenges-and-the-promise/.
+
+[8] Finn, Teaganne. “Digital Transformation Examples.” IBM Blog, 29 Jan. 2024, www.ibm.com/blog/digital-transformation-examples/.
+
+[9] “Soluções de Sustentabilidade Empresarial | IBM.” Www.ibm.com, www.ibm.com/br-pt/sustainability.
+
+[10] chm. “A Brief History of IBM’s Quantum Computers.” Livebook, 19 Aug. 2022, livebookai.com/post/7q9epv6bm3vd4zma. Accessed 16 Aug. 2024.
+
+
 
 ## <a name="attachments"></a>Anexos
 ```
