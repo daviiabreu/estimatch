@@ -139,7 +139,7 @@ Remova este bloco ao final
 &nbsp;&nbsp;&nbsp;&nbsp;A análise SWOT é uma ferramenta estratégica amplamente utilizada para avaliar os aspectos internos e externos de uma empresa ou projeto. "SWOT" representa Strengths (Forças), Weaknesses (Fraquezas), Opportunities (Oportunidades) e Threats (Ameaças). As forças e fraquezas são fatores internos, como recursos e capacidades da empresa, enquanto as oportunidades e ameaças são fatores externos, como tendências de mercado. Essa ferramenta permite às empresas identificarem pontos de melhoria, explorarem novas oportunidades e mitigarem riscos, facilitando a tomada de decisões estratégicas. Com a finalidade de compreender o cenário em que a empresa se encontra e como ela se posiciona, a análise SWOT foi criada e está representada na imagem e no quadro explicativo abaixo:
 
 <div align="center">
-  <sub>Figura X - Analise SWOT</sub>
+  <sub>Figura 2 - Analise SWOT</sub>
 <img src="../assets/negocios/swot.png" alt="Cinco Forças de Porter">
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
@@ -195,7 +195,7 @@ Remova este bloco ao final
 
 
 <div align="center">
-  <sub>Figura x - Templete do Canvas de Proposta de Valor  </sub>
+  <sub>Figura 3 - Templete do Canvas de Proposta de Valor  </sub>
 <img src="../assets/negocios/canvas.png" alt="canvas">
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
@@ -272,7 +272,7 @@ Remova este bloco ao final
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O uso desta ferramenta não só facilita a tomada de decisões mais bem fundamentadas, mas também promove um ambiente de trabalho mais seguro e organizado, contribuindo para a realização bem-sucedida dos objetivos do projeto (Figura X).
 
 <div align="center">
-<sub>Figura X - Matriz de Risco do projeto ESTIMATCH</sub>
+<sub>Figura 4 - Matriz de Risco do projeto ESTIMATCH</sub>
 <img src="/assets/negocios/matriz.png" width="100%">
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
@@ -323,19 +323,19 @@ Remova este bloco ao final
 
 
 <div align="center">
-  <sub>Figura X - Persona 1 (Rafael Silva)</sub>
+  <sub>Figura 5 - Persona 1 (Rafael Silva)</sub>
 <img src="../assets/negocios/personas/rafael.png" alt="Persona 1 (Rafael Silva)">
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
 <div align="center">
-  <sub>Figura X - Persona 2 (Ryan Ramos)</sub>
+  <sub>Figura 6 - Persona 2 (Ryan Ramos)</sub>
 <img src="../assets/negocios/personas/persona2.png" alt="Persona 2 (Ryan Ramos)">
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
 <div align="center">
-  <sub>Figura X - Persona 3 (Ricardo Lenz)</sub>
+  <sub>Figura 7 - Persona 3 (Ricardo Lenz)</sub>
 <img src="../assets/negocios/personas/ricardo.png" alt="Persona 3 (Ricarod Lenz)">
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
@@ -354,7 +354,7 @@ Formado em Engenharia Agronômica, Ricardo usaria o modelo preditivo para integr
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sendo assim, visando atingir as personas abordadas acima com nosso projeto de forma a mitigar suas dores e suprir suas motivações e objetivos, a solução que discutimos e foi proposta foi a seguinte:
 
 <div align="center">
-  <sub>Figura X - Descrição da Solução</sub>
+  <sub>Figura 8 - Descrição da Solução</sub>
 <img src="../assets/negocios/solução.png" alt="Persona 3 (Ricarod Lenz)">
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
