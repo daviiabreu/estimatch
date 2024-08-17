@@ -148,27 +148,27 @@ Remova este bloco ao final
 
 ## Forças (Strengths)
 
-**Marca Global e Reputação:**  A IBM é amplamente reconhecida como uma das marcas mais confiáveis e respeitadas no setor de tecnologia, posicionando-se em 6º lugar no ranking das 50 empresas mais admiradas do mundo[17]. Sua longa história de inovação e qualidade a posiciona como uma líder no mercado de tecnologia.
+**Marca Global e Reputação:**  A IBM é amplamente reconhecida como uma das marcas mais confiáveis e respeitadas no setor de tecnologia, posicionando-se em 6º lugar no ranking das 50 empresas mais admiradas do mundo[[15]](#6-referências). Sua longa história de inovação e qualidade a posiciona como uma líder no mercado de tecnologia.
 
 
-**Portfólio Diversificado:** A IBM possui um portfólio abrangente que inclui software, hardware, serviços de TI, consultoria, soluções de computação em nuvem e inteligência artificial. Exemplos incluem o IBM Watson, que trouxe mudanças significativas ao vencer o Jeopardy!, uma competição de conhecimentos gerais transmitida na televisão em 2011[18], e o IBM Cloud, que oferece uma plataforma de nuvem híbrida.
+**Portfólio Diversificado:** A IBM possui um portfólio abrangente que inclui software, hardware, serviços de TI, consultoria, soluções de computação em nuvem e inteligência artificial. Exemplos incluem o IBM Watson, que trouxe mudanças significativas ao vencer o Jeopardy!, uma competição de conhecimentos gerais transmitida na televisão em 2011[[16]](#6-referências), e o IBM Cloud, que oferece uma plataforma de nuvem híbrida.
 
 
-**Inovação e Pesquisa:**  A IBM é conhecida por seu compromisso com a inovação, evidenciado por seu investimento em pesquisa e desenvolvimento (P&D). A empresa frequentemente lidera o número de patentes registradas[19], especialmente em áreas como IA e computação quântica, onde o IBM Quantum é um exemplo de liderança tecnológica.
+**Inovação e Pesquisa:**  A IBM é conhecida por seu compromisso com a inovação, evidenciado por seu investimento em pesquisa e desenvolvimento (P&D). A empresa frequentemente lidera o número de patentes registradas[[17]](#6-referências), especialmente em áreas como IA e computação quântica, onde o IBM Quantum é um exemplo de liderança tecnológica.
 
 
-**Aquisições Estratégicas:** A aquisição da Red Hat é um exemplo de como a IBM se posiciona para ser uma líder em tecnologias emergentes, especialmente em nuvem híbrida, mercado considerado estratégico e transformado em uma das principais fontes de renda da empresa[20].
+**Aquisições Estratégicas:** A aquisição da Red Hat é um exemplo de como a IBM se posiciona para ser uma líder em tecnologias emergentes, especialmente em nuvem híbrida, mercado considerado estratégico e transformado em uma das principais fontes de renda da empresa[[18]](#6-referências).
 
 
 **Parcerias e Alianças:** A IBM possui uma vasta rede de parcerias que fortalece sua oferta de serviços, expande seu alcance global e destaca sua capacidade de adaptação e colaboração em diferentes setores. Um exemplo famoso é a cooperação com a Apple para o desenvolvimento de soluções empresariais móveis.
 
-**Amplo Alcance Global:** A IBM opera em mais de 170 países[21], o que lhe confere uma base sólida e presença significativa em mercados emergentes e desenvolvidos. Sua infraestrutura global a coloca em uma posição vantajosa para atender grandes corporações multinacionais.
+**Amplo Alcance Global:** A IBM opera em mais de 170 países[[19]](#6-referências), o que lhe confere uma base sólida e presença significativa em mercados emergentes e desenvolvidos. Sua infraestrutura global a coloca em uma posição vantajosa para atender grandes corporações multinacionais.
 
 <br>
 
 ## Fraquezas (Weaknesses)
 
-**Queda de Receita em Segmentos-chave:** Com a mudança de foco para outras áreas, a IBM viu seu antigo foco principal, o hardware, perder relevância, impactando o desempenho financeiro geral da empresa. A IBM tem enfrentado dificuldades em revitalizar esses setores em meio à transição para modelos de negócios digitais[22].
+**Queda de Receita em Segmentos-chave:** Com a mudança de foco para outras áreas, a IBM viu seu antigo foco principal, o hardware, perder relevância, impactando o desempenho financeiro geral da empresa. A IBM tem enfrentado dificuldades em revitalizar esses setores em meio à transição para modelos de negócios digitais[[20]](#6-referências).
 
 
 **Imitabilidade de Produtos:** Muitos produtos e serviços da IBM podem ser facilmente imitados por concorrentes, especialmente em um mercado competitivo como o de TI. Por exemplo, o IBM Power Systems enfrenta concorrência direta da Dell EMC PowerEdge, enquanto o IBM zSystems compete com o HPE Superdome Flex. No campo da nuvem, a IBM Cloud disputa espaço com gigantes como AWS, Microsoft Azure e Google Cloud Platform, o que reduz sua vantagem competitiva e pressiona suas margens de lucro.
@@ -180,13 +180,13 @@ Remova este bloco ao final
 
 **Expansão da Computação em Nuvem:** Com a aquisição da Red Hat, a IBM está bem posicionada para se beneficiar do crescimento contínuo do mercado de computação em nuvem, especialmente em soluções de nuvem híbrida. A demanda por infraestrutura em nuvem que combina ambientes públicos e privados é uma grande oportunidade.
 
-**Transformação Digital:** Apesar de terem algumas dificuldades no quesito de aderência da transformação digital, por conta das mudanças bruscas da gestão organizacional das empresas[23], a necessidade de transformação digital em indústrias como saúde, finanças e manufatura oferece uma grande oportunidade para os serviços de consultoria da IBM. A crescente digitalização desses setores demanda soluções inovadoras que a IBM está bem posicionada para oferecer. Um exemplo disso é a plataforma bancária inteligente de integração de dados em parceria com o State Bank of India (SBI)[24], onde foram envolvidos processos de modernização de infraestrutura, IA, segurança e compliance, automação de processos e resiliência operacional.
+**Transformação Digital:** Apesar de terem algumas dificuldades no quesito de aderência da transformação digital, por conta das mudanças bruscas da gestão organizacional das empresas[[21]](#6-referências), a necessidade de transformação digital em indústrias como saúde, finanças e manufatura oferece uma grande oportunidade para os serviços de consultoria da IBM. A crescente digitalização desses setores demanda soluções inovadoras que a IBM está bem posicionada para oferecer. Um exemplo disso é a plataforma bancária inteligente de integração de dados em parceria com o State Bank of India (SBI)[[22]](#6-referências), onde foram envolvidos processos de modernização de infraestrutura, IA, segurança e compliance, automação de processos e resiliência operacional.
 
 
-**Soluções Sustentáveis:** A demanda crescente por tecnologias sustentáveis oferece à IBM a oportunidade de desenvolver soluções ecológicas, como o uso de IA para otimizar operações e reduzir emissões de gases do efeito estufa. Iniciativas como o IBM Green Horizon mostram o compromisso da empresa com a sustentabilidade[25].
+**Soluções Sustentáveis:** A demanda crescente por tecnologias sustentáveis oferece à IBM a oportunidade de desenvolver soluções ecológicas, como o uso de IA para otimizar operações e reduzir emissões de gases do efeito estufa. Iniciativas como o IBM Green Horizon mostram o compromisso da empresa com a sustentabilidade[[23]](#6-referências).
 
 
-**Computação Quântica:** A IBM é pioneira na computação quântica[26]. Com o IBM Quantum, a empresa tem a oportunidade de liderar essa revolução tecnológica. À medida que a computação quântica se aproxima da comercialização, a IBM está em uma posição estratégica para dominar este novo campo.
+**Computação Quântica:** A IBM é pioneira na computação quântica[[24]](#6-referências). Com o IBM Quantum, a empresa tem a oportunidade de liderar essa revolução tecnológica. À medida que a computação quântica se aproxima da comercialização, a IBM está em uma posição estratégica para dominar este novo campo.
 
 
 **Transformação constante do mercado tecnológico:** O crescimento da demanda por soluções de IA em diversos setores, como saúde e finanças, oferece uma oportunidade substancial para a empresa ampliar sua participação de mercado, visto que em diversos cenários, a IBM se adaptou rapidamente ao mercado. Um exemplo recente é a criação da Kyndryl em 2021, quando a IBM separou sua divisão de serviços de infraestrutura gerenciada. Essa decisão estratégica permitiu à IBM concentrar seus recursos e esforços em áreas de alto crescimento, como inteligência artificial, nuvem híbrida e computação quântica, ao invés de continuar operando em um negócio tradicional de menor crescimento. Essa movimentação exemplifica a capacidade da IBM de reorientar seu foco para capturar novas oportunidades no mercado tecnológico em constante evolução.
@@ -223,7 +223,7 @@ Remova este bloco ao final
 
 ##### 4.1.3.4. Quais são os benefícios trazidos pela solução proposta?
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, a solução proposta trará inúmeros benefícios, tais como um aumento no engajamento e na experiência dos torcedores durante as partidas, a melhoria na qualidade das análises esportivas, e a otimização do desempenho dos jogadores com base em dados concretos, e o aumento da taxa de vendas da IBM. Esses benefícios não só melhoram a experiência geral do futebol, mas também aumentam o valor comercial do esporte ao atrair mais investimentos e patrocinadores interessados em tecnologias inovadoras no esporte, como foi o caso do surgimento do VAR, que foi utilizado no Brasil pela primeira vez no Campeonato Pernambucano, em 2018[[15]](#6-referências).
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, a solução proposta trará inúmeros benefícios, tais como um aumento no engajamento e na experiência dos torcedores durante as partidas, a melhoria na qualidade das análises esportivas, e a otimização do desempenho dos jogadores com base em dados concretos, e o aumento da taxa de vendas da IBM. Esses benefícios não só melhoram a experiência geral do futebol, mas também aumentam o valor comercial do esporte ao atrair mais investimentos e patrocinadores interessados em tecnologias inovadoras no esporte, como foi o caso do surgimento do VAR, que foi utilizado no Brasil pela primeira vez no Campeonato Pernambucano, em 2018[[25]](#6-referências).
 
 ##### 4.1.3.5. Qual será o critério de sucesso e qual medida será utilizada para avaliar?
 
@@ -363,6 +363,11 @@ Remova este bloco ao final
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; As personas são representações fictícias de usuários ideais baseadas em pesquisas, fundamentais para guiar estratégias no desenvolvimento de um produto. Elas permitem que empresas e equipes compreendam profundamente as necessidades, comportamentos e objetivos de seus clientes, facilitando a criação de experiências mais personalizadas e eficazes. Ao alinhar produtos e serviços à produção das personas, as organizações podem melhorar a conformidade do projeto com as expectativas do cliente, tornando-se mais próximas de um mercado cada vez mais orientado pelo consumidor.
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Em uma pesquisa de campo realizada no dia 12/08, entrevistamos especialistas no contexto do futebol, como Eudes Viana, narrador da Band, e Carlos Vinícius, técnico do River Plate de Andrelândia, Minas Gerais. No entanto, as respostas dos entrevistados indicaram que as personas mencionadas não foram selecionadas com base nas suas contribuições. Ao entrar em contato com Eudes Viana, narrador da Band, ele afirmou que, atualmente, não vê aplicabilidade para o nosso projeto em seu trabalho. Ele explicou que utiliza apenas um pequeno banco de dados com informações passadas dos jogadores e não considera relevante fazer previsões durante as partidas. Da mesma forma, Carlos Vinícius mencionou que o uso de inteligência artificial para auxiliar nos treinos dos jogadores apresenta dificuldades práticas. Ele citou como exemplo o caso dos atacantes, que costumam receber mais bolas, mas observou que com a IA, isso se torna mais complicado.
+
+
+
+
 <div align="center">
   <sub>Figura 5 - Persona 1 (Rafael Silva)</sub>
 <img src="../assets/negocios/personas/rafael.png" alt="Persona 1 (Rafael Silva)">
@@ -416,9 +421,9 @@ Remova este bloco ao final
 #### 4.1.8 Política de Privacidade
 **Última atualização: Agosto de 2024.**
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A Política de Privacidade é um documento que descreve como uma empresa coleta, usa, compartilha e protege as informações pessoais dos usuários[[15]](#6-referências). Sendo importante para garantir transparência nas práticas de tratamento dos dados, auxiliando as pessoas a entenderem como suas informações serão utilizadas e quais direitos possuem em relação a esses dados. A Política abrange amplamente sobre assuntos como, quais tipos de dados são coletados, as finalidades dessa coleta, com quem essas informações podem ser compartilhados e as medidas de segurança adotadas para protegê-los.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A Política de Privacidade é um documento que descreve como uma empresa coleta, usa, compartilha e protege as informações pessoais dos usuários[[26]](#6-referências). Sendo importante para garantir transparência nas práticas de tratamento dos dados, auxiliando as pessoas a entenderem como suas informações serão utilizadas e quais direitos possuem em relação a esses dados. A Política abrange amplamente sobre assuntos como, quais tipos de dados são coletados, as finalidades dessa coleta, com quem essas informações podem ser compartilhados e as medidas de segurança adotadas para protegê-los.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este documento é valioso ao usuário, por estabelecer confiança entre a companhia e seus clientes, demonstrando o compromisso da empresa com a privacidade e a proteção das informações pessoais. Ela também detalha os direitos dos indivíduos sobre seus dados, como o acesso, correção e a exclusão deles, além de explicar como a organização atende às exigências legais em relação à proteção de dados[[16]](#6-referências).
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este documento é valioso ao usuário, por estabelecer confiança entre a companhia e seus clientes, demonstrando o compromisso da empresa com a privacidade e a proteção das informações pessoais. Ela também detalha os direitos dos indivíduos sobre seus dados, como o acesso, correção e a exclusão deles, além de explicar como a organização atende às exigências legais em relação à proteção de dados[[27]](#6-referências).
 
 <br>
 
@@ -679,12 +684,9 @@ Remova este bloco ao final
 
 [8]PRIME, G. W. How Location Technology Helps Real Madrid Improve Team Performance. Disponível em: <https://www.geospatialworld.net/prime/case-study/location-and-business-intelligence/how-location-technology-helps-real-madrid-improve-team-performance-2/>. Acesso em: 15 ago. 2024.
 
-
 [9]THE4. Quais são as cinco forças de Porter da International Business Machines Corporation (IBM)? Disponível em: <https://dcf.fm/pt/products/ibm-porters-five-forces-analysis>. Acesso em: 16 ago. 2024.
 
-
 [10]ADRIANA DE LUCA. Pandemia impacta produção de microchips e faz preço de eletroeletrônico subir. Disponível em: <https://www.cnnbrasil.com.br/tecnologia/pandemia-impacta-producao-de-microchips-e-faz-preco-de-eletroeletronico-subir/>. Acesso em: 16 ago. 2024.
-
 
 [11]Receita da IBM cai 5,4% no 2º trimestre; mas serviços de nuvem crescem 30%. Disponível em: https://www.cnnbrasil.com.br/tecnologia/receita-da-ibm-cai-5-4-no-2-trimestre-mas-servicos-de-nuvem-crescem-30/. Acesso em: 15 ago. 2024.
 
@@ -694,31 +696,31 @@ Remova este bloco ao final
 
 [14] NOGUEIRA, P. VAR estreou no Brasil há 6 anos: veja em qual jogo foi e a 1a polêmica. Disponível em: <https://gizmodo.uol.com.br/var-estreou-no-brasil-ha-6-anos-veja-em-qual-jogo-foi-e-a-1a-polemica/>. Acesso em: 14 ago. 2024.
 
-[15] Lei Geral de Proteção de Dados Pessoais (LGPD), LEI Nº 13.709, DE 14 DE AGOSTO DE 2018. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm>. Acesso em: 15 ago. 2024.
+[15] AKHTAR, O. et al. World’s Most Admired Companies: IBM ranks No. 6. Disponível em: <https://money.cnn.com/magazines/fortune/most-admired/2013/snapshots/225.html>. Acesso em: 16 ago. 2024.
 
-[16] LGPD: 13 conceitos básicos para começar a entender. Disponível em: <https://institutolegado.org/blog/lgpd-13-conceitos-basicos-para-comecar-a-entender/?gad_source=1&gclid=Cj0KCQjwq_G1BhCSARIsACc7NxqYlWyJx62AVPXQGt7EtpAkqxGrWZiQGooHsws1PukPo-k3KdeiE1oaAuflEALw_wcB>. Acesso em: 15 ago. 2024.
+[16] IBM. Watson, Jeopardy! champion | IBM. Disponível em: <https://www.ibm.com/history/watson-jeopardy>. Acesso em: 16 ago. 2024.
 
-[17] Akhtar, Omar, et al. “World’s Most Admired Companies: IBM Ranks No. 6.” CNNMoney, money.cnn.com/magazines/fortune/most-admired/2013/snapshots/225.html.
+[17] IBM lidera o ranking de patentes dos EUA pelo 28o ano consecutivo, com inovações em Inteligência Artificial, Nuvem Híbrida, Computação Quântica e Cibersegurança. Disponível em: <https://www.ibm.com/blogs/ibm-comunica/ibm-lidera-ranking-de-patentes-dos-eua/>. Acesso em: 16 ago. 2024.
 
-[18] ---. “Watson, Jeopardy! Champion | IBM.” Www.ibm.com, www.ibm.com/history/watson-jeopardy.
+[18] DA. IBM conclui a compra da Red Hat por US$ 34 bilhões. Disponível em: <https://g1.globo.com/economia/tecnologia/noticia/2019/07/09/ibm-conclui-a-compra-da-red-hat-por-us-34-bilhoes.ghtml>. Acesso em: 16 ago. 2024.
 
-[19] “IBM Lidera O Ranking de Patentes Dos EUA Pelo 28o Ano Consecutivo, Com Inovações Em Inteligência Artificial, Nuvem Híbrida, Computação Quântica E Cibersegurança.” IBM Comunica, 12 Jan. 2021, www.ibm.com/blogs/ibm-comunica/ibm-lidera-ranking-de-patentes-dos-eua/.
+[19] IBM. International scope of IBM | IBM. Disponível em: <https://www.ibm.com/history/international-scope>.
 
-[20] da. “IBM Conclui a Compra Da Red Hat Por US$ 34 Bilhões.” G1, 9 July 2019, g1.globo.com/economia/tecnologia/noticia/2019/07/09/ibm-conclui-a-compra-da-red-hat-por-us-34-bilhoes.ghtml. Accessed 16 Aug. 2024.
+[20] How IBM Makes Most Of Its Money Might Surprise You, and Excite You. Disponível em: <https://finance.yahoo.com/news/ibm-makes-most-money-might-131500463.html>. Acesso em: 16 ago. 2024.
 
-[21] IBM. “International Scope of IBM | IBM.” Www.ibm.com, www.ibm.com/history/international-scope.
+[21] Leading a Digital Transformation: The Challenges and the Promise. Disponível em: <https://www.ibm.com/blogs/ibm-canada/2021/02/leading-a-digital-transformation-the-challenges-and-the-promise/>. Acesso em: 16 ago. 2024.
 
-[22] “How IBM Makes Most of Its Money Might Surprise You, and Excite You.” Yahoo Finance, 18 Mar. 2024, finance.yahoo.com/news/ibm-makes-most-money-might-131500463.html.
+[22] FINN, T. Digital transformation examples. Disponível em: <https://ibm.com/blog/digital-transformation-examples/>. Acesso em: 16 abr. 2024. 
 
-[23] “Leading a Digital Transformation: The Challenges and the Promise.” IBM Blogs - Canada, 1 Feb. 2021, www.ibm.com/blogs/ibm-canada/2021/02/leading-a-digital-transformation-the-challenges-and-the-promise/.
+[23] Soluções de sustentabilidade empresarial | IBM. Disponível em: <https://ibm.com/br-pt/sustainability>. Acesso em: 16 ago. 2024.
 
-[24] Finn, Teaganne. “Digital Transformation Examples.” IBM Blog, 29 Jan. 2024, www.ibm.com/blog/digital-transformation-examples/.
+[24] CHM. A Brief History of IBM’s Quantum Computers. Disponível em: <https://livebookai.com/post/7q9epv6bm3vd4zma>. Acesso em: 16 ago. 2024.
 
-[25] “Soluções de Sustentabilidade Empresarial | IBM.” Www.ibm.com, www.ibm.com/br-pt/sustainability.
+[25] NOGUEIRA, P. VAR estreou no Brasil há 6 anos: veja em qual jogo foi e a 1a polêmica. Disponível em: https://gizmodo.uol.com.br/var-estreou-no-brasil-ha-6-anos-veja-em-qual-jogo-foi-e-a-1a-polemica/. Acesso em: 14 ago. 2024.
 
-[26] chm. “A Brief History of IBM’s Quantum Computers.” Livebook, 19 Aug. 2022, livebookai.com/post/7q9epv6bm3vd4zma. Accessed 16 Aug. 2024.
+[26] Lei Geral de Proteção de Dados Pessoais (LGPD), LEI Nº 13.709, DE 14 DE AGOSTO DE 2018. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm>. Acesso em: 15 ago. 2024.
 
-
+[27] LGPD: 13 conceitos básicos para começar a entender. Disponível em: <https://institutolegado.org/blog/lgpd-13-conceitos-basicos-para-comecar-a-entender/?gad_source=1&gclid=Cj0KCQjwq_G1BhCSARIsACc7NxqYlWyJx62AVPXQGt7EtpAkqxGrWZiQGooHsws1PukPo-k3KdeiE1oaAuflEALw_wcB>. Acesso em: 15 ago. 2024.
 
 ## <a name="attachments"></a>Anexos
 ```
