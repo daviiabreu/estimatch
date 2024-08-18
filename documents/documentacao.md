@@ -33,11 +33,11 @@
 
 
 #### Objetivos Gerais:
-
-#### Objetivos Específicos:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O objetivo geral deste projeto é criar uma solução que integre modelos preditivos em eventos esportivos, especificamente em partidas de futebol, com o intuito de fornecer previsões para o parceiro. Essa solução será utilizada dentro de estádios para melhorar a experiência dos espectadores, trazendo informações que não são normalmente transmitidas durante as partidas, aumentando o engajamento dos torcedores. Além de, fornecer dados para equipes técnicas, com informações técnica e físicas para prever o desempenho de determinado jogador.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O objetivo da IBM é atuar no contexto de eventos esportivos, como as partidas de futebol, na antecipação de resultados e a análise de desempenho. A aplicação de modelos preditivos permite que essas previsões sejam feitas com precisão, transformando dados históricos e estatísticas em informações para a tomada de decisões. Este projeto visa desenvolver uma solução preditiva que atenda a essas necessidades, utilizando técnicas de aprendizado de máquina para fornecer previsões durante os jogos.
+
+#### Objetivos Específicos:
 
 - **Prever o vencedor da partida**: Desenvolver um modelo capaz de analisar dados históricos e probabilidades para prever qual time tem mais chances de ganhar a partida.
 - **Identificar o autor do primeiro gol**: Implementar algoritmos que possam prever qual jogador é mais provável de marcar o primeiro gol, com base em desempenho passado e condições de jogo.
@@ -100,7 +100,7 @@ Remova este bloco ao final
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Podemos concluir, então, que a IBM é uma empresa bastante completa em relação aos serviços que oferece, tem uma gama e diversidade de concorrentes e apresenta planos futuros condizentes com a própria marca e tendências de mercado, validadas por acontecimentos e estudos recentes, como foi demonstrado acima.
 
 
-#### 4.1.2. Cinco Forças de Porter
+##### 4.1.1.1 Cinco Forças de Porter
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As cinco forças de Porter, elaboradas por Michael Porter, permitem a compreensão da competição em uma indústria ou setor. Elas incluem o poder de barganha dos fornecedores e compradores, a rivalidade entre concorrentes existentes, a ameaça de novos entrantes e a ameaça de produtos ou serviços substitutos. Essa análise é essencial para empresas identificarem oportunidades e ameaças, capacitando-as a desenvolver estratégias que as mantenham competitivas no mercado. A figura 1 situa as 5 forças de Porter da IBM.
 
@@ -204,7 +204,6 @@ Remova este bloco ao final
 
 &nbsp;&nbsp;&nbsp;&nbsp;Concluindo, a análise SWOT da IBM revela uma empresa com uma marca global forte, um portfólio diversificado e um compromisso com a inovação, que se posiciona como líder em várias áreas tecnológicas. No entanto, enfrenta desafios como a queda de receita em segmentos tradicionais e a imitabilidade de seus produtos. O cenário externo apresenta grandes oportunidades, especialmente na computação em nuvem e quântica, enquanto as ameaças incluem a segurança cibernética e regulamentações governamentais. A IBM tem mostrado resiliência e capacidade de adaptação em um mercado em constante evolução, convertendo fraquezas em oportunidades de crescimento, particularmente em áreas emergentes como a inteligência artificial e a sustentabilidade. Esse potencial para inovação contínua sugere que a IBM está bem posicionada para manter sua relevância e liderança no setor tecnológico.
 
-<br><br>
 #### 4.1.3. Planejamento Geral da Solução
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ao longo dessa seção será abordado o planejamento de forma geral da solução, passando pelo problema, motivo pelo qual a este projeto será desenvolvido, até o critério de sucesso para metrificar que o problema foi solucionado com tal ferramenta. Essas informações dão um norte geral à você, leitor, que quer saber de forma resumida sobre o EstiMatch.
@@ -237,11 +236,11 @@ Remova este bloco ao final
 #### 4.1.4. Value Proposition Canvas
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Canvas de Proposta de Valor, é essencial para análise do por que nosso produto é relevante para o consumidor. Ele nos permite identificar e compreender os desafios enfrentados pelos clientes e como criar uma solução que atendada às suas necessidades. Para isso, utilizamos essa ferramenta para examinar as dores do nosso público-alvo, resultando em uma solução que abordará os seus principais problemas. Na imagem a seguir está uma representação do nosso Canvas e após ela terá uma explicação sobre cada tópico representado no templete.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Canvas de Proposta de Valor é essencial para análise do por que nosso produto é relevante para o consumidor. Ele nos permite identificar e compreender os desafios enfrentados pelos clientes e como criar uma solução que atenda às suas necessidades. Para isso, utilizamos essa ferramenta para examinar as dores do nosso público-alvo, resultando em uma solução que abordará os seus principais problemas. Na imagem a seguir está uma representação do nosso Canvas e após ela terá uma explicação sobre cada tópico representado no templete.
 
 
 <div align="center">
-  <sub>Figura 3 - Templete do Canvas de Proposta de Valor  </sub>
+  <sub>Figura 3 - Template do Canvas de Proposta de Valor  </sub>
 <img src="../assets/negocios/canvas.png" alt="canvas">
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
@@ -260,7 +259,7 @@ Remova este bloco ao final
 
 #### 2. Dores do Cliente:
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Aqui, representamos as frustações que o cliente enfrenta ao tentar realizar suas tarefa. Identificar essas dores é crucial para desenvolver soluções eficazes que atendam às necessidades dos clientes. Aqui estão as dores do cliente:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Aqui, representamos as frustações que o cliente enfrenta ao tentar realizar suas tarefa. Identificar essas dores é essencial para desenvolver soluções eficazes que atendam às necessidades dos clientes. Aqui estão as dores do cliente:
 
 - **Falta de Previsões e Estatísticas Precisas:** Os fãs de esportes enfrentam dificuldades para prever resultados e melhorar sua experiência durante as partidas ou obter sucesso em suas apostas devido à falta de acesso a dados completos e previsões detalhadas.
 - **Desengajamento Durante as Transmissões:** Transmissões esportivas muitas vezes não conseguem manter o público engajado, resultando em uma experiência menos emocionante, devido à falta de análises e previsões dos jogos.
@@ -319,7 +318,7 @@ Remova este bloco ao final
 
 <div align="center">
 <sub>Figura 4 - Matriz de Risco do projeto ESTIMATCH</sub>
-<img src="/assets/negocios/matriz.png" width="100%">
+<img src="../assets/negocios/matriz.png" width="100%">
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
@@ -401,11 +400,12 @@ Formado em Engenharia Agronômica, Ricardo usaria o modelo preditivo para integr
 
 <div align="center">
   <sub>Figura 8 - Descrição da Solução</sub>
-<img src="../assets/negocios/solução.png" alt="Persona 3 (Ricarod Lenz)">
+<img src="../assets/negocios/solução.png" alt="Descrição da Solução">
+<br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, a partir de um modelo preditivo e inteligência artificial poderemos prever os dados das partidas, fornecendo importantes informações para as personas, o que, no fim, resultará em um projeto analgésico para as dores dessas personas e que vise atingir seus objetivos.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, a partir de um modelo preditivo e inteligência artificial poderemos prever os dados das partidas, fornecendo importantes informações para as personas, o que, no fim, resultará em um projeto analgésico para as dores dessas personas e que visa atingir seus objetivos.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Portanto, a utilização das personas aumenta a proximidade do serviço com seus usuários, fazendo com que a tecnologia desenvolvida alcance uma maior eficácia na tomada de decisões e na personalização da experiência do usuário.
 
