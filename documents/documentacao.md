@@ -575,7 +575,6 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 ### 4.2. Compreensão dos Dados
 
 #### 4.2.1. Exploração de dados
-```
 Apresentar a estatística descritiva básica de cada coluna, identificar 
 se a coluna é numérica ou categórica e pelo menos 3 gráficos para 
 visualizar a relação entre colunas escolhidas pelo grupo.
@@ -627,7 +626,6 @@ Remova este bloco ao final
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
-```
 
 #### 4.2.2. Pré-processamento dos dados
 ```
