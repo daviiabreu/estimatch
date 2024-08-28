@@ -582,13 +582,13 @@ visualizar a relação entre colunas escolhidas pelo grupo.
 
 Remova este bloco ao final
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A exploração de dados é uma etapa fundamental no processo de análise de dados, pois permite compreender as características gerais do conjunto de dados antes de realizar análises mais aprofundadas ou aplicar técnicas de modelagem. Durante essa fase, são realizadas análises estatísticas descritivas que resumem as principais propriedades das variáveis presentes, como média, mediana, variância, entre outras. Além disso, são geradas visualizações que ajudam a identificar padrões, tendências e possíveis relações entre as variáveis.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A exploração de dados é uma etapa fundamental no processo de análise de dados, pois permite compreender as características gerais do conjunto de dados antes de realizar análises mais aprofundadas ou aplicar técnicas de modelagem. Durante essa fase, são realizadas análises estatísticas descritivas que resumem as principais propriedades das variáveis presentes. Além disso, são geradas visualizações que ajudam a identificar padrões, tendências e possíveis relações entre as variáveis.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As variáveis em um conjunto de dados podem ser divididas em dois tipos principais: numéricas e categóricas.
 
 - Dados Numéricos: São representados por números e frequentemente usados para medir ou quantificar características. Na nossa tabela, muitas colunas contêm dados numéricos. Caso esteja interessado, poderá acessar a nossa tabela completa na documentação.
 
-- Dados Categóricos: São variáveis que representam categorias ou grupos. Em nossa tabela, existem menos dados categóricos, sendo eles: full_name, birthday_GMT, league, position, Current Club, e nationality. A coluna full_name foi convertida em valores numéricos, onde cada jogador foi associado a um número único com base na posição inicial na tabela. Isso foi feito porque modelos de aprendizado de máquina geralmente funcionam melhor com números do que com strings, permitindo um processamento mais eficiente e evitando problemas com dados textuais.
+- Dados Categóricos: São variáveis que representam categorias ou grupos. Em nossa tabela, existem menos dados categóricos, sendo eles: full_name(nome completo), birthday_GMT(dia no aniversário), league(liga), position(posição), Current Club(clube atual), e nationality(nacionalidade). A coluna full_name foi convertida em valores numéricos, onde cada jogador foi associado a um número único com base na posição inicial na tabela. Isso foi feito porque modelos de aprendizado de máquina geralmente funcionam melhor com números do que com strings, permitindo um processamento mais eficiente e evitando problemas com dados textuais.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As colunas position e Current Club também foram convertidas em valores numéricos, atribuindo a cada posição e clube um número específico. Isso facilita a análise e a modelagem, especialmente ao usar algoritmos que exigem variáveis numéricas.
 
@@ -602,7 +602,7 @@ Remova este bloco ao final
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ao utilizar um heatmap, é possível direcionar o foco para as variáveis mais relevantes, otimizando o processo de análise e ajudando a construir modelos mais precisos e eficientes.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O primeiro heatmap proposto pela equipe incluiu as colunas 'goals_home', 'goals_away', 'minutes_played_away', 'minutes_played_home', 'games_started', 'shots_on_target_per90_percentile_overall', e 'rank_in_league_top_attackers'. Essas colunas foram selecionadas porque, na tabela que trata dos dados dos jogadores, a equipe as considerou essenciais para a análise do modelo com o objetivo de identificar se um jogador teria chances de marcar gol ou não.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O primeiro heatmap proposto pela equipe incluiu as colunas goals_home(gols marcados em Casa), goals_away(gols marcados fora de casa), minutes_played_away(minutos Jogados fora de casa), minutes_played_home(minutos jogados fora de casa), games_started(jogos como titular), shots_on_target_per90_percentile_overall(precisão dos chutes (%)), e rank_in_league_top_attackers(ranking de melhores atacantes da liga). Essas colunas foram selecionadas porque, na tabela que trata dos dados dos jogadores, a equipe as considerou essenciais para a análise do modelo com o objetivo de identificar se um jogador teria chances de marcar gol ou não.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas variáveis são importantes por diferentes razões:
 
@@ -619,6 +619,13 @@ Remova este bloco ao final
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas colunas foram escolhidas porque juntas formam um conjunto de indicadores que permitem uma análise do desempenho ofensivo dos jogadores. A análise do heatmap gerado a partir dessas variáveis nos ajudou a identificar padrões de correlação entre elas, como as relações fortes ou fracas que podem existir, guiando a equipe a focar em variáveis específicas que têm maior impacto na capacidade de previsão do modelo.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Dessa forma, ao realizar o gráfico, identificamos continuar aqui com os resultados específicos da análise, como correlações fortes ou fracas identificadas no heatmap e como isso influenciou as decisões subsequentes na modelagem.
+
+<div align="center">
+  <sub>Figura 9 - Correlação entre o rank_in_league_top_attackers e os gols marcados</sub>
+<img src="../assets/graficos/graficoPlayer.png" alt="Descrição da Solução">
+<br>
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
 
 ```
 
@@ -646,14 +653,7 @@ Remova este bloco ao final
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para testar essa hipótese, foi desenvolvido um gráfico de correlação que analisa a relação entre o ranking do jogador na liga e os gols marcados tanto em jogos em casa quanto fora de casa. O objetivo era verificar se um jogador que está classificado como um dos principais artilheiros da liga realmente tende a marcar mais gols em partidas específicas.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os gráficos revelaram que a correlação entre o rank_in_league_top_attackers e os gols marcados (goals_home e goals_away) é, em média, de -0,20. Isso indica uma relação negativa muito fraca entre essas variáveis. Em outras palavras, o fato de um jogador estar bem classificado no ranking dos artilheiros da liga não está fortemente relacionado ao número de gols que ele marca em jogos específicos. Segue abaixo a imagem do gráfico.
-
-<div align="center">
-  <sub>Figura 9 - Correlação entre o rank_in_league_top_attackers e os gols marcados</sub>
-<img src="../assets/graficos/graficoPlayer.png" alt="Descrição da Solução">
-<br>
-<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
-</div>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os gráficos revelaram que a correlação entre o rank_in_league_top_attackers e os gols marcados (goals_home e goals_away) é, em média, de -0,20. Isso indica uma relação negativa muito fraca entre essas variáveis. Em outras palavras, o fato de um jogador estar bem classificado no ranking dos artilheiros da liga não está fortemente relacionado ao número de gols que ele marca em jogos específicos. 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com base nos resultados, a hipótese de que o ranking de um jogador na liga teria um impacto direto no número de gols marcados em casa ou fora não foi confirmada. A relação é muito baixa, o que sugere que outros fatores, além do ranking da liga, são mais determinantes para a performance do jogador em termos de gols. Esse insight pode ser útil para direcionar futuras análises a fim de identificar quais outros indicadores são mais significativos na previsão de gols marcados.
 ```
