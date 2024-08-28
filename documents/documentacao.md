@@ -620,7 +620,7 @@ Remova este bloco ao final
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Dessa forma, ao realizar o gráfico, identificamos continuar aqui com os resultados específicos da análise, como correlações fortes ou fracas identificadas no heatmap e como isso influenciou as decisões subsequentes na modelagem.
 
 <div align="center">
-  <sub>Figura 9 - Correlação entre o rank_in_league_top_attackers e os gols marcados</sub>
+<sub>Figura 9 - Correlação entre o rank_in_league_top_attackers e os gols marcados</sub>
 <img src="../assets/graficos/graficoPlayer.png" alt="Descrição da Solução">
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
@@ -639,7 +639,6 @@ Remova este bloco ao final
 ```
 
 #### 4.2.3. Hipóteses
-```
 Descreva três hipóteses sobre a relação dos dados e o problema.
 Justifique cada uma delas. 
 
@@ -649,12 +648,16 @@ Remova este bloco ao final
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No intuito de entender quais fatores mais influenciam a probabilidade de um jogador marcar um gol, foi selecionado um conjunto de colunas que podem estar diretamente relacionadas a essa questão. A hipótese é que a coluna rank_in_league_top_attackers (que representa o ranking do jogador em comparação a todos os outros atacantes da liga) impacta diretamente as colunas goals_home e goals_away, que contabilizam os gols marcados em casa e fora de casa, respectivamente.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Para tornar a análise mais precisa e relevante, a tabela foi filtrada para comparar apenas os atacantes. Isso foi feito porque a posição de atacante é naturalmente mais voltada para a finalização e o gol, o que torna a análise mais coerente ao focar em jogadores cujo principal objetivo em campo é marcar gols. Analisar outras posições poderia diluir a correlação, uma vez que jogadores de defesa e meio-campo têm responsabilidades diferentes, que não são diretamente comparáveis à de um atacante.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para testar essa hipótese, foi desenvolvido um gráfico de correlação que analisa a relação entre o ranking do jogador na liga e os gols marcados tanto em jogos em casa quanto fora de casa. O objetivo era verificar se um jogador que está classificado como um dos principais artilheiros da liga realmente tende a marcar mais gols em partidas específicas.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para testar essa hipótese, utilizamos o heatmap mostrado anteriormente, para analisar a relação entre o ranking do jogador na liga e os gols marcados tanto em jogos em casa quanto fora de casa. O objetivo era verificar se um jogador que está classificado como um dos principais artilheiros da liga realmente tende a marcar mais gols em partidas específicas.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os gráficos revelaram que a correlação entre o rank_in_league_top_attackers e os gols marcados (goals_home e goals_away) é, em média, de -0,20. Isso indica uma relação negativa muito fraca entre essas variáveis. Em outras palavras, o fato de um jogador estar bem classificado no ranking dos artilheiros da liga não está fortemente relacionado ao número de gols que ele marca em jogos específicos. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O gráfico gerado pelo heatmap apresenta valores de correlação que variam entre 1 e -0,2. Um valor de 1 representa uma correlação positiva muito forte, o que significa que as variáveis envolvidas estão altamente relacionadas, e ambas tendem a aumentar ou diminuir simultaneamente. Já um valor de -0,2 indica uma correlação negativa muito fraca, sugerindo que as variáveis não têm uma relação significativa entre si. Nesse caso, quando uma variável aumenta, a outra tende a diminuir ligeiramente, mas essa relação é tão fraca que praticamente não se pode inferir uma tendência consistente entre as variáveis.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Entre esses dois extremos, valores mais próximos de 1 indicam relações mais fortes, enquanto valores mais próximos de 0 sugerem pouca ou nenhuma correlação. Por exemplo, um valor de 0,5 indicaria uma correlação moderada, onde existe alguma tendência de que as variáveis aumentem ou diminuam juntas, mas essa relação não é tão forte quanto um valor próximo de 1. De forma semelhante, um valor de -0,2 indicaria uma correlação negativa moderada, onde um aumento em uma variável tende a estar associado a uma diminuição na outra, mas também sem uma relação forte.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os gráficos revelaram que a correlação entre a variável rank_in_league_top_attackers e os gols marcados (goals_home e goals_away) é, em média, de -0,20. Isso indica uma relação negativa muito fraca entre essas variáveis. Em outras palavras, o fato de um jogador estar bem classificado no ranking dos artilheiros da liga não está fortemente relacionado ao número de gols que ele marca em jogos específicos. Isso sugere que outros fatores, além da posição no ranking, podem ter maior influência no número de gols que um jogador marca em partidas individuais.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com base nos resultados, a hipótese de que o ranking de um jogador na liga teria um impacto direto no número de gols marcados em casa ou fora não foi confirmada. A relação é muito baixa, o que sugere que outros fatores, além do ranking da liga, são mais determinantes para a performance do jogador em termos de gols. Esse insight pode ser útil para direcionar futuras análises a fim de identificar quais outros indicadores são mais significativos na previsão de gols marcados.
-```
+
 
 ### 4.3. Preparação dos Dados e Modelagem
 ```
