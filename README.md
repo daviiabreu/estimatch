@@ -111,7 +111,6 @@ Descreva aqui os requisitos e os passos necessários para execução dos noteboo
     * [sprint 2] Análise exploratória e levantamento de hipóteses
 * 0.1.3 - 16/08/2024
     * [sprint 1] Documentação de entendimento do negócio
-    * [sprint 1] Wireframe da dashboard
     * [sprint 1] Desenvolvimento das personas
 
 ## 📋 Licença/License
