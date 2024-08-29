@@ -612,22 +612,23 @@ Remova este bloco ao final
 
 - games_started: Reflete o número de jogos que o jogador começou como titular. Jogadores que começam mais partidas tendem a ter mais tempo em campo e, portanto, mais chances de contribuir ofensivamente, sendo esse um fator relevante na análise.
 
-- shots_on_target_per90_percentile_overall: Representa a eficiência do jogador em acertar o gol em suas tentativas, normalizado por 90 minutos e comparado com outros jogadores. Essa métrica é essencial para avaliar a qualidade das finalizações, um fator crítico para prever se um jogador é propenso a marcar gols.
 
 - rank_in_league_top_attackers: Classifica o jogador em relação aos principais atacantes da liga. Essa métrica oferece uma visão geral da posição do jogador em comparação com seus pares, ajudando a identificar aqueles com maior potencial de marcar gols.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas colunas foram escolhidas porque juntas formam um conjunto de indicadores que permitem uma análise do desempenho ofensivo dos jogadores. A análise do heatmap gerado a partir dessas variáveis nos ajudou a identificar padrões de correlação entre elas, como as relações fortes ou fracas que podem existir, guiando a equipe a focar em variáveis específicas que têm maior impacto na capacidade de previsão do modelo.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Dessa forma, ao realizar o gráfico, identificamos continuar aqui com os resultados específicos da análise, como correlações fortes ou fracas identificadas no heatmap e como isso influenciou as decisões subsequentes na modelagem.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, ao realizar o gráfico, identificamos resultados específicos da análise, como correlações fortes ou fracas identificadas no heatmap e como isso influenciou as decisões subsequentes na modelagem. Segue abaixo o gráfico do heatmap.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O objetivo desta análise é explorar como o tempo de minutos jogados dos atacantes na liga influencia o número de gols marcados, tanto em partidas em casa quanto fora. Para isso, foram selecionadas variáveis-chave que incluem não apenas o ranking, mas também minutos jogados, jogos como titular, e precisão dos chutes, entre outros. A hipótese principal é que um jogador com um maior tempo jogado na liga tende a marcar mais gols, tanto em casa quanto fora.
 
 <div align="center">
-  <sub>Figura 9 - Correlação entre o rank_in_league_top_attackers e os gols marcados</sub>
-<img src="../assets/graficos/graficoPlayer.png" alt="Descrição da Solução">
+<sub>Figura 9 - Correlação de estastísticas dos atacantes</sub>
+<img src="../assets/graficos/graf1.jpeg" alt="Heatmap">
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
-```
+```m
 
 #### 4.2.2. Pré-processamento dos dados
 ```
@@ -648,12 +649,36 @@ Justifique cada uma delas.
 Remova este bloco ao final
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No intuito de entender quais fatores mais influenciam a probabilidade de um jogador marcar um gol, foi selecionado um conjunto de colunas que podem estar diretamente relacionadas a essa questão. A hipótese é que a coluna rank_in_league_top_attackers (que representa o ranking do jogador em comparação a todos os outros atacantes da liga) impacta diretamente as colunas goals_home e goals_away, que contabilizam os gols marcados em casa e fora de casa, respectivamente.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No intuito de entender quais fatores mais influenciam a probabilidade de um jogador marcar um gol, foi selecionado um conjunto de colunas que podem estar diretamente relacionadas a essa questão. A hipótese é que a coluna minutes_played_away(minutos jogados fora de casa), minutes_played_home(minutos jogados dentro de casa) impacta diretamente as colunas goals_home e goals_away, que contabilizam os gols marcados em casa e fora de casa, respectivamente. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A hipótese proposta sugere que, quanto mais tempo um jogador de futebol permanece em campo durante uma partida, maior será a sua chance de marcar um gol. Isso se baseia na lógica de que, com mais tempo de jogo, o jogador tem mais oportunidades para se envolver em jogadas ofensivas, receber passes, fazer finalizações e, consequentemente, aumentar suas chances de converter essas ações em gols.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Para tornar a análise mais precisa e relevante, a tabela foi filtrada para comparar apenas os atacantes. Isso foi feito porque a posição de atacante é naturalmente mais voltada para a finalização e o gol, o que torna a análise mais coerente ao focar em jogadores cujo principal objetivo em campo é marcar gols. Analisar outras posições poderia diluir a correlação, uma vez que jogadores de defesa e meio-campo têm responsabilidades diferentes, que não são diretamente comparáveis à de um atacante.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para testar essa hipótese, foi desenvolvido um gráfico de correlação que analisa a relação entre o ranking do jogador na liga e os gols marcados tanto em jogos em casa quanto fora de casa. O objetivo era verificar se um jogador que está classificado como um dos principais artilheiros da liga realmente tende a marcar mais gols em partidas específicas.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para testar essa hipótese, foi desenvolvido um gráfico de correlação que analisa o número de minutos jogados e os gols marcados tanto em jogos em casa quanto fora de casa. O objetivo era verificar se um jogador que tem um maior número de minutos jogados na liga realmente tende a marcar mais gols em partidas específicas.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os gráficos revelaram que a correlação entre o rank_in_league_top_attackers e os gols marcados (goals_home e goals_away) é, em média, de -0,20. Isso indica uma relação negativa muito fraca entre essas variáveis. Em outras palavras, o fato de um jogador estar bem classificado no ranking dos artilheiros da liga não está fortemente relacionado ao número de gols que ele marca em jogos específicos. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O heatmap, que varia de 1 (correlação alta) a -0 (correlação baixa), revela uma correlação moderada de 0,40, em média, entre o tempo jogado e os gols marcados (goals_home e goals_away). Isso indica que, embora exista alguma relação, o tempo que um jogador permanece em campo não é um fator fortemente determinante para o número de gols marcados em jogos específicos.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para confirmar essa análise, desenvolvemos outro gráfico que se tornou essencial para nossa exploração.
+
+<div align="center">
+<sub>Figura 9 - Correlação de estastísticas dos atacantes</sub>
+<img src="../assets/graficos/graf2.jpeg" alt="Análise entre minutos jogados e gols marcados">
+<br>
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O segundo gráfico mostra uma relação alta entre o tempo jogado e o número de gols marcados, indicando que jogadores que permanecem mais tempo em campo tendem a marcar mais gols. Cada ponto no gráfico representa o número de gols de um jogador específico em relação ao tempo que ele passou em campo. Assim, ao analisar o gráfico, é possível observar que, em geral, jogadores com mais tempo de jogo têm uma tendência a marcar um maior número de gols. Isso confirma que o tempo de jogo pode ter um impacto significativo na produtividade ofensiva dos jogadores.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Portanto, o heatmap mostre uma correlação moderada, o gráfico adicional reforça a ideia de que há uma relação válida entre tempo jogado e gols marcados. A diferença pode estar na forma como essas análises capturam a influência do tempo em campo. O heatmap reflete uma correlação média e pode não capturar nuances, enquanto o segundo gráfico mostra que o tempo de jogo é um fator importante para marcar mais gols. Portanto, é fundamental considerar ambas as análises para entender completamente a relação entre o tempo jogado e a produtividade de gols. O segundo gráfico mostra uma relação alta entre o tempo jogado e o número de gols marcados, indicando que jogadores que permanecem mais tempo em campo tendem a marcar mais gols. Cada ponto no gráfico representa o número de gols de um jogador específico em relação ao tempo que ele passou em campo. Assim, ao analisar o gráfico, é possível observar que, em geral, jogadores com mais tempo de jogo têm uma tendência a marcar um maior número de gols.
+
+
+
+<div align="center">
+<sub>Figura 9 - Relação entre tempo jogado e os gols marcados</sub>
+<img src="../assets/graficos/grafico2.png" alt="Gráfico de tempo jogado e os gols marcados">
+<br>
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com base nos resultados, a hipótese de que o ranking de um jogador na liga teria um impacto direto no número de gols marcados em casa ou fora não foi confirmada. A relação é muito baixa, o que sugere que outros fatores, além do ranking da liga, são mais determinantes para a performance do jogador em termos de gols. Esse insight pode ser útil para direcionar futuras análises a fim de identificar quais outros indicadores são mais significativos na previsão de gols marcados.
 ```
