@@ -22,20 +22,12 @@
 
 ## <a name="c1"></a>1. Introdução
 
-<<<<<<< Updated upstream
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este documento apresenta o modelo preditivo desenvolvido pelo grupo StrikersAI em parceria com a International Business Machines Corporation (IBM). O projeto tem como objetivo criar previsões e análises para o futebol brasileiro durante as partidas, proporcionando estatísticas sobre os jogos e melhorando a experiência dos espectadores.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sobre o parceiro, a IBM é uma empresa de atuação global, com sede nos Estados Unidos, e líder nos setores de nuvem híbrida, inteligência artificial e consultoria especializada. Operando em mais de 175 países e auxiliando seus clientes a otimizar processos de negócios, reduzir custos e obter uma vantagem competitiva em suas indústrias. A empresa se destaca por integrar soluções tecnológicas com conhecimento de negócios, oferecendo serviços personalizados e de valor agregado para uma ampla gama de setores industriais.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No contexto do projeto, o problema apresentado pelo parceiro é a carência de informações estratégicas e previsões precisas durante os jogos, o que limita a experiência dos espectadores e a capacidade de análise. A falta de dados, como as chances de vitória, previsões sobre quem marcará o primeiro gol e projeções do placar final, prejudica a experiência dos telespectadores e impede a obtenção de informações para todos os envolvidos no evento. No decorrer deste documento, será apresentado o problema, os objetivos, a solução e as etapas de desenvolvimento do projeto.
-=======
-Remova este bloco ao final
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As cinco forças de Porter, elaboradas por Michael Porter, permitem a compreensão da competição em uma indústria ou setor. Elas incluem o poder de barganha dos fornecedores e compradores, a rivalidade entre concorrentes existentes, a ameaça de novos entrantes e a ameaça de produtos ou serviços substitutos. Essa análise é essencial para empresas identificarem oportunidades e ameaças, capacitando-as a desenvolver estratégias que as mantenham competitivas no mercado. A figura 1 situa as 5 forças de Porter do IBM.
-
-
-```
->>>>>>> Stashed changes
 
 ## <a name="c2"></a>2. Objetivos e Justificativa
 ### 2.1 Objetivos
@@ -584,7 +576,6 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 ### 4.2. Compreensão dos Dados
 
 #### 4.2.1. Exploração de dados
-```
 Apresentar a estatística descritiva básica de cada coluna, identificar 
 se a coluna é numérica ou categórica e pelo menos 3 gráficos para 
 visualizar a relação entre colunas escolhidas pelo grupo.
@@ -637,7 +628,7 @@ Remova este bloco ao final
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
-```m
+
 
 #### 4.2.2. Pré-processamento dos dados
 ```
@@ -651,7 +642,6 @@ Remova este bloco ao final
 ```
 
 #### 4.2.3. Hipóteses
-```
 Descreva três hipóteses sobre a relação dos dados e o problema.
 Justifique cada uma delas. 
 
@@ -690,7 +680,7 @@ Remova este bloco ao final
 </div>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com base nos resultados, a hipótese de que o ranking de um jogador na liga teria um impacto direto no número de gols marcados em casa ou fora não foi confirmada. A relação é muito baixa, o que sugere que outros fatores, além do ranking da liga, são mais determinantes para a performance do jogador em termos de gols. Esse insight pode ser útil para direcionar futuras análises a fim de identificar quais outros indicadores são mais significativos na previsão de gols marcados.
-```
+
 
 ### 4.3. Preparação dos Dados e Modelagem
 ```
