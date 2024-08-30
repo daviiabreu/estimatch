@@ -418,6 +418,25 @@ Posicione aqui seus mapas de jornadas do usuário que utiliza o modelo.
 Remova este bloco ao final
 ```
 
+FASE 1<BR>
+- Responsabilidade: equipe deve garantir que a plataforma ofereça resultados sejam precisos para que o usuário sinta-se confiante em fazer suas apostas com base nos resultados do modelo. 
+
+FASE 2 <BR>
+- Oportunidade:  Aproveitar o momento de curiosidade de Rafael para fornecer uma experiência de onboarding. 
+- Responsabilidade: Assegurar que a plataforma tenha um processo de onboarding eficiente, com um tour guiado ou demonstração que mostre os benefícios e a precisão do modelo de previsão, convertendo a curiosidade de Rafael em confiança no produto.
+
+FASE 3 <BR>
+- Oportunidade: Mostrar a precisão das previsões passadas, destacando casos de sucesso e comparando previsões anteriores com resultados reais, para que Rafael sinta-se seguro em suas futuras apostas.
+- Responsabilidade: Fornecer uma plataforma fácil de entender, fazendo com que ele não se sinta frustado por não estar conseguindo navegando. 
+
+FASE 4 <BR>
+- Oportunidade: durante os jogos, sugerir apostas com menor risco com base nas previsões e no histórico de resultados, ajudando Rafael a aumentar suas chances de ganhar e a reduzir a frustração de perder.
+- Responsabilidade: equipe deve garantir que as sugestões sejam recomendada com base no perfil de cada usuário. 
+
+FASE 5 <BR>
+- Responsabilidade: Desenvolver estratégias para manter Rafael engajado, como enviar notificações personalizadas de novas oportunidades de apostas ou sobre as previsões dos jogos do São Paulo.
+
+
 #### 4.1.8 Política de Privacidade
 **Última atualização: Agosto de 2024.**
 
