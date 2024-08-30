@@ -412,29 +412,49 @@ Formado em Engenharia Agronômica, Ricardo usaria o modelo preditivo para integr
 
 
 #### 4.1.7. Jornadas do Usuário
-```
-Posicione aqui seus mapas de jornadas do usuário que utiliza o modelo.
+&nbsp;&nbsp;&nbsp;&nbsp;Mapa de jornada é uma ferramenta que ajuda a visualização e entender as experiências e interações de um usuário com um produto. Ela é formada por fases onde são citadas as etapas pelas quais um usuário passa desde o primeiro contato com o produto até a fase de fidelização. A ideia é mapear a jornada do usuário para identificar suas emoções, desafios, motivações e oportunidades. Com isso ajudando a entender melhor a experiência do usuário e a identificar pontos críticos onde melhorias podem ser implementadas para aumentar a satisfação e o engajamento. 
 
-Remova este bloco ao final
-```
+&nbsp;&nbsp;&nbsp;&nbsp;Rafael Silva é um fã de futebol, e a jornada dele foi mapeada para entender melhor sua experiência ao interagir com nossa futura plataforma. O objetivo dessa jornada é identificar as emoções e ações do Rafael em cada fase do uso, desde a desmotivação inicial ao assistir aos jogos (ou seja, identificação da dor) até a satisfação final com os resultados das previsões. A jornada de Rafael é dividida em cinco fases:
+* **Desmotivação nos jogos:** Rafael começa ansioso e frustrado, especialmente por perder apostas e ver seu time, o São Paulo, não corresponder às expectativas.
+* **Descoberta do modelo:** Rafael escuta sobre um modelo preditivo de jogos de futebol, instala a plataforma e começa a pesquisar mais sobre como ela pode ajudá-lo a prever os resultados dos jogos.
+* **Comparação dos resultados de outros jogos:** Agora navegando pela plataforma, Rafael compara as previsões com os resultados reais e começa a se impressionar com a precisão das previsões.
+* **Utilização durante os jogos:** Rafael aplica as previsões durante um churrasco com amigos, ficando mais animado e confiante ao ver que o modelo acerta as previsões, o que lhe permite ganhar apostas.
+* **Aprovação:** Finalmente, Rafael decide continuar usando a plataforma, satisfeito com os resultados e como a experiência aprimorou sua interação com os jogos.
 
-FASE 1<BR>
-- Responsabilidade: equipe deve garantir que a plataforma ofereça resultados sejam precisos para que o usuário sinta-se confiante em fazer suas apostas com base nos resultados do modelo. 
+&nbsp;&nbsp;&nbsp;&nbsp;A jornada mostra uma curva emocional, onde Rafael começa frustrado, mas à medida que avança no uso da plataforma, suas emoções passam por curiosidade, surpresa, animação, até alcançar a satisfação. A jornada também destaca as oportunidades para personalizar a plataforma, focando em oferecer previsões específicas que atendam aos interesses de Rafael, como jogos do São Paulo.
 
-FASE 2 <BR>
-- Oportunidade:  Aproveitar o momento de curiosidade de Rafael para fornecer uma experiência de onboarding. 
-- Responsabilidade: Assegurar que a plataforma tenha um processo de onboarding eficiente, com um tour guiado ou demonstração que mostre os benefícios e a precisão do modelo de previsão, convertendo a curiosidade de Rafael em confiança no produto.
+<div align="center">
+  <sub>Figura 9 - Jornada do Usuário</sub>
+<img src="../assets/jornada-do-usuario.png" alt="Descrição da Solução">
+<br>
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
 
-FASE 3 <BR>
-- Oportunidade: Mostrar a precisão das previsões passadas, destacando casos de sucesso e comparando previsões anteriores com resultados reais, para que Rafael sinta-se seguro em suas futuras apostas.
-- Responsabilidade: Fornecer uma plataforma fácil de entender, fazendo com que ele não se sinta frustado por não estar conseguindo navegando. 
+&nbsp;&nbsp;&nbsp;&nbsp;Para uma melhor visualização, é possível acessar através <a>
 
-FASE 4 <BR>
-- Oportunidade: durante os jogos, sugerir apostas com menor risco com base nas previsões e no histórico de resultados, ajudando Rafael a aumentar suas chances de ganhar e a reduzir a frustração de perder.
-- Responsabilidade: equipe deve garantir que as sugestões sejam recomendada com base no perfil de cada usuário. 
 
-FASE 5 <BR>
-- Responsabilidade: Desenvolver estratégias para manter Rafael engajado, como enviar notificações personalizadas de novas oportunidades de apostas ou sobre as previsões dos jogos do São Paulo.
+##### FASE 1<BR>
+- **Responsabilidade:** equipe deve garantir que a plataforma ofereça resultados sejam precisos para que o usuário sinta-se confiante em fazer suas apostas com base nos resultados do modelo. 
+
+##### FASE 2 <BR>
+- **Oportunidade:**  Aproveitar o momento de curiosidade de Rafael para fornecer uma experiência de onboarding. 
+- **Responsabilidade:** Assegurar que a plataforma tenha um processo de onboarding eficiente, com um tour guiado ou demonstração que mostre os benefícios e a precisão do modelo de previsão, convertendo a curiosidade de Rafael em confiança no produto.
+
+##### FASE 3 <BR>
+- **Oportunidade:** Mostrar a precisão das previsões passadas, destacando casos de sucesso e comparando previsões anteriores com resultados reais, para que Rafael sinta-se seguro em suas futuras apostas.
+- **Responsabilidade:** Fornecer uma plataforma fácil de entender, fazendo com que ele não se sinta frustado por não estar conseguindo navegando. 
+
+##### FASE 4 <BR>
+- **Oportunidade:** durante os jogos, sugerir apostas com menor risco com base nas previsões e no histórico de resultados, ajudando Rafael a aumentar suas chances de ganhar e a reduzir a frustração de perder.
+- **Responsabilidade:** equipe deve garantir que as sugestões sejam recomendada com base no perfil de cada usuário. 
+
+##### FASE 5 <BR>
+- **Responsabilidade:** Desenvolver estratégias para manter Rafael engajado, como enviar notificações personalizadas de novas oportunidades de apostas ou sobre as previsões dos jogos do São Paulo.
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;A jornada de Rafael Silva revela a importância crucial de uma experiência personalizada e assertiva em plataformas de previsão de jogos de futebol. O ponto central é que Rafael não busca apenas previsões precisas; ele deseja uma solução que mitigue sua ansiedade em momentos críticos, como assistir aos jogos do São Paulo e apostar com os amigos. A plataforma não só precisa entregar previsões confiáveis, mas também oferecer uma interface intuitiva e acessível, que permita a Rafael sentir-se confiante e bem-sucedido em suas apostas.
+
+&nbsp;&nbsp;&nbsp;&nbsp;A transição emocional de frustração para satisfação demonstra que o verdadeiro valor da plataforma está em como ela melhora a experiência geral de Rafael com o futebol, reforçando sua confiança e proporcionando momentos de alegria. Para atingir esse resultado, a plataforma deve continuar aprimorando a precisão das previsões e considerar a personalização das análises, focando nas preferências do usuário, como Rafael, que se interessa particularmente pelos jogos do São Paulo. Assim, a jornada de Rafael não só serve como uma validação do impacto positivo da plataforma, mas também destaca áreas-chave para seu contínuo desenvolvimento e sucesso.
 
 
 #### 4.1.8 Política de Privacidade
