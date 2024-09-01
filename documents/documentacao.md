@@ -22,6 +22,7 @@
 
 ## <a name="c1"></a>1. Introdução
 
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este documento apresenta o modelo preditivo desenvolvido pelo grupo StrikersAI em parceria com a International Business Machines Corporation (IBM). O projeto tem como objetivo criar previsões e análises para o futebol brasileiro durante as partidas, proporcionando estatísticas sobre os jogos e melhorando a experiência dos espectadores.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sobre o parceiro, a IBM é uma empresa de atuação global, com sede nos Estados Unidos, e líder nos setores de nuvem híbrida, inteligência artificial e consultoria especializada. Operando em mais de 175 países e auxiliando seus clientes a otimizar processos de negócios, reduzir custos e obter uma vantagem competitiva em suas indústrias. A empresa se destaca por integrar soluções tecnológicas com conhecimento de negócios, oferecendo serviços personalizados e de valor agregado para uma ampla gama de setores industriais.
@@ -421,7 +422,7 @@ Formado em Engenharia Agronômica, Ricardo usaria o modelo preditivo para integr
 * **Utilização durante os jogos:** Rafael aplica as previsões durante um churrasco com amigos, ficando mais animado e confiante ao ver que o modelo acerta as previsões, o que lhe permite ganhar apostas.
 * **Aprovação:** Finalmente, Rafael decide continuar usando a plataforma, satisfeito com os resultados e como a experiência aprimorou sua interação com os jogos.
 
-&nbsp;&nbsp;&nbsp;&nbsp;A jornada mostra uma curva emocional, onde Rafael começa frustrado, mas à medida que avança no uso da plataforma, suas emoções passam por curiosidade, surpresa, animação, até alcançar a satisfação. A jornada também destaca as oportunidades para personalizar a plataforma, focando em oferecer previsões específicas que atendam aos interesses de Rafael, como jogos do São Paulo. A imagem a seguir representa a jornada do usuário, dentro do mapa destacamos uma oportunidade e responsabilidade gerais da jornada. Em seguida, abordaremos as oportunidades e responsabilidades específicas de cada fase.
+&nbsp;&nbsp;&nbsp;&nbsp;A jornada mostra uma curva emocional, onde Rafael começa frustrado, mas à medida que avança no uso da plataforma, suas emoções passam por curiosidade, surpresa, animação, até alcançar a satisfação. A jornada também destaca as oportunidades para personalizar a plataforma, focando em oferecer previsões específicas que atendam aos interesses de Rafael, como jogos do São Paulo. A imagem a seguir representa a jornada do usuário, dentro do mapa destacamos uma oportunidade e responsabilidade geral da jornada. Em seguida, abordaremos as oportunidades e responsabilidades específicas de cada fase.
 
 <div align="center">
   <sub>Figura 9 - Jornada do Usuário</sub>
@@ -431,7 +432,8 @@ Formado em Engenharia Agronômica, Ricardo usaria o modelo preditivo para integr
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Para uma melhor visualização do mapa da jornada do usuário, é possível acessar o Board no Miro [clicando aqui](https://miro.com/app/board/uXjVKlbEFD0=/?share_link_id=593835182845)<a>. 
+&nbsp;&nbsp;&nbsp;&nbsp;Para uma melhor visualização do mapa da jornada do usuário, é possível acessar o Board no Miro [clicando aqui](https://miro.com/app/board/uXjVKlbEFD0=/?share_link_id=593835182845).
+
 
 
 ##### FASE 1<BR>
@@ -453,7 +455,7 @@ Formado em Engenharia Agronômica, Ricardo usaria o modelo preditivo para integr
 - **Responsabilidade:** Desenvolver estratégias para manter Rafael engajado, como enviar notificações personalizadas de novas oportunidades de apostas ou sobre as previsões dos jogos do São Paulo.
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;A jornada de Rafael Silva revela a importância crucial de uma experiência personalizada e assertiva em plataformas de previsão de jogos de futebol. O ponto central é que Rafael não busca apenas previsões precisas; ele deseja uma solução que mitigue sua ansiedade em momentos críticos, como assistir aos jogos do São Paulo e apostar com os amigos. A plataforma não só precisa entregar previsões confiáveis, mas também oferecer uma interface intuitiva e acessível, que permita a Rafael sentir-se confiante e bem-sucedido em suas apostas.
+&nbsp;&nbsp;&nbsp;&nbsp;A jornada de Rafael Silva revela a importância de uma experiência personalizada e assertiva em plataformas de previsão de jogos de futebol. O ponto central é que Rafael não busca apenas previsões precisas; ele deseja uma solução que mitigue sua ansiedade em momentos críticos, como assistir aos jogos do São Paulo e apostar com os amigos. A plataforma não só precisa entregar previsões confiáveis, mas também oferecer uma interface intuitiva e acessível, que permita a Rafael sentir-se confiante e bem-sucedido em suas apostas.
 
 &nbsp;&nbsp;&nbsp;&nbsp;A transição emocional de frustração para satisfação demonstra que o verdadeiro valor da plataforma está em como ela melhora a experiência geral de Rafael com o futebol, reforçando sua confiança e proporcionando momentos de alegria. Para atingir esse resultado, a plataforma deve continuar aprimorando a precisão das previsões e considerar a personalização das análises, focando nas preferências do usuário, como Rafael, que se interessa particularmente pelos jogos do São Paulo. Assim, a jornada de Rafael não só serve como uma validação do impacto positivo da plataforma, mas também destaca áreas-chave para seu contínuo desenvolvimento e sucesso.
 
@@ -614,89 +616,204 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 
 ### 4.2. Compreensão dos Dados
 
-#### 4.2.1. Exploração de dados
-```
-Apresentar a estatística descritiva básica de cada coluna, identificar 
-se a coluna é numérica ou categórica e pelo menos 3 gráficos para 
-visualizar a relação entre colunas escolhidas pelo grupo.
+  #### 4.2.1. Exploração de dados
 
-Remova este bloco ao final
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Na área da análise de dados, o processo de compreensão dos dados é dividido em várias etapas, sendo a exploração de dados a primeira e uma das mais importantes. Esta etapa consiste em explorar e visualizar os dados de forma sistemática, com o objetivo de identificar padrões, tendências e anomalias que possam influenciar as decisões analíticas subsequentes. Durante essa fase, diversas técnicas são empregadas, incluindo a estatística descritiva e a visualização de dados, que permitem uma interpretação intuitiva e gráfica das informações. Essas ferramentas ajudam a identificar relações entre variáveis, detectar outliers, entender a distribuição dos dados e avaliar a qualidade e integridade do dataset. A exploração de dados fornece os dados necessários, que orientam as fases seguintes, como o pré-processamento, a modelagem e a interpretação dos resultados.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A exploração de dados é uma etapa fundamental no processo de análise de dados, pois permite compreender as características gerais do conjunto de dados antes de realizar análises mais aprofundadas ou aplicar técnicas de modelagem. Durante essa fase, são realizadas análises estatísticas descritivas que resumem as principais propriedades das variáveis presentes, como média, mediana, variância, entre outras. Além disso, são geradas visualizações que ajudam a identificar padrões, tendências e possíveis relações entre as variáveis.
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Além de preparar o dataset para as etapas subsequentes, a exploração de dados possibilita a formulação de hipóteses e o desenvolvimento de soluções mais eficazes. Com essas técnicas, os analistas conseguem reconhecer as necessidades específicas de tratamento dos dados, como a manipulação de valores ausentes, normalização e codificação de variáveis categóricas. Esse processo é documentado de forma detalhada, permitindo que a equipe tenha uma compreensão clara das características dos dados e do caminho escolhido para o tratamento e análise subsequente. No contexto deste projeto, a exploração e o pré-processamento dos dados foram realizados e documentados no arquivo específico do grupo StrikersAI, disponível na seção de [Anexos](#attachments).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As variáveis em um conjunto de dados podem ser divididas em dois tipos principais: numéricas e categóricas.
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A IBM disponibilizou 5 tabelas em formato de CSV (Comma Separated Values) com dados sobre as partidas, jogadores, times e a liga. Esses dados foram utilizados para a análise exploratória, sendo cada tabela detalhada abaixo:
 
-- Dados Numéricos: São representados por números e frequentemente usados para medir ou quantificar características. Na nossa tabela, muitas colunas contêm dados numéricos. Caso esteja interessado, poderá acessar a nossa tabela completa na documentação.
+  #### 1. Matches
 
-- Dados Categóricos: São variáveis que representam categorias ou grupos. Em nossa tabela, existem menos dados categóricos, sendo eles: full_name, birthday_GMT, league, position, Current Club, e nationality. A coluna full_name foi convertida em valores numéricos, onde cada jogador foi associado a um número único com base na posição inicial na tabela. Isso foi feito porque modelos de aprendizado de máquina geralmente funcionam melhor com números do que com strings, permitindo um processamento mais eficiente e evitando problemas com dados textuais.
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A tabela **Matches** contém dados detalhados sobre as partidas realizadas, incluindo informações sobre os times, resultados das partidas, estatísticas de jogo, e outros detalhes que permitem uma análise do desempenho das equipes.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As colunas position e Current Club também foram convertidas em valores numéricos, atribuindo a cada posição e clube um número específico. Isso facilita a análise e a modelagem, especialmente ao usar algoritmos que exigem variáveis numéricas.
+  #### 2. Teams 1
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As colunas birthday_GMT, league, e nationality foram eliminadas do modelo porque, após análise, considerou-se que não agregariam valor à modelagem, seja por falta de variabilidade relevante ou por não estarem diretamente relacionadas aos objetivos da análise.
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A tabela **Teams 1** apresenta dados específicos sobre os times, incluindo informações estatísticas e dados históricos que auxiliam na compreensão do desempenho geral das equipes ao longo do tempo. Esta tabela é fundamental para análises comparativas entre times, permitindo uma visão detalhada das estratégias e resultados das diferentes equipes.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Após essa fase de exploração, foram criados gráficos para visualizar as relações entre as variáveis escolhidas, o que permitirá uma compreensão mais profunda do conjunto de dados e ajudará a orientar as próximas etapas da análise.
+  #### 3. Teams 2
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A equipe criou um heatmap para ajudar na visualização das relações entre as variáveis. Um heatmap é uma representação gráfica que utiliza cores para indicar a intensidade ou a concentração de valores em uma matriz de dados. No contexto da análise de dados, ele é comumente usado para visualizar correlações entre variáveis numéricas.
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A tabela **Teams 2** complementa os dados da tabela Teams 1, fornecendo mais detalhes sobre os times. Assim como na tabela anterior, os dados desta tabela são essenciais para uma análise profunda do desempenho das equipes, permitindo correlações mais robustas e inferências mais precisas sobre os resultados dos jogos.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O heatmap é particularmente útil porque permite identificar rapidamente padrões e relações fortes entre variáveis. Por exemplo, em uma análise de correlação, ele pode mostrar quais variáveis têm uma relação positiva ou negativa significativa, facilitando a interpretação dos dados. As cores em um heatmap variam de tons mais claros a mais escuros, indicando desde correlações fracas (ou ausência de correlação) até correlações fortes. Isso torna a interpretação visual mais intuitiva e eficiente, permitindo que a equipe identifique facilmente quais variáveis merecem maior atenção ou exploração adicional.
+  #### 4. League
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ao utilizar um heatmap, é possível direcionar o foco para as variáveis mais relevantes, otimizando o processo de análise e ajudando a construir modelos mais precisos e eficientes.
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A tabela **League** contém dados sobre a liga, oferecendo uma visão ampla do campeonato. No entanto, essa tabela não foi utilizada na análise de dados devido à insuficiência das informações fornecidas. Os dados presentes nessa tabela não acrescentariam valor significativo à análise exploratória ou ao pré-processamento, sendo irrelevante para a construção do modelo preditivo.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O primeiro heatmap proposto pela equipe incluiu as colunas 'goals_home', 'goals_away', 'minutes_played_away', 'minutes_played_home', 'games_started', 'shots_on_target_per90_percentile_overall', e 'rank_in_league_top_attackers'. Essas colunas foram selecionadas porque, na tabela que trata dos dados dos jogadores, a equipe as considerou essenciais para a análise do modelo com o objetivo de identificar se um jogador teria chances de marcar gol ou não.
+  #### 5. Players
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas variáveis são importantes por diferentes razões:
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A tabela **Players** foi escolhida para ser explorada e pré-processada detalhadamente nesta documentação, pois ela contém informações sobre os jogadores, incluindo características individuais e performances em campo. Esses dados são usados para análises focadas no desempenho dos jogadores, permitindo a identificação de padrões de atuação e sua relação com o desempenho coletivo das equipes.
 
-- goals_home e goals_away: Representam o número de gols que um jogador marcou em casa e fora de casa, respectivamente. Essas métricas são diretamente relacionadas ao objetivo de prever a capacidade de um jogador de marcar gols, fornecendo uma medida clara de desempenho ofensivo em diferentes contextos.
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Nota:** Neste documento, pela grande quantidade de tabelas serão apenas realizadas análises exploratórias das tabelas **Matches** e **Players**.
 
-- minutes_played_away e minutes_played_home: Indicadores do tempo que o jogador passa em campo, tanto em jogos fora quanto em casa. Quanto mais minutos um jogador está em campo, maiores são suas oportunidades de marcar gols, fazendo dessas variáveis importantes para entender o impacto do tempo de jogo no desempenho.
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A seguir, é feita a exploração das tabelas **Matches** e **Players**, detalhando as variáveis presentes nessas tabelas e como elas foram tratadas no processo de análise.
 
-- games_started: Reflete o número de jogos que o jogador começou como titular. Jogadores que começam mais partidas tendem a ter mais tempo em campo e, portanto, mais chances de contribuir ofensivamente, sendo esse um fator relevante na análise.
+  ##### 4.2.1.1. Exploração da Tabela Players
 
-- shots_on_target_per90_percentile_overall: Representa a eficiência do jogador em acertar o gol em suas tentativas, normalizado por 90 minutos e comparado com outros jogadores. Essa métrica é essencial para avaliar a qualidade das finalizações, um fator crítico para prever se um jogador é propenso a marcar gols.
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As variáveis em um conjunto de dados podem ser divididas em dois tipos principais: numéricas e categóricas.
 
-- rank_in_league_top_attackers: Classifica o jogador em relação aos principais atacantes da liga. Essa métrica oferece uma visão geral da posição do jogador em comparação com seus pares, ajudando a identificar aqueles com maior potencial de marcar gols.
+  - **Dados Numéricos**: São representados por números e frequentemente usados para medir ou quantificar características. Na nossa tabela, muitas colunas contêm dados numéricos. Caso esteja interessado, poderá acessar a nossa tabela completa na documentação.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas colunas foram escolhidas porque juntas formam um conjunto de indicadores que permitem uma análise do desempenho ofensivo dos jogadores. A análise do heatmap gerado a partir dessas variáveis nos ajudou a identificar padrões de correlação entre elas, como as relações fortes ou fracas que podem existir, guiando a equipe a focar em variáveis específicas que têm maior impacto na capacidade de previsão do modelo.
+  - **Dados Categóricos**: São variáveis que representam categorias ou grupos. Em nossa tabela, existem menos dados categóricos, sendo eles: `full_name` (nome completo), `birthday_GMT` (dia do aniversário), `league` (liga), `position` (posição), `Current Club` (clube atual) e `nationality` (nacionalidade). A coluna `full_name` foi convertida em valores numéricos, onde cada jogador foi associado a um número único com base na posição inicial na tabela. Isso foi feito porque modelos de aprendizado de máquina geralmente funcionam melhor com números do que com strings, permitindo um processamento mais eficiente e evitando problemas com dados textuais.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Dessa forma, ao realizar o gráfico, identificamos continuar aqui com os resultados específicos da análise, como correlações fortes ou fracas identificadas no heatmap e como isso influenciou as decisões subsequentes na modelagem.
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As colunas `position` e `Current Club` também foram convertidas em valores numéricos, atribuindo a cada posição e clube um número específico. Isso facilita a análise e a modelagem, especialmente ao usar algoritmos que exigem variáveis numéricas.
 
-```
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As colunas `birthday_GMT`, `league` e `nationality` foram eliminadas do modelo porque, após análise, considerou-se que não agregariam valor à modelagem, seja por falta de variabilidade relevante ou por não estarem diretamente relacionadas aos objetivos da análise.
+
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Após essa fase de exploração, foram criados gráficos para visualizar as relações entre as variáveis escolhidas, o que permitirá uma compreensão mais profunda do conjunto de dados e ajudará a orientar as próximas etapas da análise.
+
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A equipe criou um heatmap para ajudar na visualização das relações entre as variáveis. Um heatmap é uma representação gráfica que utiliza cores para indicar a intensidade ou a concentração de valores em uma matriz de dados. No contexto da análise de dados, ele é comumente usado para visualizar correlações entre variáveis numéricas.
+
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O heatmap é particularmente útil porque permite identificar rapidamente padrões e relações fortes entre variáveis. Por exemplo, em uma análise de correlação, ele pode mostrar quais variáveis têm uma relação positiva ou negativa significativa, facilitando a interpretação dos dados. As cores em um heatmap variam de tons mais claros a mais escuros, indicando desde correlações fracas (ou ausência de correlação) até correlações fortes. Isso torna a interpretação visual mais intuitiva e eficiente, permitindo que a equipe identifique facilmente quais variáveis merecem maior atenção ou exploração adicional.
+
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ao utilizar um heatmap, é possível direcionar o foco para as variáveis mais relevantes, otimizando o processo de análise e ajudando a construir modelos mais precisos e eficientes.
+
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O primeiro heatmap proposto pela equipe incluiu as colunas `goals_home` (gols marcados em casa), `goals_away` (gols marcados fora de casa), `minutes_played_away` (minutos jogados fora de casa), `minutes_played_home` (minutos jogados em casa), `games_started` (jogos como titular), `shots_on_target_per90_percentile_overall` (precisão dos chutes (%)), e `rank_in_league_top_attackers` (ranking de melhores atacantes da liga). Essas colunas foram selecionadas porque, na tabela que trata dos dados dos jogadores, a equipe as considerou essenciais para a análise do modelo com o objetivo de identificar se um jogador teria chances de marcar gol ou não.
+
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas variáveis são importantes por diferentes razões:
+
+  - **goals_home** e **goals_away**: Representam o número de gols que um jogador marcou em casa e fora de casa, respectivamente. Essas métricas são diretamente relacionadas ao objetivo de prever a capacidade de um jogador de marcar gols, fornecendo uma medida clara de desempenho ofensivo em diferentes contextos.
+
+  - **minutes_played_away** e **minutes_played_home**: Indicadores do tempo que o jogador passa em campo, tanto em jogos fora quanto em casa. Quanto mais minutos um jogador está em campo, maiores são suas oportunidades de marcar gols, fazendo dessas variáveis importantes para entender o impacto do tempo de jogo no desempenho.
+
+  - **games_started**: Reflete o número de jogos que o jogador começou como titular. Jogadores que começam mais partidas tendem a ter mais tempo em campo e, portanto, mais chances de contribuir ofensivamente, sendo esse um fator relevante na análise.
+
+  - **rank_in_league_top_attackers**: Classifica o jogador em relação aos principais atacantes da liga. Essa métrica oferece uma visão geral da posição do jogador em comparação com seus pares, ajudando a identificar aqueles com maior potencial de marcar gols.
+
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas colunas foram escolhidas porque juntas formam um conjunto de indicadores que permitem uma análise do desempenho ofensivo dos jogadores. A análise do heatmap gerado a partir dessas variáveis nos ajudou a identificar padrões de correlação entre elas, como as relações fortes ou fracas que podem existir, guiando a equipe a focar em variáveis específicas que têm maior impacto na capacidade de previsão do modelo.
+
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, ao realizar o gráfico, identificamos resultados específicos da análise, como correlações fortes ou fracas identificadas no heatmap e como isso influenciou as decisões subsequentes na modelagem. Segue abaixo o gráfico do heatmap.
+
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O objetivo desta análise é explorar como o tempo de minutos jogados dos atacantes na liga influencia o número de gols marcados, tanto em partidas em casa quanto fora. Para isso, foram selecionadas variáveis-chave que incluem não apenas o ranking, mas também minutos jogados, jogos como titular, e precisão dos chutes, entre outros. A hipótese principal é que um jogador com um maior tempo jogado na liga tende a marcar mais gols, tanto em casa quanto fora.
+
+  <div align="center">
+  <sub>Figura 10 - Correlação de estatísticas dos atacantes</sub>
+  <img src="../assets/graficos/graf1.jpeg" alt="Heatmap">
+  <br>
+  <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+  </div>
+
+  ##### 4.2.1.2. Exploração da Tabela Matches
+
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta tabela, a primeira etapa consistiu na exploração e visualização dos dados utilizando técnicas descritivas. Inicialmente, foi utilizado o comando `shape` para determinar a quantidade de linhas e colunas, revelando que o dataset contém 380 linhas e 57 colunas. Em seguida, através do método `.info()`, foi possível obter informações detalhadas sobre os tipos de variáveis presentes, permitindo a distinção entre variáveis numéricas e categóricas. Observou-se que o dataset possui 8 colunas categóricas e 49 numéricas, informações para orientar o pré-processamento, onde as colunas categóricas serão codificadas em valores numéricos.
+
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para fornecer um resumo estatístico das variáveis numéricas, o método `.describe()` foi empregado, oferecendo uma visão detalhada de métricas como média, desvio padrão, valores mínimo e máximo, e quartis. Esse resumo estatístico é fundamental para compreender a distribuição dos dados e identificar possíveis outliers ou tendências, facilitando a etapa de pré-processamento.
+
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Na subsequente análise de valores nulos, foi utilizado o método `isnull().sum()` para identificar colunas com valores ausentes. Foi verificado que os valores nulos estavam presentes apenas nas colunas categóricas, enquanto as colunas numéricas não apresentavam dados ausentes. Adicionalmente, uma verificação de duplicatas com o método `duplicated()` confirmou a ausência de linhas duplicadas no dataset, garantindo a integridade dos dados para as análises subsequentes.
+
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com a identificação das colunas numéricas e categóricas, foi realizada uma análise crítica para determinar quais colunas deveriam ser mantidas no modelo preditivo. Colunas categóricas irrelevantes, como datas e nomes de estádios, foram excluídas, restando 2 colunas categóricas. Da mesma forma, colunas numéricas consideradas redundantes ou de pouca relevância foram removidas, resultando em 33 colunas numéricas que serão utilizadas na modelagem.
+
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para enriquecer a análise, foi adicionada uma nova variável `result`, que classifica o resultado da partida como `home_win`, `away_win`, ou `tie`, dependendo do número de gols marcados por cada time. Esta nova variável é essencial para explorar as condições que influenciam os resultados das partidas, oferecendo uma visão mais aprofundada dos fatores que determinam o desempenho das equipes.
+
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Após essa filtragem, o dataset ficou mais enxuto e focado, o que nos permitirá conduzir análises mais precisas e relevantes nas etapas subsequentes.
+
+  <div align="center">
+  <sub>Figura 11 - Histograma de gols do time da casa</sub>
+  <img src="../assets/graficos/grafico_matche1.png" alt="Histograma de Gols do Time da Casa">
+  <br>
+  <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+  </div>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O histograma acima mostra a distribuição dos gols marcados pelo time da casa ao longo das partidas. O gráfico revela a frequência com que diferentes quantidades de gols são marcadas, proporcionando dados sobre padrões de desempenho ofensivo. A distribuição pode indicar se há uma tendência predominante, como um número comum de gols marcados em um grande número de partidas, ou se os resultados são mais variados.
+
+  <div align="center">
+  <sub>Figura 12 - Gráfico de barras dos resultados</sub>
+  <img src="../assets/graficos/grafico_matche2.png" alt="Gráfico de Barras dos Resultados">
+  <br>
+  <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+  </div>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O gráfico de barras acima ilustra a distribuição dos resultados das partidas. Cada barra representa a frequência de um tipo de resultado: vitória do time da casa, vitória do time visitante ou empate. Este gráfico ajuda a entender a prevalência de cada tipo de resultado dentro do dataset, fornecendo uma visão clara de como as partidas terminaram em termos absolutos. A visualização é útil para identificar possíveis tendências ou desequilíbrios no desempenho das equipes ao longo das partidas.
+
+
+#### 4.2.1.3 Conclusão da Exploração de Dados das Tabelas Matches e Players
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A exploração dos dados das tabelas **Matches** e **Players** permitiu uma compreensão aprofundada das características e padrões presentes no conjunto de dados, essencial para orientar as etapas subsequentes do projeto. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Na tabela Matches, a análise revelou informações sobre o desempenho das equipes, destacando padrões e tendências nos resultados das partidas. O histograma revelou a distribuição dos gols marcados pelo time da casa, enquanto o gráfico de barras ilustrou a frequência dos diferentes tipos de resultados das partidas (vitória do time da casa, vitória do time visitante e empates).
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Por outro lado, a exploração da tabela **Players** destacou a importância de compreender o desempenho individual dos jogadores e sua correlação com o sucesso coletivo das equipes. A transformação de colunas categóricas em numéricas, assim como a eliminação de variáveis irrelevantes, garantiu que apenas as informações mais significativas fossem mantidas para a modelagem. A utilização de visualizações como o heatmap permitiu identificar correlações importantes entre as variáveis, ajudando a direcionar o foco para as métricas que mais influenciam o desempenho dos jogadores.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Em suma, com a exploração das tabelas **Matches** e **Players** permitiu refinar os dados e poder continuar para as próximas etapas da análise. Através da identificação de padrões, limpeza e transformação das variáveis, obtivemos um conjunto de dados, pronto para ser utilizado no pré-processamento e na modelagem preditiva.
 
 #### 4.2.2. Pré-processamento dos dados
-```
-Apresentar quais foram as ações realizadas de limpeza (tratamento de 
-missing values e remoção de outliers) e transformação (normalização 
-e codificação) das colunas.
-Se houverem outliers, cite quais são e qual(is) correção(ões) será(ão) 
-aplicada(s).
 
-Remova este bloco ao final
-```
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; O pré-processamento de dados é uma etapa fundamental na construção de modelos preditivos, sendo responsável pela preparação de grandes dados para análise. Este processo envolve a aplicação de diversas técnicas que visam melhorar a qualidade dos dados, transformando-os para serem utilizados em algoritmos de machine learning eficientemente. Em um cenário onde a precisão dos modelos preditivos é importante, como no projeto atual, para predição de jogos de futebol a partir de dados, o pré-processamento assume um papel ainda mais vital. <br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Durante o pré-processamento, é comum lidar com problemas como outliers, que são valores “incomuns” que podem distorcer as análises, missing values, ou dados ausentes, que podem introduzir viés ou resultar em modelos incompletos e dados redundantes, que podem adicionar uma grande quantidade de informação sem adicionar valor real ao modelo. A limpeza desses dados, portanto, não apenas melhora a eficiência dos modelos, mas também aumenta sua acurácia e concisa. <br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Portanto, segue abaixo as features e dados que foram observados e excluídos na limpeza de dados durante o pré-processamento de dados: <br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Nota:** Devido ao grande número de tabelas, irá ser usado como exemplo apenas uma, a table players. <br>
+
+### Missing Values e Dados Nulos
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os dados tratados foram analisados e envolvem dois tipos de casos, missing values (valores ausentes) e dados nulos. Essas inconsistências são definidas como: Os Missing Values, como o próprio nome diz, esse tipo de dados envolve a falta de material; Os Dados Nulos abrangem os dados nos quais são preenchidos pelo valor zero (nulo). A existência de colunas inteiras compostas por informações dessa cunha era uma vertente real, onde poderiam distorcer os resultados e comprometer a acurácia dos modelos, portanto exclusão dessas colunas foi necessária para garantir a análise correta dos dados. <br>
+
+### Dados Redundantes
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dados redundantes em uma tabela são informações duplicadas ou repetitivas que não acrescentam valor ao conjunto de dados e podem gerar um grande volume de dados inaproveitáveis, dificultar análises precisas e diminuir a eficiência dos modelos de machine learning. Nesse sentido, a maioria dos dados redundantes que enfrentamos envolvem features que derivam de outras, isto é, dados onde a partir de outros dois dados podemos aplicar uma fórmula e obte-lo, nesse caso temos três tipos de features que decidimos excluir:
+
+#### per_game
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As features que são agrupadas com o título “per_game”, incluem as colunas onde participam de uma fórmula que seria o dado de um jogador dividido pela quantidade de jogos que ele jogou. Podemos tomar como exemplo, a feature goals_per_game, que é formada pelo goals_total_overall (gols totais de um jogador) dividido pelas appearances_overall (aparições em partidas de um jogador).
+
+#### per_90_overall
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os dados onde envolvem as informações de um jogador multiplicado por 90 e dividido pela quantidade em minutos que ele jogou, fazem parte da feature per_90_overall, ou seja, eventos que acontecem em 90 minutos de jogo. Pode-se ilustrar com a feature goals_per_90_overall, que é formada pela coluna goals_total_overall multiplicada por 90 e dividida pela coluna minutes_played_overall.
+
+#### percentile
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essa feature é baseada em uma informação qualquer de um jogador e é relacionada com a média desses dados e comparada com outros jogadores. Podemos ilustrar com pass_completion_rate_percentile_overall, essa feature é formada pela divisão entre os passes completos pelo (passes_completed_total_overall) total de passes dados (passes_total_overall), e assim feita uma média de todos esses dados e comparado estatísticamente com ela. Se um jogador tem 80 de pass_completion_rate_percentile_overall quer dizer que ele tem a taxa de passes completos maior que 80% dos jogadores.
+
+#### Somados
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesse caso, há features que são a soma de outras colunas, como no caso das categorias home e away, que representam jogos fora e dentro de casa, isso resulta em dados que são “gerais” serem redundantes, pois são a soma dessas duas. Para um melhor esclarecimento, podemos tomar como exemplo a feature shots_total_overall, que em sua definição são os chutes totais dados por um jogador. Essa coluna se classifica como um dado redundante pois é a soma dos chutes no gol (shots_on_target_total_overall) e fora do gol (shots_off_target_total_overall).
+
+### Outliers
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Dados ruidosos, ou outliers, são pontos em um conjunto de dados que se desviam significativamente dos outros, representando valores incomuns ou extremos. Esses outliers podem surgir por diversos motivos, como erros de medição, variações naturais no processo ou ocorrências raras, e podem distorcer análises estatísticas, como médias ou regressões, levando a interpretações incorretas. Identificar e tratar esses outliers serve para garantir que as análises sejam precisas e representativas da realidade. Dependendo do contexto, outliers podem ser removidos, transformados ou ajustados para minimizar seu impacto nas análises. Agora, adentrando no cenário do projeto, a vertente dos outliers foi solucionada a partir do método IQR, Interquartile Range que é a diferença entre o terceiro quartil (Q3) e o primeiro quartil (Q1) de um conjunto de dados, representando a faixa central de 50% dos valores. Ele é usado para identificar a dispersão dos dados e detectar outliers, que são valores fora de 1,5 vezes o IQR abaixo de Q1 ou acima de Q3.
+
+### Codificação
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Durante a análise das tabelas, foram encontradas diversas features de elementos categóricos, uma variável que representa diferentes categorias ou grupos distintos, sem ordem ou relação numérica entre eles. Tendo isso em vista, ao treinar um modelo relacional, na maioria dos casos, é necessário a codificação dessas variáveis, isto é, a transformação dos dados categóricos em numéricos. Adentrando no ambiente do projeto, a codificação escolhida para esse tipo de tratamento de dados foi a Label-Encoding. O LabelEncoder mapeia cada valor único em uma coluna categórica para um número inteiro. Por exemplo, se você tiver uma coluna com os valores ['Vermelho', 'Verde', 'Azul'], o método pode mapear esses valores para [2, 1, 0], respectivamente. O mapeamento dos valores é feito em ordem lexicográfica. Dessa forma, os dados para o treinamento do modelo priditivo serão utilizados de forma completa e concisa, resultando em uma preparação do modelo de maneira eficiente.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Em resumo, o pré-processamento de dados é uma etapa essencial para garantir a qualidade e a eficiência dos modelos preditivos, especialmente em projetos complexos, como a predição de jogos de futebol. Através da identificação e tratamento de missing values, dados redundantes, outliers e variáveis categóricas, o processo de limpeza e transformação dos dados torna-se fundamental para assegurar que os modelos sejam precisos e capazes de gerar insights valiosos. Assim, as técnicas aplicadas durante o pré-processamento, como a exclusão de colunas irrelevantes, o ajuste de outliers utilizando o método IQR e a codificação de variáveis categóricas, contribuem diretamente para o sucesso do projeto e a confiabilidade dos resultados obtidos.
+
 
 #### 4.2.3. Hipóteses
-```
 Descreva três hipóteses sobre a relação dos dados e o problema.
 Justifique cada uma delas. 
 
 Remova este bloco ao final
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No intuito de entender quais fatores mais influenciam a probabilidade de um jogador marcar um gol, foi selecionado um conjunto de colunas que podem estar diretamente relacionadas a essa questão. A hipótese é que a coluna rank_in_league_top_attackers (que representa o ranking do jogador em comparação a todos os outros atacantes da liga) impacta diretamente as colunas goals_home e goals_away, que contabilizam os gols marcados em casa e fora de casa, respectivamente.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No intuito de entender quais fatores mais influenciam a probabilidade de um jogador marcar um gol, foi selecionado um conjunto de colunas que podem estar diretamente relacionadas a essa questão. A hipótese é que a coluna minutes_played_away(minutos jogados fora de casa), minutes_played_home(minutos jogados dentro de casa) impacta diretamente as colunas goals_home e goals_away, que contabilizam os gols marcados em casa e fora de casa, respectivamente. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A hipótese proposta sugere que, quanto mais tempo um jogador de futebol permanece em campo durante uma partida, maior será a sua chance de marcar um gol. Isso se baseia na lógica de que, com mais tempo de jogo, o jogador tem mais oportunidades para se envolver em jogadas ofensivas, receber passes, fazer finalizações e, consequentemente, aumentar suas chances de converter essas ações em gols.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Para tornar a análise mais precisa e relevante, a tabela foi filtrada para comparar apenas os atacantes. Isso foi feito porque a posição de atacante é naturalmente mais voltada para a finalização e o gol, o que torna a análise mais coerente ao focar em jogadores cujo principal objetivo em campo é marcar gols. Analisar outras posições poderia diluir a correlação, uma vez que jogadores de defesa e meio-campo têm responsabilidades diferentes, que não são diretamente comparáveis à de um atacante.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para testar essa hipótese, foi desenvolvido um gráfico de correlação que analisa a relação entre o ranking do jogador na liga e os gols marcados tanto em jogos em casa quanto fora de casa. O objetivo era verificar se um jogador que está classificado como um dos principais artilheiros da liga realmente tende a marcar mais gols em partidas específicas.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para testar essa hipótese, foi desenvolvido um gráfico de correlação que analisa o número de minutos jogados e os gols marcados tanto em jogos em casa quanto fora de casa. O objetivo era verificar se um jogador que tem um maior número de minutos jogados na liga realmente tende a marcar mais gols em partidas específicas.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os gráficos revelaram que a correlação entre o rank_in_league_top_attackers e os gols marcados (goals_home e goals_away) é, em média, de -0,20. Isso indica uma relação negativa muito fraca entre essas variáveis. Em outras palavras, o fato de um jogador estar bem classificado no ranking dos artilheiros da liga não está fortemente relacionado ao número de gols que ele marca em jogos específicos. Segue abaixo a imagem do gráfico.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O heatmap, que varia de 1 (correlação alta) a -0 (correlação baixa), revela uma correlação moderada de 0,40, em média, entre o tempo jogado e os gols marcados (goals_home e goals_away). Isso indica que, embora exista alguma relação, o tempo que um jogador permanece em campo não é um fator fortemente determinante para o número de gols marcados em jogos específicos.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para confirmar essa análise, desenvolvemos outro gráfico que se tornou essencial para nossa exploração.
 
 <div align="center">
-  <sub>Figura 9 - Correlação entre o rank_in_league_top_attackers e os gols marcados</sub>
-<img src="../assets/graficos/graficoPlayer.png" alt="Descrição da Solução">
+<sub>Figura 9 - Correlação de estastísticas dos atacantes</sub>
+<img src="../assets/graficos/graf1.jpeg" alt="Análise entre minutos jogados e gols marcados">
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com base nos resultados, a hipótese de que o ranking de um jogador na liga teria um impacto direto no número de gols marcados em casa ou fora não foi confirmada. A relação é muito baixa, o que sugere que outros fatores, além do ranking da liga, são mais determinantes para a performance do jogador em termos de gols. Esse insight pode ser útil para direcionar futuras análises a fim de identificar quais outros indicadores são mais significativos na previsão de gols marcados.
-```
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O segundo gráfico mostra uma relação alta entre o tempo jogado e o número de gols marcados, indicando que jogadores que permanecem mais tempo em campo tendem a marcar mais gols. Cada ponto no gráfico representa o número de gols de um jogador específico em relação ao tempo que ele passou em campo. Assim, ao analisar o gráfico, é possível observar que, em geral, jogadores com mais tempo de jogo têm uma tendência a marcar um maior número de gols. Isso confirma que o tempo de jogo pode ter um impacto significativo na produtividade ofensiva dos jogadores.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Portanto, o heatmap mostre uma correlação moderada, o gráfico adicional reforça a ideia de que há uma relação válida entre tempo jogado e gols marcados. A diferença pode estar na forma como essas análises capturam a influência do tempo em campo. O heatmap reflete uma correlação média e pode não capturar nuances, enquanto o segundo gráfico mostra que o tempo de jogo é um fator importante para marcar mais gols. Portanto, é fundamental considerar ambas as análises para entender completamente a relação entre o tempo jogado e a produtividade de gols. O segundo gráfico mostra uma relação alta entre o tempo jogado e o número de gols marcados, indicando que jogadores que permanecem mais tempo em campo tendem a marcar mais gols. Cada ponto no gráfico representa o número de gols de um jogador específico em relação ao tempo que ele passou em campo. Assim, ao analisar o gráfico, é possível observar que, em geral, jogadores com mais tempo de jogo têm uma tendência a marcar um maior número de gols.
+
+
+
+<div align="center">
+<sub>Figura 9 - Relação entre tempo jogado e os gols marcados</sub>
+<img src="../assets/graficos/graf2.png" alt="Gráfico de tempo jogado e os gols marcados">
+<br>
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com base nos resultados, a hipótese de que o ranking de um jogador na liga teria um impacto direto no número de gols marcados em casa ou fora não foi confirmada. A relação é muito baixa, o que sugere que outros fatores, além do ranking da liga, são mais determinantes para a performance do jogador em termos de gols. Esse resultado pode ser útil para direcionar futuras análises a fim de identificar quais outros indicadores são mais significativos na previsão de gols marcados.
+
 
 ### 4.3. Preparação dos Dados e Modelagem
 ```
@@ -819,10 +936,19 @@ Remova este bloco ao final
 [27] LGPD: 13 conceitos básicos para começar a entender. Disponível em: <https://institutolegado.org/blog/lgpd-13-conceitos-basicos-para-comecar-a-entender/?gad_source=1&gclid=Cj0KCQjwq_G1BhCSARIsACc7NxqYlWyJx62AVPXQGt7EtpAkqxGrWZiQGooHsws1PukPo-k3KdeiE1oaAuflEALw_wcB>. Acesso em: 15 ago. 2024.
 
 ## <a name="attachments"></a>Anexos
-```
-Utilize esta seção para anexar materiais como manuais de usuário, 
-documentos complementares que ficaram grandes e não couberam no 
-corpo do texto etc.
 
-Remova este bloco ao final
-```
+[Notebook - Exploração e tratamento de dados - Players](../notebooks/exploracao_processamento/players_tratado.ipynb)
+
+[Google Colab - Exploração e tratamento de dados - Players](https://colab.research.google.com/drive/1H8RvpsqzuV-DaM834PhFa52tS1ILClON#scrollTo=Tj1XvxoQU_Rl)
+
+[Notebook - Exploração e tratamento de dados - Teams 1](../notebooks/exploracao_processamento/teams1_tratado.ipynb)
+
+[Google Colab - Exploração e tratamento de dados - Teams 1](https://colab.research.google.com/drive/1BNMRCBQhZqE0D729FmFSycZzfFBdL0bK)
+
+[Notebook - Exploração e tratamento de dados - Teams 2](../notebooks/exploracao_processamento/teams2_tratado.ipynb)
+
+[Google Colab - Exploração e tratamento de dados - Teams 2](https://colab.research.google.com/drive/1T3_3JLKATjtMoA4DwoVfv_oxKaq5YDWO)
+
+[Exploração e tratamento de dados - Matches](../notebooks/exploracao_processamento/matches_tratado.ipynb)
+
+[Google Colab - Exploração e tratamento de dados - Matches](https://colab.research.google.com/drive/1R9YBh4Qpz0WeUhHjkDQLRM3it7Taau79#scrollTo=6w_vyrGPReY9)
