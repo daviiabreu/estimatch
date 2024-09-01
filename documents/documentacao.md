@@ -430,7 +430,7 @@ Formado em Engenharia Agronômica, Ricardo usaria o modelo preditivo para integr
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Para uma melhor visualização do mapa da jornada do usuário, é possível acessar o Board no Miro [clicando aqui](https://miro.com/app/board/uXjVKlbEFD0=/?share_link_id=593835182845)<a>.
+&nbsp;&nbsp;&nbsp;&nbsp;Para uma melhor visualização do mapa da jornada do usuário, é possível acessar o Board no Miro [clicando aqui](https://miro.com/app/board/uXjVKlbEFD0=/?share_link_id=593835182845).
 
 
 ##### FASE 1<BR>
@@ -662,15 +662,44 @@ Remova este bloco ao final
 ```
 
 #### 4.2.2. Pré-processamento dos dados
-```
-Apresentar quais foram as ações realizadas de limpeza (tratamento de 
-missing values e remoção de outliers) e transformação (normalização 
-e codificação) das colunas.
-Se houverem outliers, cite quais são e qual(is) correção(ões) será(ão) 
-aplicada(s).
 
-Remova este bloco ao final
-```
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; O pré-processamento de dados é uma etapa fundamental na construção de modelos preditivos, sendo responsável pela preparação de grandes dados para análise. Este processo envolve a aplicação de diversas técnicas que visam melhorar a qualidade dos dados, transformando-os para serem utilizados em algoritmos de machine learning eficientemente. Em um cenário onde a precisão dos modelos preditivos é crucial, como no projeto atual, para predição de jogos de futebol a partir de dados, o pré-processamento assume um papel ainda mais vital. <br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Durante o pré-processamento, é comum lidar com problemas como outliers, que são valores “incomuns” que podem distorcer as análises, missing values, ou dados ausentes, que podem introduzir viés ou resultar em modelos incompletos e dados redundantes, que podem adicionar uma grande quantidade de informação sem adicionar valor real ao modelo. A limpeza desses dados, portanto, não apenas melhora a eficiência dos modelos, mas também aumenta sua acurácia e concisa. <br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Portanto, segue abaixo as features e dados que foram observados e excluídos na limpeza de dados durante o pré-processamento de dados: <br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Observação: Devido ao grande número de tabelas, irá ser usado como exemplo apenas uma, a table players. <br>
+
+### Missing Values e Dados Nulos
+Os dados tratados foram analisados e envolvem dois tipos de casos, missing values (valores ausentes) e dados nulos. Essas inconsistências são definidas como: Os Missing Values, como o próprio nome diz, esse tipo de dados envolve a falta de material; Os Dados Nulos abrangem os dados nos quais são preenchidos pelo valor zero (nulo). A existência de colunas inteiras compostas por informações dessa cunha era uma vertente real, onde poderiam distorcer os resultados e comprometer a acurácia dos modelos, portanto exclusão dessas colunas foi necessária para garantir a análise correta dos dados. <br>
+
+### Dados Redundantes
+
+Dados redundantes em uma tabela são informações duplicadas ou repetitivas que não acrescentam valor ao conjunto de dados e podem gerar um grande volume de dados inaproveitáveis, dificultar análises precisas e diminuir a eficiência dos modelos de machine learning. Nesse sentido, a maioria dos dados redundantes que enfrentamos envolvem features que derivam de outras, isto é, dados onde a partir de outros dois dados podemos aplicar uma fórmula e obte-lo, nesse caso temos três tipos de features que decidimos excluir:
+
+#### per_game
+As features que são agrupadas com o título “per_game”, incluem as colunas onde participam de uma fórmula que seria o dado de um jogador dividido pela quantidade de jogos que ele jogou. Podemos tomar como exemplo, a feature goals_per_game, que é formada pelo goals_total_overall (gols totais de um jogador) dividido pelas appearances_overall (aparições em partidas de um jogador).
+
+#### per_90_overall
+Os dados onde envolvem as informações de um jogador multiplicado por 90 e dividido pela quantidade em minutos que ele jogou, fazem parte da feature per_90_overall, ou seja, eventos que acontecem em 90 minutos de jogo. Pode-se ilustrar com a feature goals_per_90_overall, que é formada pela coluna goals_total_overall multiplicada por 90 e dividida pela coluna minutes_played_overall.
+
+#### percentile
+Essa feature é baseada em uma informação qualquer de um jogador e é relacionada com a média desses dados e comparada com outros jogadores. Podemos ilustrar com pass_completion_rate_percentile_overall, essa feature é formada pela divisão entre os passes completos pelo (passes_completed_total_overall) total de passes dados (passes_total_overall), e assim feita uma média de todos esses dados e comparado estatísticamente com ela. Se um jogador tem 80 de pass_completion_rate_percentile_overall quer dizer que ele tem a taxa de passes completos maior que 80% dos jogadores.
+
+#### Somados
+Nesse caso, há features que são a soma de outras colunas, como no caso das categorias home e away, que representam jogos fora e dentro de casa, isso resulta em dados que são “gerais” serem redundantes, pois são a soma dessas duas. Para um melhor esclarecimento, podemos tomar como exemplo a feature shots_total_overall, que em sua definição são os chutes totais dados por um jogador. Essa coluna se classifica como um dado redundante pois é a soma dos chutes no gol (shots_on_target_total_overall) e fora do gol (shots_off_target_total_overall).
+
+### Outliers
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Dados ruidosos, ou outliers, são pontos em um conjunto de dados que se desviam significativamente dos outros, representando valores incomuns ou extremos. Esses outliers podem surgir por diversos motivos, como erros de medição, variações naturais no processo ou ocorrências raras, e podem distorcer análises estatísticas, como médias ou regressões, levando a interpretações incorretas. Identificar e tratar esses outliers é crucial para garantir que as análises sejam precisas e representativas da realidade. Dependendo do contexto, outliers podem ser removidos, transformados ou ajustados para minimizar seu impacto nas análises. Agora, adentrando no cenário do projeto, a vertente dos outliers foi solucionada a partir do método IQR, Interquartile Range que é a diferença entre o terceiro quartil (Q3) e o primeiro quartil (Q1) de um conjunto de dados, representando a faixa central de 50% dos valores. Ele é usado para identificar a dispersão dos dados e detectar outliers, que são valores fora de 1,5 vezes o IQR abaixo de Q1 ou acima de Q3.
+
+### Codificação
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Durante a análise das tabelas, foram encontradas diversas features de elementos categóricos, uma variável que representa diferentes categorias ou grupos distintos, sem ordem ou relação numérica entre eles. Tendo isso em vista, ao treinar um modelo relacional, na maioria dos casos, é necessário a codificação dessas variáveis, isto é, a transformação dos dados categóricos em numéricos. Adentrando no ambiente do projeto, a codificação escolhida para esse tipo de tratamento de dados foi a Label-Encoding. O LabelEncoder mapeia cada valor único em uma coluna categórica para um número inteiro. Por exemplo, se você tiver uma coluna com os valores ['Vermelho', 'Verde', 'Azul'], o método pode mapear esses valores para [2, 1, 0], respectivamente. O mapeamento dos valores é feito em ordem lexicográfica. Dessa forma, os dados para o treinamento do modelo priditivo serão utilizados de forma completa e concisa, resultando em uma preparação do modelo de maneira eficiente.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Em resumo, o pré-processamento de dados é uma etapa essencial para garantir a qualidade e a eficiência dos modelos preditivos, especialmente em projetos complexos, como a predição de jogos de futebol. Através da identificação e tratamento de missing values, dados redundantes, outliers e variáveis categóricas, o processo de limpeza e transformação dos dados torna-se fundamental para assegurar que os modelos sejam precisos e capazes de gerar insights valiosos. Assim, as técnicas aplicadas durante o pré-processamento, como a exclusão de colunas irrelevantes, o ajuste de outliers utilizando o método IQR e a codificação de variáveis categóricas, contribuem diretamente para o sucesso do projeto e a confiabilidade dos resultados obtidos.
+
 
 #### 4.2.3. Hipóteses
 ```
