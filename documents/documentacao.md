@@ -430,7 +430,7 @@ Formado em Engenharia Agronômica, Ricardo usaria o modelo preditivo para integr
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Para uma melhor visualização, é possível acessar através <a>
+&nbsp;&nbsp;&nbsp;&nbsp;Para uma melhor visualização do mapa da jornada do usuário, é possível acessar o Board no Miro [clicando aqui](https://miro.com/app/board/uXjVKlbEFD0=/?share_link_id=593835182845)<a>.
 
 
 ##### FASE 1<BR>
