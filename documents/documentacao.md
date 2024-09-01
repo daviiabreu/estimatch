@@ -421,16 +421,17 @@ Formado em Engenharia Agronômica, Ricardo usaria o modelo preditivo para integr
 * **Utilização durante os jogos:** Rafael aplica as previsões durante um churrasco com amigos, ficando mais animado e confiante ao ver que o modelo acerta as previsões, o que lhe permite ganhar apostas.
 * **Aprovação:** Finalmente, Rafael decide continuar usando a plataforma, satisfeito com os resultados e como a experiência aprimorou sua interação com os jogos.
 
-&nbsp;&nbsp;&nbsp;&nbsp;A jornada mostra uma curva emocional, onde Rafael começa frustrado, mas à medida que avança no uso da plataforma, suas emoções passam por curiosidade, surpresa, animação, até alcançar a satisfação. A jornada também destaca as oportunidades para personalizar a plataforma, focando em oferecer previsões específicas que atendam aos interesses de Rafael, como jogos do São Paulo.
+&nbsp;&nbsp;&nbsp;&nbsp;A jornada mostra uma curva emocional, onde Rafael começa frustrado, mas à medida que avança no uso da plataforma, suas emoções passam por curiosidade, surpresa, animação, até alcançar a satisfação. A jornada também destaca as oportunidades para personalizar a plataforma, focando em oferecer previsões específicas que atendam aos interesses de Rafael, como jogos do São Paulo. A imagem a seguir representa a jornada do usuário, dentro do mapa destacamos uma oportunidade e responsabilidade gerais da jornada. Em seguida, abordaremos as oportunidades e responsabilidades específicas de cada fase.
 
 <div align="center">
   <sub>Figura 9 - Jornada do Usuário</sub>
-<img src="../assets/jornada-do-usuario.png" alt="Descrição da Solução">
+  <p align="center">
+<img src="../assets/jornada.jpg" alt="Descrição da Solução">
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Para uma melhor visualização do mapa da jornada do usuário, é possível acessar o Board no Miro [clicando aqui](https://miro.com/app/board/uXjVKlbEFD0=/?share_link_id=593835182845)<a>.
+&nbsp;&nbsp;&nbsp;&nbsp;Para uma melhor visualização do mapa da jornada do usuário, é possível acessar o Board no Miro [clicando aqui](https://miro.com/app/board/uXjVKlbEFD0=/?share_link_id=593835182845)<a>. 
 
 
 ##### FASE 1<BR>
