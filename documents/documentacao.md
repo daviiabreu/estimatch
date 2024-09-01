@@ -992,4 +992,4 @@ Remova este bloco ao final
 
 [Exploração e tratamento de dados - Matches](../notebooks/exploracao_processamento/matches_tratado.ipynb)
 
-[Google Colab - Exploração e tratamento de dados - Matches](https://colab.research.google.com/drive/1R9YBh4Qpz0WeUhHjkDQLRM3it7Taau79#scrollTo=6w_vyrGPReY9)
+[Google Colab - Exploração e tratamento de dados - Matches](https://colab.research.google.com/drive/1cLXQ6BQwl4bRoyCAgS47wn8U-Tukb1t7#scrollTo=al14FkqhuuTm)
