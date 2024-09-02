@@ -422,16 +422,15 @@ Formado em Engenharia Agronômica, Ricardo usaria o modelo preditivo para integr
 * **Utilização durante os jogos:** Rafael aplica as previsões durante um churrasco com amigos, ficando mais animado e confiante ao ver que o modelo acerta as previsões, o que lhe permite ganhar apostas.
 * **Aprovação:** Finalmente, Rafael decide continuar usando a plataforma, satisfeito com os resultados e como a experiência aprimorou sua interação com os jogos.
 
-&nbsp;&nbsp;&nbsp;&nbsp;A jornada mostra uma curva emocional, onde Rafael começa frustrado, mas à medida que avança no uso da plataforma, suas emoções passam por curiosidade, surpresa, animação, até alcançar a satisfação. A jornada também destaca as oportunidades para personalizar a plataforma, focando em oferecer previsões específicas que atendam aos interesses de Rafael, como jogos do São Paulo. A imagem a seguir representa a jornada do usuário, dentro do mapa destacamos uma oportunidade e responsabilidade gerais da jornada. Em seguida, abordaremos as oportunidades e responsabilidades específicas de cada fase.
+&nbsp;&nbsp;&nbsp;&nbsp;A jornada mostra uma curva emocional, onde Rafael começa frustrado, mas à medida que avança no uso da plataforma, suas emoções passam por curiosidade, surpresa, animação, até alcançar a satisfação. A jornada também destaca as oportunidades para personalizar a plataforma, focando em oferecer previsões específicas que atendam aos interesses de Rafael, como jogos do São Paulo. A imagem a seguir representa a jornada do usuário, dentro do mapa destacamos uma oportunidade e responsabilidade geral da jornada. Em seguida, abordaremos as oportunidades e responsabilidades específicas de cada fase.
 
 <div align="center">
-<sub>Figura 9 - Jornada do Usuário</sub>
-<br>
+  <sub>Figura 9 - Jornada do Usuário</sub>
+  <p align="center">
 <img src="../assets/jornada.jpg" alt="Descrição da Solução">
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
-
 
 &nbsp;&nbsp;&nbsp;&nbsp;Para uma melhor visualização do mapa da jornada do usuário, é possível acessar o Board no Miro [clicando aqui](https://miro.com/app/board/uXjVKlbEFD0=/?share_link_id=593835182845).
 
@@ -826,7 +825,7 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas hipóteses e suas respectivas análises fornecem insights importantes sobre os fatores que influenciam o desempenho de jogadores e times, ajudando a orientar futuras estratégias de jogo e modelagens preditivas no contexto esportivo.
 
 <div align="center">
-<sub>Figura 12 - Gráfico de barras dos resultados</sub>
+<sub>Figura 15 - Relação de vitoria por passe de bola</sub>
 <img src="../assets/graficos/grafico_teams.png" alt="Gráfico de Barras dos Resultados">
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
