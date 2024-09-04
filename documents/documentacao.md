@@ -858,26 +858,28 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 
 
 ### 4.3. Preparação dos Dados e Modelagem
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ao longo desta seção, trataremos do processo de preparação dos dados e da construção do modelo preditivo em si. Para realizar tal tarefa, em ordem, primeiro temos a etapa de preparação dos dados, que já foi realizada na seção 4.2, "Compreensão dos dados", e que foi muito importante pois influencia na performance do modelo diretamente. Apenas relembrando brevemente, nela foram tratados diferentes tipos de dados, como valores nulos, outliers, foi feita a normalização e codificação de variáveis, entre outros.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nessa seção, inicialmente, focaremos na organização dos dados em conjuntos de treinamento, validação e testes, garantindo que a distribuição dos dados reflita o problema.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Em seguida, detalharemos a modelagem, abordando a escolha e a construção das features que melhor ajudam na predição das informações que queremos obter e nas hipóteses que formulamos, também abordadas na seção 4.2. Cada feature será discutida em termos de sua relevância e impacto potencial no desempenho do modelo.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Além disso, apresentaremos as métricas utilizadas para avaliar o modelo, escolhidas para refletir diferentes aspectos de sua performance, como acurácia, precisão e capacidade de generalização. E, por fim, falaremos do primeiro modelo candidato, explicaremos por que escolhemos ele, suas métricas e comparações com outros modelos.
+
 ```
 Caso seu projeto seja Modelo Supervisionado, apresentar: 
+
 a) Organização dos dados (conjunto de treinamento, validação e testes)
+
 b) Modelagem para o problema (proposta de features com a explicação 
-   completa da linha de raciocínio).
+completa da linha de raciocínio).
+
 c) Métricas relacionadas ao modelo (pelo menos 3).
-d) Apresentar o primeiro modelo candidato, e uma discussão sobre os 
-   resultados deste modelo (discussão sobre as métricas para esse 
-   modelo candidato).
 
-Caso seu projeto seja Modelo Não-Supervisionado, apresentar:
-a) Modelagem para o problema (proposta de features com a explicação 
-   completa da linha de raciocínio).
-b) Primeiro modelo candidato para o problema.
-c) Justificativa para a definição do K do modelo.
-d) Escolha de um tipo de sistema de recomendação e a justificativa 
-   para essa escolha.
-
-Remova este bloco ao final
+d) Apresentar o primeiro modelo candidato, e uma discussão sobre os resultados deste modelo (discussão sobre as métricas para esse modelo candidato).
 ```
+
 
 ### 4.4. Comparação de Modelos
 ```
