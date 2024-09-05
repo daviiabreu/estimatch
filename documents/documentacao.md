@@ -500,6 +500,12 @@ Formado em Engenharia Agronômica, Ricardo usaria o modelo preditivo para integr
 - **“Tratamento de Dados Pessoais”**: significa qualquer operação efetuada no âmbito dos Dados Pessoais, por meio de meios automáticos ou não, tal como a coleta, gravação, organização, estruturação, armazenamento, adaptação ou alteração, recuperação, consulta, utilização, divulgação por transmissão, disseminação ou, alternativamente, disponibilização, harmonização ou associação, restrição, eliminação ou destruição. Também é considerado Tratamento de Dados Pessoais qualquer outra operação prevista nos termos da legislação aplicável;
 - **“Leis de Proteção de Dados”**: significa todas as disposições legais que regulem o Tratamento de Dados Pessoais, incluindo, porém sem se limitar, a Lei nº 13.709/18, Lei Geral de Proteção de Dados Pessoais (“LGPD”).
 
+### Controlador e Operador dos Dados
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta parceria, a IBM BRASIL-INDÚSTRIA E SERVIÇOS DE INFORMÁTICA LTDA. atua como Controlador dos Dados, sendo responsável por definir as finalidades e os meios de tratamento dos Dados Pessoais. Isso significa que a IBM é a entidade que decide quais dados serão coletados, como serão utilizados, e com quais terceiros esses dados poderão ser compartilhados, sempre de acordo com as diretrizes estabelecidas na Lei Geral de Proteção de Dados Pessoais (LGPD).
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O grupo StrikersAI, por sua vez, atua como Operador dos Dados. Isso significa que a equipe StrikersAI realiza o tratamento dos Dados Pessoais em nome da empresa, seguindo rigorosamente as instruções fornecidas pelo Controlador. O Operador não possui autonomia para decidir sobre as finalidades e os meios de tratamento dos dados, devendo agir estritamente conforme o estabelecido pela IBM e em conformidade com as disposições legais.
+
 <!-- Para quais finalidades os dados são utilizados -->
 ### Uso de Dados Pessoais
 
