@@ -395,41 +395,45 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; As personas são representações fictícias de usuários ideais baseadas em pesquisas, fundamentais para guiar estratégias no desenvolvimento de um produto. Elas permitem que empresas e equipes compreendam profundamente as necessidades, comportamentos e objetivos de seus clientes, facilitando a criação de experiências mais personalizadas e eficazes. Ao alinhar produtos e serviços à produção das personas, as organizações podem melhorar a conformidade do projeto com as expectativas do cliente, tornando-se mais próximas de um mercado cada vez mais orientado pelo consumidor.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Em uma pesquisa de campo realizada no dia 12/08, entrevistamos especialistas no contexto do futebol, como Eudes Viana, narrador da Band, e Carlos Vinícius, técnico do River Plate de Andrelândia, Minas Gerais. No entanto, as respostas dos entrevistados indicaram que as personas mencionadas não foram selecionadas com base nas suas contribuições. Ao entrar em contato com Eudes Viana, narrador da Band, ele afirmou que, atualmente, não vê aplicabilidade para o nosso projeto em seu trabalho. Ele explicou que utiliza apenas um pequeno banco de dados com informações passadas dos jogadores e não considera relevante fazer previsões durante as partidas. Da mesma forma, Carlos Vinícius mencionou que o uso de inteligência artificial para auxiliar nos treinos dos jogadores apresenta dificuldades práticas. Ele citou como exemplo o caso dos atacantes, que costumam receber mais bolas, mas observou que com a IA, isso se torna mais complicado.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Inicialmente, planejamos criar personas baseadas em um treinador e um narrador de futebol. Para isso realizamos uma pesquisa de campo  no dia 12/08, entrevistamos especialistas no contexto do futebol, como Eudes Viana, narrador da Band, e Carlos Vinícius, técnico do River Plate de Andrelândia, Minas Gerais. No entanto, as respostas dos especialistas indicaram que eles não veem necessidade de utilizar nossa solução em seus contextos de trabalho. Ao entrar em contato com Eudes Viana, narrador da Band, ele afirmou que, atualmente, não vê aplicabilidade para o nosso projeto em seu trabalho. Ele explicou que utiliza apenas um pequeno banco de dados com informações passadas dos jogadores e não considera relevante fazer previsões durante as partidas. Da mesma forma, Carlos Vinícius mencionou que o uso de inteligência artificial para auxiliar nos treinos dos jogadores apresenta dificuldades práticas. Ele citou como exemplo o caso dos atacantes, que costumam receber mais bolas, mas observou que com a IA, isso se torna mais complicado. 
+  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com base nas entrevistas realizadas, identificamos que as personas iniciais (treinador e narrador) não refletiam uma necessidade real para a aplicação da nossa solução. Portanto, ajustamos nossas personas para perfis mais alinhados ao contexto do projeto. As novas personas incluem um fã de futebol, um analista de desempenho e um empresário que vê valor no uso de modelos preditivos para impulsionar seu negócio. Essas personas foram selecionadas para garantir que nossa solução atenda de forma mais precisa às necessidades dos usuários. A seguir com as 3 imagens explicaremos cada persona e qual é sua necessidade. 
 
 
 
 
 <div align="center">
-  <sub>Figura 6 - Persona 1 (Rafael Silva)</sub>
-<img src="../assets/negocios/personas/rafael.png" alt="Persona 1 (Rafael Silva)">
+ <sub>Figura 5 - Persona 1 (Rafael Silva)</sub>
+<img src="../assets/1.png" alt="Persona 1 (Rafael Silva)">
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
 <div align="center">
-  <sub>Figura 7 - Persona 2 (Ryan Ramos)</sub>
-<img src="../assets/negocios/personas/persona2.png" alt="Persona 2 (Ryan Ramos)">
+ <sub>Figura 6 - Persona 2 (Ryan Ramos)</sub>
+<img src="../assets/2.png" alt="Persona 2 (Ryan Ramos)">
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
 <div align="center">
-  <sub>Figura 8 - Persona 3 (Ricardo Lenz)</sub>
-<img src="../assets/negocios/personas/ricardo.png" alt="Persona 3 (Ricarod Lenz)">
+ <sub>Figura 7 - Persona 3 (Ricardo Lenz)</sub>
+<img src="../assets/3.png" alt="Persona 3 (Ricarod Lenz)">
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Sendo assim, a partir das personas é possível “prever” as experiências e comportamentos dos usuários, de maneira que foi produzido três personas, tal qual todas possuem seus propósitos e dores. Nessa perspectiva, é viável perceber que tais representações fazem uma tangente com o desenvolvimento do projeto e  cada uma conecta suas necessidades com as tecnologias que serão apresentadas dessa forma:
 
-- Rafael Silva
-Rafael como um fã e acompanhador de futebol, representa o utilizador do modelo que usaria suas previsões e estatísticas para conseguir melhor eficiência em seus palpites.
+&nbsp;&nbsp;&nbsp;&nbsp;Para uma melhor visualização das personas, é possível acessar o Canvas [clicando aqui](https://www.canva.com/design/DAGEOHOxLMs/dM2sBuiwAf8U9o8m9eyVbA/edit?utm_content=DAGEOHOxLMs&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton).
 
-- Ryan Ramos
-Ryan, como um Analista de Desempenho, seria um usuário ávido da previsão e avaliação de dados da ferramenta. Nesse sentido, potencializaria a eficiência do seu trabalho, pois aumentaria o número de informações e conhecimento sobre os atletas e dados sobre sua área de trabalho.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A partir das personas desenvolvidas, podemos prever as necessidades e expectativas dos usuários em relação ao nosso projeto. Com isso, nossa solução visa atender diretamente às dores e motivações identificadas:
 
-- Ricardo Lenz 
-Formado em Engenharia Agronômica, Ricardo usaria o modelo preditivo para integrar com seu atual negócio agropecuário, prevendo possíveis pragas e falhas em equipamentos.
+- Rafael Silva: Nossa solução de modelo preditivo fornecerá previsões de jogos e estatísticas detalhadas, ajudando Rafael a tomar decisões mais informadas em suas apostas e melhorar sua experiência como fã de futebol.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sendo assim, visando atingir as personas abordadas acima com nosso projeto de forma a mitigar suas dores e suprir suas motivações e objetivos, a solução que discutimos e foi proposta foi a seguinte:
+- Ryan Ramos: A solução será uma ferramenta essencial para Ryan, oferecendo dados de desempenho e insights analíticos que aprimoram suas avaliações e estratégias no campo esportivo, facilitando seu trabalho como analista de desempenho.
+
+- Ricardo Lenz: Embora Ricardo esteja fora do contexto direto do futebol, a flexibilidade da nossa solução preditiva permite que ele a utilize para prever eventos críticos em sua área de atuação, como pragas em plantações ou falhas de equipamento, ajudando-o a mitigar riscos no setor agropecuário.
+
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sendo assim, visando atingir as personas abordadas acima com nosso projeto de forma a mitigar suas dores e suprir suas motivações e objetivos, a solução geral que discutimos e foi proposta foi a seguinte:
 
 <div align="center">
   <sub>Figura 9 - Descrição da Solução</sub>
@@ -437,6 +441,8 @@ Formado em Engenharia Agronômica, Ricardo usaria o modelo preditivo para integr
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
+
+
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, a partir de um modelo preditivo e inteligência artificial poderemos prever os dados das partidas, fornecendo importantes informações para as personas, o que, no fim, resultará em um projeto analgésico para as dores dessas personas e que visa atingir seus objetivos.
 
@@ -463,6 +469,7 @@ Formado em Engenharia Agronômica, Ricardo usaria o modelo preditivo para integr
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
+
 
 &nbsp;&nbsp;&nbsp;&nbsp;Para uma melhor visualização do mapa da jornada do usuário, é possível acessar o Board no Miro [clicando aqui](https://miro.com/app/board/uXjVKlbEFD0=/?share_link_id=593835182845).
 
@@ -863,7 +870,7 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas hipóteses e suas respectivas análises fornecem insights importantes sobre os fatores que influenciam o desempenho de jogadores e times, ajudando a orientar futuras estratégias de jogo e modelagens preditivas no contexto esportivo.
 
 <div align="center">
-<sub>Figura 16 - Relação de vitoria por passe de bola</sub>
+<sub>Figura 16 - Relação de vitória por passe de bola</sub>
 <img src="../assets/graficos/grafico_teams.png" alt="Gráfico de Barras dos Resultados">
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
