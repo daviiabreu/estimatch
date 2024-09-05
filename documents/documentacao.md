@@ -378,13 +378,13 @@ Remova este bloco ao final
 
 <div align="center">
   <sub>Figura 6 - Persona 2 (Ryan Ramos)</sub>
-<img src="../assets/3.png" alt="Persona 2 (Ryan Ramos)">
+<img src="../assets/2.png" alt="Persona 2 (Ryan Ramos)">
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
 <div align="center">
   <sub>Figura 7 - Persona 3 (Ricardo Lenz)</sub>
-<img src="../assets/4.png" alt="Persona 3 (Ricarod Lenz)">
+<img src="../assets/3.png" alt="Persona 3 (Ricarod Lenz)">
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
