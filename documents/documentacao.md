@@ -75,7 +75,7 @@
 <br>
 <img src="../assets/negocios/diagrama_crisp.png" alt="Metodologia CRISP-DM">
 <br>
-<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+<sup>Fonte: Escola DNC (2020)</sup>
 </div>
 
 
