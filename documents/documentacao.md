@@ -876,7 +876,7 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
-##### 4.2.3.3. Hipótese: Relação entre Posse de Bola e Resultado da Partida (Tabela Teams)
+##### 4.2.3.3. Hipótese: Relação entre Posse de Bola e Resultado da Partida (Tabela Matches)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Esta hipótese explora a relação entre a posse de bola e o resultado da partida, com o objetivo de verificar se o time que mantém maior posse de bola tende a vencer o jogo. A posse de bola é frequentemente associada ao controle do jogo, e, portanto, a hipótese sugere que times com maior posse de bola têm mais chances de vitória. No entanto, é importante considerar que a posse de bola isoladamente pode não ser suficiente para garantir a vitória, já que a conversão das oportunidades de gol também desempenha um papel importante.
 
@@ -909,6 +909,41 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Em seguida, detalharemos a modelagem, abordando a escolha e a construção das features que melhor ajudam na predição das informações que queremos obter e nas hipóteses que formulamos, também abordadas na seção 4.2. Cada feature será discutida em termos de sua relevância e impacto potencial no desempenho do modelo.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Além disso, apresentaremos as métricas utilizadas para avaliar o modelo, escolhidas para refletir diferentes aspectos de sua performance, como acurácia, precisão e capacidade de generalização. E, por fim, falaremos do primeiro modelo candidato, explicaremos por que escolhemos ele, suas métricas e comparações com outros modelos.
+
+#### 4.3.1 Organização dos dados
+
+#### 4.3.2 Modelagem para o problema
+
+#### 4.3.3 Métricas relacionadas ao modelo
+
+#### 4.3.4 Apresentar o primeiro modelo
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ao pensar nos modelos de aprendizado que iríamos usar no projeto, consideramos usar o aprendizado supervisionado quanto o não supervisionado. Inicialmente, avaliamos o aprendizado não supervisionado, mas percebemos que ele não seria ideal para fazer previsões de jogos de futebol. Esse tipo de aprendizado é mais útil para descobrir padrões ocultos ou agrupar dados que não têm rótulos, enquanto o que precisamos é fazer previsões claras baseadas em dados rotulados.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dentro dos modelos supervisionados, também analisamos algumas opções que não se encaixam bem no nosso projeto. Entre eles, consideramos e descartamos as redes neurais, o k-Nearest Neighbors (k-NN), a regressão linear e a regressão logística. A seguir, explicaremos os motivos pelos quais esses modelos não foram considerados escolhidos para o nosso projeto.
+
+<div align="center">
+<sub>Figura 18 - Algoritmo de Classificação e Regressão</sub>
+<br>
+<img src="../assets/secao_4.3/Aprendizado-supervisionada.png" alt="Algoritmo de Classificação e Regressão">
+<br>
+<sup>Fonte: Lean Saúde (2019)<a href="#6-referências">[29]</a></sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No caso das redes neurais, optamos por não utilizá-las como modelo de aprendizado devido a algumas limitações. Redes neurais precisam de uma grande quantidade de dados para serem treinadas de forma eficaz, pois só assim conseguem capturar padrões complexos e fazer previsões que realmente se aplicam a novos dados. No nosso caso, o parceiro forneceu uma quantidade bastante limitada de dados, com apenas 20 linhas em cada uma das 5 tabelas. Isso está bem abaixo do ideal, que seria ter pelo menos algumas milhares de linhas para que o modelo pudesse funcionar bem e entregar resultados mais precisos.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Além disso, existe um alto risco de overfitting. Overfitting ocorre quando o modelo se ajusta muito bem aos dados de treinamento, a ponto de "memorizar" os exemplos em vez de aprender padrões que possam ser aplicados a novos dados. Isso poderia acontecer porque temos poucos dados, pois o modelo não iria possuir exemplos suficientes para capturar variedades de padrões que existem em partidas de futebol.  Assim levando a um desempenho ruim quando o modelo é testado com dados que ele nunca viu antes.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O segundo modelo que decidimos não usar foi o k-Nearest Neighbors (k-NN), pois ele é mais utilizado para classificação ou regressão. Em vez de fornecer uma previsão específica para novos dados, o k-NN apenas compara os dados de entrada com exemplos existentes, classificando-os conforme os vizinhos mais próximos. Com isso achamos melhor não utilizar já que nosso objetivo com os modelos é ter uma previsão das partidas.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O terceiro modelo foi a Regressão Logística, que é muito comum em problemas de classificação binária. Embora a regressão logística seja uma boa escolha para prever probabilidades, ela não se adequa bem ao nosso projeto, que precisa lidar com múltiplas classes e variáveis complexas. Além disso, o nosso problema envolve mais do que apenas uma classificação simples entre dois resultados (por exemplo, vitória ou derrota), já que estamos interessados em prever também o placar exato e outros eventos, como o autor do primeiro gol. Esse grau de complexidade não é bem capturado por um modelo de regressão logística, que pode ser limitado em sua capacidade de capturar interações mais sutis entre as variáveis.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Por fim, a Regressão Linear, que é geralmente utilizada para prever valores contínuos. No entanto, o problema que estamos abordando não envolve diretamente a previsão de valores numéricos contínuos, mas sim a classificação de eventos e probabilidades (como o vencedor de uma partida ou o momento mais provável de um gol). Embora possamos adaptar a regressão linear para alguns aspectos específicos (como prever o número total de gols em uma partida), ela não é a melhor escolha para capturar a natureza categórica e probabilística das previsões que queremos fazer. Além disso, a regressão linear pode ser muito sensível a outliers e, com o nosso conjunto de dados limitado e não completamente balanceado, isso poderia resultar em previsões distorcidas.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Após descartarmos os modelos mencionados devido às suas limitações, procuramos um modelo para trabalhar com dados limitados e flexível o suficiente para lidar com diferentes tipos de variáveis. Nesse contexto, a Random Forest foi escolhida por resolver problemas de classificação complexos e por ser uma técnica que, ao combinar várias árvores de decisão, é capaz de melhorar a precisão das previsões, além de reduzir o risco de overfitting. Cada árvore de decisão da Random Forest é treinada em um subconjunto aleatório dos dados, e a previsão final é baseada na média ou na maioria das previsões individuais dessas árvores. Isso significa que, mesmo se uma ou outra árvore fizer uma previsão incorreta, a combinação de múltiplas árvores pode fornecer um resultado confiável.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Vale destacar que a Random Forest é extremamente flexível em lidar com diferentes tipos de variáveis. Nosso conjunto de dados inclui informações distintas, como características de jogadores (nome, time, posição), resultados de partidas (data, times, placar), e estatísticas do jogo (posse de bola, chutes a gol, faltas, escanteios). A Random Forest consegue facilmente lidar com essa combinação de variáveis categóricas e numéricas, independentemente do tipo de dado envolvido.
+
 
 ```
 Caso seu projeto seja Modelo Supervisionado, apresentar: 
@@ -1022,6 +1057,8 @@ Remova este bloco ao final
 [27] Lei Geral de Proteção de Dados Pessoais (LGPD), LEI Nº 13.709, DE 14 DE AGOSTO DE 2018. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm>. Acesso em: 15 ago. 2024.
 
 [28] LGPD: 13 conceitos básicos para começar a entender. Disponível em: <https://institutolegado.org/blog/lgpd-13-conceitos-basicos-para-comecar-a-entender/?gad_source=1&gclid=Cj0KCQjwq_G1BhCSARIsACc7NxqYlWyJx62AVPXQGt7EtpAkqxGrWZiQGooHsws1PukPo-k3KdeiE1oaAuflEALw_wcB>. Acesso em: 15 ago. 2024.
+
+[29] TECNICO. Aprendizado Supervisionado vs. Aprendizado Não-Supervisionado em machine learning. Lean Saúde. Disponível em: <https://www.leansaude.com.br/aprendizado-supervisionado-vs-aprendizado-nao-supervisionado-em-machine-learning/>. Acesso em: 07 set. 2024.
 
 ## <a name="attachments"></a>Anexos
 
