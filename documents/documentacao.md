@@ -945,18 +945,77 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Vale destacar que a Random Forest é extremamente flexível em lidar com diferentes tipos de variáveis. Nosso conjunto de dados inclui informações distintas, como características de jogadores (nome, time, posição), resultados de partidas (data, times, placar), e estatísticas do jogo (posse de bola, chutes a gol, faltas, escanteios). A Random Forest consegue facilmente lidar com essa combinação de variáveis categóricas e numéricas, independentemente do tipo de dado envolvido.
 
 
-```
+
 Caso seu projeto seja Modelo Supervisionado, apresentar: 
 
 a) Organização dos dados (conjunto de treinamento, validação e testes)
 
-b) Modelagem para o problema (proposta de features com a explicação 
-completa da linha de raciocínio).
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As features (ou variáveis explicativas) são os atributos ou características utilizadas como entrada no modelo de machine learning para prever o que se deseja e são essenciais porque fornecem os dados que o modelo utiliza para fazer suas previsões.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Utilizamos o algoritmo Random Forest para identificar as principais features do nosso modelo e avaliar se elas estão alinhadas com o objetivo. O Random Forest, além de selecionar as features, também nos ajuda a medir a importância de cada uma, o que nos permite entender quais variáveis têm maior impacto na previsão do modelo.
+
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Na tabela "players", queremos prever a probabilidade de um jogador marcar um gol. Abaixo estão as principais features selecionadas pelo modelo, em ordem de importância:
+
+- shot_conversion_rate_overall (Taxa de Conversão de Finalizações: 0.105859):
+
+Esta feature mede a porcentagem de finalizações que resultam em gols. É uma variável essencial, pois quanto mais eficiente o jogador é em converter chutes em gols, maior a probabilidade dele marcar em futuras oportunidades. Uma alta taxa de conversão indica um jogador letal nas finalizações.
+
+- min_per_goal_overall (Minutos por Gol: 0.095433):
+
+Representa o tempo médio, em minutos, que o jogador precisa para marcar um gol. Jogadores que marcam com mais frequência, ou seja, em menos minutos, tendem a ser mais influentes no ataque, tornando esta uma feature importante para prever sua probabilidade de gol.
+
+- sm_goals_scored_total_overall (Total de Gols Marcados: 0.090072):
+
+Refere-se ao total de gols que o jogador já marcou na temporada. Quanto mais gols um jogador já marcou, maior a probabilidade de que continue a marcar. Esta feature reflete a experiência e consistência do jogador em fazer gols.
+
+- xg_total_overall (Total de Expected Goals: 0.085555):
+
+O xG (Expected Goals) é uma métrica que estima a probabilidade de um chute resultar em gol com base em diversos fatores, como distância do gol e ângulo do chute. Essa feature é importante porque não considera apenas os gols já marcados, mas também as chances de marcar, ajudando a prever futuras oportunidades de gol.
+
+- goals_per_90_overall (Gols por 90 Minutos: 0.064465):
+
+Mede a média de gols que um jogador marca a cada 90 minutos jogados. Essa feature é útil para padronizar o desempenho dos jogadores, independentemente do tempo que jogaram, permitindo comparações mais justas.
+
+- rank_in_club_top_scorer (Posição no Ranking de Artilheiros do Clube: 0.064220):
+
+Refere-se à posição do jogador no ranking dos artilheiros do clube. Jogadores melhor ranqueados como artilheiros do clube geralmente são mais confiáveis para fazer gols, o que torna essa feature relevante para prever sua contribuição no ataque.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Essas features foram selecionadas com base na sua capacidade de explicar e prever a probabilidade de um jogador marcar um gol, conseguimos determinar quais características são mais importantes e direcionar nosso foco para essas variáveis.
+
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Na tabela matches, nosso objetivo é prever o resultado de uma partida, ou seja, se ela terminará com uma vitória, empate ou derrota.
+
+- away_ppg (Pontos Por Jogo da Equipe Visitante: 0.097563):
+
+Esta feature representa a média de pontos conquistados pela equipe visitante por jogo. Ela é fundamental, pois uma equipe que costuma ter um bom desempenho fora de casa pode ter uma probabilidade maior de vencer ou empatar, mesmo jogando fora de seus domínios.
+
+- home_team_goal_count (Número de Gols da Equipe Mandante: 0.096299):
+
+Refere-se ao número de gols marcados pela equipe da casa durante a partida. Essa feature é diretamente ligada ao desempenho ofensivo da equipe jogando em seu estádio, sendo um forte indicativo de vitória se a equipe mandante marcar mais gols.
+
+-away_team_goal_count (Número de Gols da Equipe Visitante: 0.085862):
+
+Similar à anterior, esta variável conta o número de gols feitos pela equipe visitante. Isso influencia diretamente o resultado final, pois uma equipe visitante com um ataque forte pode garantir uma vitória ou, ao menos, evitar a derrota.
+
+- home_ppg (Pontos Por Jogo da Equipe Mandante: 0.063956):
+
+Esta feature representa a média de pontos que a equipe da casa obtém por partida. Um bom desempenho em casa geralmente sugere uma alta probabilidade de vitória, já que equipes tendem a ser mais fortes e consistentes jogando em seu estádio.
+
+- average_cards_per_match_pre_match (Média de Cartões por Partida Antes do Jogo: 0.046174):
+
+Refere-se à média de cartões (amarelos e vermelhos) que as equipes costumam receber antes da partida. Cartões indicam comportamento indisciplinado, o que pode afetar negativamente o desempenho de uma equipe, especialmente se um jogador for expulso.
+
+- home_team_possession (Posse de Bola da Equipe Mandante: 0.040926):
+
+Representa a porcentagem de posse de bola que a equipe da casa tem durante o jogo. Uma maior posse de bola sugere controle do jogo, o que aumenta as chances de vitória, especialmente se a equipe conseguir converter esse domínio em oportunidades de gol.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas features foram selecionadas por sua relevância em prever o desfecho de uma partida. Elas ajudam a capturar diferentes aspectos do jogo, como desempenho ofensivo e defensivo, além de fatores estratégicos, como a posse de bola e disciplina (cartões).
 
 c) Métricas relacionadas ao modelo (pelo menos 3).
 
 d) Apresentar o primeiro modelo candidato, e uma discussão sobre os resultados deste modelo (discussão sobre as métricas para esse modelo candidato).
-```
+
 
 
 ### 4.4. Comparação de Modelos
