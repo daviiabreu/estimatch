@@ -950,11 +950,15 @@ Caso seu projeto seja Modelo Supervisionado, apresentar:
 
 a) Organização dos dados (conjunto de treinamento, validação e testes)
 
+b) Modelagem para o problema (proposta de features com a explicação completa da linha de raciocínio).
+
+### Seleção das features importantes
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As features (ou variáveis explicativas) são os atributos ou características utilizadas como entrada no modelo de machine learning para prever o que se deseja e são essenciais porque fornecem os dados que o modelo utiliza para fazer suas previsões.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Utilizamos o algoritmo Random Forest para identificar as principais features do nosso modelo e avaliar se elas estão alinhadas com o objetivo. O Random Forest, além de selecionar as features, também nos ajuda a medir a importância de cada uma, o que nos permite entender quais variáveis têm maior impacto na previsão do modelo.
 
-
+#### Tabela Players
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Na tabela "players", queremos prever a probabilidade de um jogador marcar um gol. Abaixo estão as principais features selecionadas pelo modelo, em ordem de importância:
 
@@ -984,6 +988,8 @@ Refere-se à posição do jogador no ranking dos artilheiros do clube. Jogadores
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Essas features foram selecionadas com base na sua capacidade de explicar e prever a probabilidade de um jogador marcar um gol, conseguimos determinar quais características são mais importantes e direcionar nosso foco para essas variáveis.
 
+#### Tabela Matches
+
  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Na tabela matches, nosso objetivo é prever o resultado de uma partida, ou seja, se ela terminará com uma vitória, empate ou derrota.
 
 - away_ppg (Pontos Por Jogo da Equipe Visitante: 0.097563):
@@ -994,7 +1000,7 @@ Esta feature representa a média de pontos conquistados pela equipe visitante po
 
 Refere-se ao número de gols marcados pela equipe da casa durante a partida. Essa feature é diretamente ligada ao desempenho ofensivo da equipe jogando em seu estádio, sendo um forte indicativo de vitória se a equipe mandante marcar mais gols.
 
--away_team_goal_count (Número de Gols da Equipe Visitante: 0.085862):
+- away_team_goal_count (Número de Gols da Equipe Visitante: 0.085862):
 
 Similar à anterior, esta variável conta o número de gols feitos pela equipe visitante. Isso influencia diretamente o resultado final, pois uma equipe visitante com um ataque forte pode garantir uma vitória ou, ao menos, evitar a derrota.
 
@@ -1011,6 +1017,62 @@ Refere-se à média de cartões (amarelos e vermelhos) que as equipes costumam r
 Representa a porcentagem de posse de bola que a equipe da casa tem durante o jogo. Uma maior posse de bola sugere controle do jogo, o que aumenta as chances de vitória, especialmente se a equipe conseguir converter esse domínio em oportunidades de gol.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas features foram selecionadas por sua relevância em prever o desfecho de uma partida. Elas ajudam a capturar diferentes aspectos do jogo, como desempenho ofensivo e defensivo, além de fatores estratégicos, como a posse de bola e disciplina (cartões).
+
+#### Tabela Teams 1
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Na tabela teams 1, queremos identificar as features mais importantes para o desempenho das equipes. Abaixo estão as principais features selecionadas pelo modelo, em ordem de importância:
+
+- average_possession (Posse de Bola Média: 0.052714):
+
+Esta feature mede a porcentagem média de posse de bola da equipe ao longo das partidas. Quanto mais tempo a equipe mantém a posse de bola, maior a probabilidade de que crie oportunidades de gol e controle o ritmo do jogo. Uma posse de bola elevada é associada a um desempenho superior, pois indica domínio sobre os adversários.
+
+- league_position_home (Posição no Campeonato Jogando em Casa: 0.052674):
+
+Representa a posição da equipe no campeonato quando jogando em casa. Uma equipe que está em uma posição mais alta na tabela costuma ter mais chances de vencer, especialmente em partidas jogadas em seu estádio, onde pode ter maior apoio da torcida e familiaridade com o campo.
+
+- goals_scored_home (Gols Marcados em Casa: 0.051444):
+
+Refere-se ao número de gols que a equipe marcou em partidas em casa. Esta feature é importante porque demonstra a capacidade ofensiva da equipe quando jogando em seu estádio, sendo um indicativo direto do potencial de vitória.
+
+- xg_for_avg_home (Média de Expected Goals em Casa: 0.041611):
+
+O _Expected Goals_ estima a probabilidade de um chute resultar em gol, levando em conta fatores como posição e tipo de finalização. Essa feature indica a quantidade média de chances de gol que a equipe cria em casa, sendo uma métrica interessante para prever a efetividade ofensiva da equipe em futuras partidas.
+
+- average_possession_home (Posse de Bola Média em Casa: 0.039723):
+
+Similar à primeira feature, mas focada apenas nos jogos em casa. Uma maior posse de bola em casa sugere que a equipe tem controle sobre o adversário, o que aumenta suas chances de dominar o jogo e vencer.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas features foram selecionadas devido à sua relevância na explicação do desempenho das equipes, especialmente em partidas jogadas em casa, onde fatores como posse de bola e criação de chances têm um impacto significativo no resultado final.
+
+#### Tabela Teams 2
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Na tabela teams2, as principais features selecionadas pelo modelo, foram:
+
+- minutes_per_goal_scored_home (Minutos por Gol Marcado em Casa: 0.116667):
+
+Representa o tempo médio, em minutos, que a equipe precisa para marcar um gol jogando em casa. Uma equipe que marca com mais frequência em seu estádio tende a ser mais eficiente no ataque, aumentando suas chances de vitória em partidas jogadas em casa.
+
+- goals_conceded_2h_per_match_away (Gols Sofridos no 2º Tempo por Jogo Fora de Casa: 0.095299):
+
+Esta feature indica o número médio de gols sofridos pela equipe no segundo tempo em partidas fora de casa. Sofrer gols na segunda metade do jogo pode indicar problemas defensivos ou fadiga, o que afeta diretamente o resultado da partida.
+
+- goals_conceded_2h_away (Total de Gols Sofridos no 2º Tempo Fora de Casa: 0.071368):
+
+Parecido com a feature anterior, esta reflete o total de gols sofridos no segundo tempo em jogos fora de casa. Uma equipe que sofre muitos gols nesse período tende a ter um desempenho defensivo mais fraco em situações adversas.
+
+- shots_off_target_per_match_away (Chutes Fora do Alvo por Jogo Fora de Casa: 0.051211):
+
+Refere-se ao número de chutes que a equipe realiza fora do alvo em partidas fora de casa. Equipes que desperdiçam muitas oportunidades de finalização podem ter dificuldades em converter essas chances em gols, o que pode prejudicar seu desempenho.
+
+- half_time_points_home (Pontos ao Intervalo Jogando em Casa: 0.050000):
+
+Representa a quantidade de pontos que a equipe acumulou ao final do primeiro tempo em jogos em casa. Uma vantagem parcial no intervalo pode ser um bom indicativo de um desempenho forte durante a primeira metade da partida, o que pode influenciar o resultado final.
+
+- clean_sheets_2h_overall (Jogos sem Sofrer Gols no 2º Tempo: 0.050000):
+
+Esta feature mede o número de vezes que a equipe conseguiu evitar sofrer gols no segundo tempo em todas as partidas. Manter um “clean sheet” (jogo sem sofrer gols) na segunda metade de uma partida é crucial para segurar uma vantagem ou evitar uma derrota.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas features destacam aspectos importantes tanto do desempenho ofensivo quanto defensivo, ajudando a prever o resultado das partidas, especialmente considerando o comportamento da equipe em diferentes fases do jogo e em casa ou fora de casa.
 
 c) Métricas relacionadas ao modelo (pelo menos 3).
 
