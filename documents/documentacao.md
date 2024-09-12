@@ -436,7 +436,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sendo assim, visando atingir as personas abordadas acima com nosso projeto de forma a mitigar suas dores e suprir suas motivações e objetivos, a solução geral que discutimos e foi proposta foi a seguinte:
 
 <div align="center">
-  <sub>Figura 9 - Descrição da Solução</sub>
+<sub>Figura 9 - Descrição da Solução</sub>
+<br>
 <img src="../assets/negocios/solução.png" alt="Descrição da Solução">
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
@@ -734,6 +735,7 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 
 <div align="center">
 <sub>Figura 11 - Correlação de estatísticas dos jogadores</sub>
+<br>
 <img src="../assets/graficos/graf1.png" alt="Heatmap">
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
@@ -756,6 +758,7 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 
 <div align="center">
 <sub>Figura 12 - Histograma de gols do time da casa</sub>
+<br>
 <img src="../assets/graficos/grafico_matche1.png" alt="Histograma de Gols do Time da Casa">
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
@@ -764,6 +767,7 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 
 <div align="center">
 <sub>Figura 13 - Gráfico de barras dos resultados</sub>
+<br>
 <img src="../assets/graficos/grafico_matche2.png" alt="Gráfico de Barras dos Resultados">
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
@@ -843,6 +847,7 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 
 <div align="center">
 <sub>Figura 14 - Correlação de estatísticas dos atacantes</sub>
+<br>
 <img src="../assets/graficos/graf1.png" alt="Análise entre minutos jogados e gols marcados">
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
@@ -871,33 +876,27 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 
 <div align="center">
 <sub>Figura 16 - Relação de vitória por passe de bola</sub>
+<br>
 <img src="../assets/graficos/grafico_teams.png" alt="Gráfico de Barras dos Resultados">
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
-##### 4.2.3.3. Hipótese: Relação entre Posse de Bola e Resultado da Partida (Tabela Matches)
+##### 4.2.3.3. Hipótese: Probabilidade de qual time vai ganhar (Tabela Matches)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Esta hipótese explora a relação entre a posse de bola e o resultado da partida, com o objetivo de verificar se o time que mantém maior posse de bola tende a vencer o jogo. A posse de bola é frequentemente associada ao controle do jogo, e, portanto, a hipótese sugere que times com maior posse de bola têm mais chances de vitória. No entanto, é importante considerar que a posse de bola isoladamente pode não ser suficiente para garantir a vitória, já que a conversão das oportunidades de gol também desempenha um papel importante.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Esta hipótese investiga a relação entre a performance dos times e a probabilidade de vitória em um confronto específico, como por exemplo, Flamengo x Palmeiras, que foi utilizado apenas para teste de exploração e onde as probabilidades foram imputadas manualmente. O objetivo é verificar qual time tem mais chances de ganhar a partida com base em dados históricos e observações exploratórias. A hipótese sugere que o Flamengo, com base nas análises realizadas, tem uma probabilidade maior de vitória em comparação ao Palmeiras.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A análise foi dividida em três cenários: vitórias do time da casa, empates e vitórias do time adversário. Para cada cenário, foi examinada a distribuição da posse de bola entre o time da casa e o time adversário, a fim de identificar padrões que possam estar associados ao resultado final da partida.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nos casos de **vitória do time da casa**, a posse de bola do time da casa está mais concentrada acima de 50%, indicando que, geralmente, quando o time da casa vence, ele tende a ter mais posse de bola. Em contrapartida, a posse de bola do time adversário está mais distribuída abaixo dos 50%, sugerindo que eles têm menos posse de bola quando o time da casa vence.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nos casos de **empate**, as distribuições de posse de bola entre o time da casa e o time adversário estão muito próximas em torno da marca de 50%, o que indica um equilíbrio na posse de bola entre as duas equipes.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Por fim, nos casos de **vitória do time adversário**, a posse de bola do time da casa está mais concentrada abaixo dos 50%, sugerindo que, quando o time adversário vence, o time da casa tende a ter menos posse de bola. Neste caso, o time adversário geralmente tem mais posse de bola, como evidenciado pela distribuição concentrada acima dos 50%.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para realizar essa análise, foi gerado um gráfico que ilustra visualmente as probabilidades de vitória entre os dois times, com base na hipótese. A probabilidade de 65% foi atribuída ao Flamengo, enquanto 35% foi atribuída ao Palmeiras. Esses valores foram sugeridos apenas para testar a hipótese e não resultam de um modelo preditivo.
 
 <div align="center">
-<sub>Figura 17 - Distribuição da posse de bola em diferentes resultados de partidas</sub>
-<img src="../assets/graficos/grafico_hipotese_matche.png" alt="Distribuição da posse de bola">
+<sub>Figura 18 - Gráfico de Probabilidade de Vitória - Flamengo x Palmeiras</sub>
+<br>
+<img src="../assets/graficos/grafico_hipotese_matche.png" alt="Probabilidade de vitória Flamengo x Palmeiras">
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os resultados dessa análise indicam que existe uma correlação entre a posse de bola e o resultado da partida. Especificamente, o time que tem maior posse de bola tende a vencer, enquanto, em jogos empatados, a posse de bola é geralmente equilibrada entre as duas equipes. Quando o time adversário vence, ele tende a ter maior posse de bola do que o time da casa.
-
-
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os resultados dessa hipótese indicam que o Flamengo seria o favorito para vencer a partida, com 65% de probabilidade, enquanto o Palmeiras teria 35%. Esses números foram atribuídos manualmente apenas para testar a hipótese e não refletem a realidade com base em algoritmos preditivos ou dados mais detalhados. O gráfico serve apenas para demonstrar a lógica da hipótese.
 
 
 ### 4.3. Preparação dos Dados e Modelagem
