@@ -436,7 +436,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sendo assim, visando atingir as personas abordadas acima com nosso projeto de forma a mitigar suas dores e suprir suas motivações e objetivos, a solução geral que discutimos e foi proposta foi a seguinte:
 
 <div align="center">
-  <sub>Figura 9 - Descrição da Solução</sub>
+<sub>Figura 9 - Descrição da Solução</sub>
+<br>
 <img src="../assets/negocios/solução.png" alt="Descrição da Solução">
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
@@ -734,6 +735,7 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 
 <div align="center">
 <sub>Figura 11 - Correlação de estatísticas dos jogadores</sub>
+<br>
 <img src="../assets/graficos/graf1.png" alt="Heatmap">
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
@@ -756,6 +758,7 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 
 <div align="center">
 <sub>Figura 12 - Histograma de gols do time da casa</sub>
+<br>
 <img src="../assets/graficos/grafico_matche1.png" alt="Histograma de Gols do Time da Casa">
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
@@ -764,6 +767,7 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 
 <div align="center">
 <sub>Figura 13 - Gráfico de barras dos resultados</sub>
+<br>
 <img src="../assets/graficos/grafico_matche2.png" alt="Gráfico de Barras dos Resultados">
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
@@ -843,6 +847,7 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 
 <div align="center">
 <sub>Figura 14 - Correlação de estatísticas dos atacantes</sub>
+<br>
 <img src="../assets/graficos/graf1.png" alt="Análise entre minutos jogados e gols marcados">
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
@@ -871,48 +876,140 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 
 <div align="center">
 <sub>Figura 16 - Relação de vitória por passe de bola</sub>
+<br>
 <img src="../assets/graficos/grafico_teams.png" alt="Gráfico de Barras dos Resultados">
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
-##### 4.2.3.3. Hipótese: Relação entre Posse de Bola e Resultado da Partida (Tabela Matches)
+##### 4.2.3.3. Hipótese: Probabilidade de qual time vai ganhar (Tabela Matches)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Esta hipótese explora a relação entre a posse de bola e o resultado da partida, com o objetivo de verificar se o time que mantém maior posse de bola tende a vencer o jogo. A posse de bola é frequentemente associada ao controle do jogo, e, portanto, a hipótese sugere que times com maior posse de bola têm mais chances de vitória. No entanto, é importante considerar que a posse de bola isoladamente pode não ser suficiente para garantir a vitória, já que a conversão das oportunidades de gol também desempenha um papel importante.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Esta hipótese investiga a relação entre a performance dos times e a probabilidade de vitória em um confronto específico, como por exemplo, Flamengo x Palmeiras, que foi utilizado apenas para teste de exploração e onde as probabilidades foram imputadas manualmente. O objetivo é verificar qual time tem mais chances de ganhar a partida com base em dados históricos e observações exploratórias. A hipótese sugere que o Flamengo, com base nas análises realizadas, tem uma probabilidade maior de vitória em comparação ao Palmeiras.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A análise foi dividida em três cenários: vitórias do time da casa, empates e vitórias do time adversário. Para cada cenário, foi examinada a distribuição da posse de bola entre o time da casa e o time adversário, a fim de identificar padrões que possam estar associados ao resultado final da partida.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nos casos de **vitória do time da casa**, a posse de bola do time da casa está mais concentrada acima de 50%, indicando que, geralmente, quando o time da casa vence, ele tende a ter mais posse de bola. Em contrapartida, a posse de bola do time adversário está mais distribuída abaixo dos 50%, sugerindo que eles têm menos posse de bola quando o time da casa vence.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nos casos de **empate**, as distribuições de posse de bola entre o time da casa e o time adversário estão muito próximas em torno da marca de 50%, o que indica um equilíbrio na posse de bola entre as duas equipes.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Por fim, nos casos de **vitória do time adversário**, a posse de bola do time da casa está mais concentrada abaixo dos 50%, sugerindo que, quando o time adversário vence, o time da casa tende a ter menos posse de bola. Neste caso, o time adversário geralmente tem mais posse de bola, como evidenciado pela distribuição concentrada acima dos 50%.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para realizar essa análise, foi gerado um gráfico que ilustra visualmente as probabilidades de vitória entre os dois times, com base na hipótese. A probabilidade de 65% foi atribuída ao Flamengo, enquanto 35% foi atribuída ao Palmeiras. Esses valores foram sugeridos apenas para testar a hipótese e não resultam de um modelo preditivo.
 
 <div align="center">
-<sub>Figura 17 - Distribuição da posse de bola em diferentes resultados de partidas</sub>
-<img src="../assets/graficos/grafico_hipotese_matche.png" alt="Distribuição da posse de bola">
+<sub>Figura 18 - Gráfico de Probabilidade de Vitória - Flamengo x Palmeiras</sub>
+<br>
+<img src="../assets/graficos/grafico_hipotese_matche.png" alt="Probabilidade de vitória Flamengo x Palmeiras">
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os resultados dessa análise indicam que existe uma correlação entre a posse de bola e o resultado da partida. Especificamente, o time que tem maior posse de bola tende a vencer, enquanto, em jogos empatados, a posse de bola é geralmente equilibrada entre as duas equipes. Quando o time adversário vence, ele tende a ter maior posse de bola do que o time da casa.
-
-
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os resultados dessa hipótese indicam que o Flamengo seria o favorito para vencer a partida, com 65% de probabilidade, enquanto o Palmeiras teria 35%. Esses números foram atribuídos manualmente apenas para testar a hipótese e não refletem a realidade com base em algoritmos preditivos ou dados mais detalhados. O gráfico serve apenas para demonstrar a lógica da hipótese.
 
 
 ### 4.3. Preparação dos Dados e Modelagem
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ao longo desta seção, trataremos do processo de preparação dos dados e da construção do modelo preditivo em si. Para realizar tal tarefa, em ordem, primeiro temos a etapa de preparação dos dados, que já foi realizada na seção 4.2, "Compreensão dos dados", e que foi muito importante pois influencia na performance do modelo diretamente. Apenas relembrando brevemente, nela foram tratados diferentes tipos de dados, como valores nulos, outliers, foi feita a normalização e codificação de variáveis, entre outros.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nessa seção, inicialmente, focaremos na organização dos dados em conjuntos de treinamento, validação e testes, garantindo que a distribuição dos dados reflita o problema.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nessa seção, inicialmente, focaremos na **organização dos dados** em conjuntos de treinamento, validação e testes, garantindo que a distribuição dos dados reflita o problema.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Em seguida, detalharemos a modelagem, abordando a escolha e a construção das features que melhor ajudam na predição das informações que queremos obter e nas hipóteses que formulamos, também abordadas na seção 4.2. Cada feature será discutida em termos de sua relevância e impacto potencial no desempenho do modelo.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Em seguida, detalharemos a **modelagem**, abordando a escolha e a construção das features que melhor ajudam na predição das informações que queremos obter e nas hipóteses que formulamos, também abordadas na seção 4.2. Cada feature será discutida em termos de sua relevância e impacto potencial no desempenho do modelo.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Além disso, apresentaremos as métricas utilizadas para avaliar o modelo, escolhidas para refletir diferentes aspectos de sua performance, como acurácia, precisão e capacidade de generalização. E, por fim, falaremos do primeiro modelo candidato, explicaremos por que escolhemos ele, suas métricas e comparações com outros modelos.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Além disso, apresentaremos as **métricas** utilizadas para avaliar o modelo, escolhidas para refletir diferentes aspectos de sua performance, como acurácia, precisão e capacidade de generalização. E, por fim, falaremos do **primeiro modelo candidato**, explicaremos por que escolhemos ele, suas métricas e comparações com outros modelos.
 
 #### 4.3.1 Organização dos dados
 
-#### 4.3.2 Modelagem para o problema
+#### 4.3.2 Modelagem para o problema (Seleção das features importantes)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As features (ou variáveis explicativas) são os atributos ou características utilizadas como entrada no modelo de machine learning para prever o que se deseja e são essenciais porque fornecem os dados que o modelo utiliza para fazer suas previsões.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Utilizamos o algoritmo **Random Forest** para identificar as principais features do nosso modelo e avaliar se elas estão alinhadas com o objetivo. O Random Forest, além de selecionar as features, também nos ajuda a medir a importância de cada uma, o que nos permite entender quais variáveis têm maior impacto na previsão do modelo.
+
+##### 4.3.2.1 Tabela Players
+
+Na tabela `players`, queremos prever a probabilidade de um jogador marcar um gol. Abaixo estão as principais features selecionadas pelo modelo, em ordem de importância:
+
+- **shot_conversion_rate_overall** (Taxa de Conversão de Finalizações: 0.105859):  
+  Mede a porcentagem de finalizações que resultam em gols. Quanto mais eficiente o jogador é em converter chutes em gols, maior a probabilidade dele marcar em futuras oportunidades. Uma alta taxa de conversão indica um jogador letal nas finalizações.
+
+- **min_per_goal_overall** (Minutos por Gol: 0.095433):  
+  Representa o tempo médio, em minutos, que o jogador precisa para marcar um gol. Jogadores que marcam com mais frequência, ou seja, em menos minutos, tendem a ser mais influentes no ataque.
+
+- **sm_goals_scored_total_overall** (Total de Gols Marcados: 0.090072):  
+  Refere-se ao total de gols que o jogador já marcou na temporada. Mais gols indicam maior probabilidade de marcar novamente.
+
+- **xg_total_overall** (Total de Expected Goals: 0.085555):  
+  O xG (Expected Goals) estima a probabilidade de um chute resultar em gol. Considera as chances de marcar, ajudando a prever futuras oportunidades de gol.
+
+- **goals_per_90_overall** (Gols por 90 Minutos: 0.064465):  
+  Mede a média de gols que um jogador marca a cada 90 minutos jogados, padronizando o desempenho dos jogadores.
+
+- **rank_in_club_top_scorer** (Posição no Ranking de Artilheiros do Clube: 0.064220):  
+  Refere-se à posição do jogador no ranking dos artilheiros do clube, sendo relevante para prever sua contribuição ofensiva.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas features foram selecionadas com base na sua capacidade de explicar e prever a probabilidade de um jogador marcar um gol, focando nas variáveis mais importantes.
+
+##### 4.3.2.2 Tabela Matches
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Na tabela `matches`, nosso objetivo é prever o resultado de uma partida (vitória, empate ou derrota). As principais features selecionadas são:
+
+- **away_ppg** (Pontos Por Jogo da Equipe Visitante: 0.097563):  
+  Representa a média de pontos conquistados pela equipe visitante por jogo, indicando seu desempenho fora de casa.
+
+- **home_team_goal_count** (Número de Gols da Equipe Mandante: 0.096299):  
+  Refere-se ao número de gols marcados pela equipe da casa, fortemente ligado ao resultado final.
+
+- **away_team_goal_count** (Número de Gols da Equipe Visitante: 0.085862):  
+  Contabiliza os gols marcados pela equipe visitante, influenciando diretamente o resultado.
+
+- **home_ppg** (Pontos Por Jogo da Equipe Mandante: 0.063956):  
+  Representa a média de pontos obtidos pela equipe da casa, sugerindo alta probabilidade de vitória em casa.
+
+- **average_cards_per_match_pre_match** (Média de Cartões por Partida Antes do Jogo: 0.046174):  
+  Cartões indicam comportamento indisciplinado, podendo afetar negativamente o desempenho de uma equipe.
+
+- **home_team_possession** (Posse de Bola da Equipe Mandante: 0.040926):  
+  A maior posse de bola sugere controle do jogo, o que aumenta as chances de vitória.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas features foram selecionadas por sua relevância em prever o desfecho de uma partida, capturando diferentes aspectos do jogo.
+
+##### 4.3.2.3 Tabela Teams 1
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Na tabela `teams1`, queremos identificar as features mais importantes para o desempenho das equipes:
+
+- **average_possession** (Posse de Bola Média: 0.052714):  
+  Mede a porcentagem média de posse de bola da equipe. Uma posse elevada indica controle do jogo.
+
+- **league_position_home** (Posição no Campeonato Jogando em Casa: 0.052674):  
+  Representa a posição da equipe no campeonato jogando em casa, sugerindo maior probabilidade de vitória.
+
+- **goals_scored_home** (Gols Marcados em Casa: 0.051444):  
+  Mede a capacidade ofensiva da equipe em seu estádio.
+
+- **xg_for_avg_home** (Média de Expected Goals em Casa: 0.041611):  
+  Estima a quantidade média de chances de gol criadas pela equipe em casa.
+
+- **average_possession_home** (Posse de Bola Média em Casa: 0.039723):  
+  Similar à primeira feature, mas focada em jogos em casa.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas features explicam o desempenho das equipes, especialmente em partidas jogadas em casa.
+
+##### 4.3.2.4 Tabela Teams 2
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Na tabela `teams2`, as principais features selecionadas foram:
+
+- **minutes_per_goal_scored_home** (Minutos por Gol Marcado em Casa: 0.116667):  
+  Representa o tempo médio que a equipe precisa para marcar um gol jogando em casa.
+
+- **goals_conceded_2h_per_match_away** (Gols Sofridos no 2º Tempo por Jogo Fora de Casa: 0.095299):  
+  Indica o número médio de gols sofridos pela equipe no segundo tempo fora de casa.
+
+- **goals_conceded_2h_away** (Total de Gols Sofridos no 2º Tempo Fora de Casa: 0.071368):  
+  Reflete o total de gols sofridos no segundo tempo em jogos fora de casa.
+
+- **shots_off_target_per_match_away** (Chutes Fora do Alvo por Jogo Fora de Casa: 0.051211):  
+  Mede os chutes fora do alvo em partidas fora de casa, indicando eficiência nas finalizações.
+
+- **half_time_points_home** (Pontos ao Intervalo Jogando em Casa: 0.050000):  
+  Mede os pontos acumulados ao final do primeiro tempo em jogos em casa.
+
+- **clean_sheets_2h_overall** (Jogos sem Sofrer Gols no 2º Tempo: 0.050000):  
+  Mede o número de vezes que a equipe evitou sofrer gols no segundo tempo.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas features destacam o desempenho ofensivo e defensivo das equipes, especialmente em jogos fora e em casa.
+
 
 #### 4.3.3 Métricas relacionadas ao modelo
 
@@ -943,21 +1040,6 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Após descartarmos os modelos mencionados devido às suas limitações, procuramos um modelo para trabalhar com dados limitados e flexível o suficiente para lidar com diferentes tipos de variáveis. Nesse contexto, a Random Forest foi escolhida por resolver problemas de classificação complexos e por ser uma técnica que, ao combinar várias árvores de decisão, é capaz de melhorar a precisão das previsões, além de reduzir o risco de overfitting. Cada árvore de decisão da Random Forest é treinada em um subconjunto aleatório dos dados, e a previsão final é baseada na média ou na maioria das previsões individuais dessas árvores. Isso significa que, mesmo se uma ou outra árvore fizer uma previsão incorreta, a combinação de múltiplas árvores pode fornecer um resultado confiável.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Vale destacar que a Random Forest é extremamente flexível em lidar com diferentes tipos de variáveis. Nosso conjunto de dados inclui informações distintas, como características de jogadores (nome, time, posição), resultados de partidas (data, times, placar), e estatísticas do jogo (posse de bola, chutes a gol, faltas, escanteios). A Random Forest consegue facilmente lidar com essa combinação de variáveis categóricas e numéricas, independentemente do tipo de dado envolvido.
-
-
-```
-Caso seu projeto seja Modelo Supervisionado, apresentar: 
-
-a) Organização dos dados (conjunto de treinamento, validação e testes)
-
-b) Modelagem para o problema (proposta de features com a explicação 
-completa da linha de raciocínio).
-
-c) Métricas relacionadas ao modelo (pelo menos 3).
-
-d) Apresentar o primeiro modelo candidato, e uma discussão sobre os resultados deste modelo (discussão sobre as métricas para esse modelo candidato).
-```
-
 
 ### 4.4. Comparação de Modelos
 ```
