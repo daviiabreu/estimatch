@@ -63,14 +63,44 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A proposta se diferencia das soluções existentes no mercado pela combinação de análise preditiva e uma interface de usuário intuitiva, o que proporciona uma vantagem competitiva no mercado. Essa abordagem integrada não apenas melhora a acurácia das previsões esportivas, mas também facilita o acesso e a compreensão das informações, tornando-a uma ferramenta indispensável no contexto esportivo moderno.
 
 ## <a name="c3"></a>3. Metodologia
-```
-Descreva a metodologia CRISP-DM e suas etapas de desenvolvimento, 
-citando o referencial teórico. Você deve apenas enunciar os 
-métodos, sem dizer ainda como eles foram aplicados, nem quais 
-resultados foram obtidos.
 
-Remova este bloco ao final
-```
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O CRISP-DM (Cross-Industry Standard Process for Data Mining)[[1]](#6-referências) é a metodologia mais comum para projetos, sendo utilizada em diferentes setores da indústria, como por exemplo a mineração de dados, análise e ciência de dados. Ela inclui descrições das fases típicas de um projeto, as tarefas envolvidas em cada fase e uma explicação dos relacionamentos entre essas tarefas, dessa forma, fornecendo uma visão geral do ciclo de vida da mineração de dados. Essa metodologia é composta por seis etapas principais: entendimento do negócio, entendimento dos dados, preparação dos dados, modelagem, avaliação e implantação. Permitindo uma compreensão profunda do contexto de negócios do projeto, além de sua natureza iterativa, que permite revisões e refinamentos contínuos para assegurar a qualidade dos resultados.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Neste projeto, é utilizado o CRISP-DM para guiar o desenvolvimento do modelo preditivo, sem incluir a fase de implantação, já que o objetivo final é construir e avaliar o modelo, não implantá-lo. A seguir, serão detalhadas as etapas do CRISP-DM aplicadas ao desenvolvimento do projeto. A figura 01 abaixo apresenta um diagrama ilustrativo dessas etapas.
+
+
+
+<div align="center">
+<sub>Figura 1 - Diagrama CRISP</sub>
+<br>
+<img src="../assets/negocios/diagrama_crisp.png" alt="Metodologia CRISP-DM">
+<br>
+<sup>Fonte: Escola DNC (2020)</sup>
+</div>
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As seis etapas que compõem a metodologia são:
+
+1. **Entendimento do Negócio (Business Understanding)**: 
+   - A primeira etapa tem como foco em entender os objetivos e as necessidades do negócio. Isso envolve definir o problema que o projeto pretende resolver e qual será o sucesso desejado. Além disso, é necessário avaliar a situação atual, considerando recursos disponíveis, riscos, e realizar uma análise de custo-benefício. Com isso, é possível alinhar as análises com os objetivos estratégicos da organização, definindo tanto os critérios de sucesso do negócio quanto as metas técnicas do projeto.
+
+2. **Entendimento dos Dados (Data Understanding)**: 
+   - Com os objetivos de negócio estabelecidos, a fase de Entendimento dos Dados se concentra em identificar, coletar e explorar os dados relevantes. Esta etapa inclui a coleta dos dados iniciais, a descrição das suas propriedades de superfície, a exploração detalhada para identificar relacionamentos entre os dados e a verificação da qualidade dos mesmos. O objetivo é assegurar que os dados disponíveis são adequados e suficientes para atingir as metas do projeto.
+
+3. **Preparação dos Dados (Data Preparation)**: 
+   - A preparação dos dados é uma das fases mais críticas e consome, em média, 80% do tempo total do projeto. Nesta etapa, os dados são selecionados, limpos, transformados e organizados para que estejam prontos para a modelagem. Isso inclui a derivação de novos atributos úteis, a integração de dados de diferentes fontes e o reformatamento dos dados para garantir que possam ser utilizados eficazmente nos modelos subsequentes.
+
+4. **Modelagem (Modeling)**: 
+   - A fase de modelagem é onde os diferentes algoritmos e técnicas de modelagem são aplicados para criar modelos que possam responder ao problema de negócio. As tarefas nesta fase incluem a seleção das técnicas de modelagem apropriadas, a geração do design de teste (como a divisão dos dados em conjuntos de treinamento, teste e validação), a construção dos modelos e sua avaliação inicial. A iteração contínua é recomendada até que se encontre um modelo "bom o suficiente" para os objetivos do projeto.
+
+5. **Avaliação (Evaluation)**: 
+   - Após a construção dos modelos, a fase de Avaliação assegura que os mesmos atendam aos critérios de sucesso do negócio. Isso envolve a avaliação dos resultados dos modelos, a revisão do processo como um todo e a determinação das próximas etapas. Essa fase também foca em garantir que nenhum aspecto importante foi esquecido e que todas as etapas foram executadas corretamente.
+
+6. **Implantação (Deployment)**: 
+   - A fase final, que não será abordada neste projeto, normalmente envolve a implementação dos modelos no ambiente de produção para gerar previsões ou insights. Dependendo dos requisitos, essa fase pode variar desde a geração de relatórios até a implementação de processos automatizados em toda a empresa. As tarefas nesta fase incluem o planejamento da implantação e do monitoramento contínuo, a produção de relatórios finais, e a revisão do projeto para identificar lições aprendidas.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Cada uma dessas etapas foi aplicada conforme as necessidades específicas do projeto, como detalhado anteriormente. A utilização da metodologia CRISP-DM forneceu uma estrutura organizada e eficiente, assegurando a relevância e a qualidade dos resultados obtidos.
+
 
 ## <a name="c4"></a>4. Desenvolvimento e Resultados
 ### 4.1. Compreensão do Problema
@@ -78,7 +108,7 @@ Remova este bloco ao final
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A IBM, International Business Machines, é uma empresa que surgiu nos Estados Unidos com o empresário Charles Flint, e antes era chamada de CTR, ou Computing Tabulating Recording Company. Ela foi a fusão de duas outras empresas, uma que produzia máquinas de registro e outra de relógios, e seu primeiro produto foi uma balança. Isso ocorreu em 1911.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Alguns anos mais tarde, em 1917, a IBM (CTR na época) começou sua expansão para o mundo, e, curiosamente, a empresa que atua atualmente na área de informática esteve diretamente ligada ao início da informática no Brasil, visto que essa expansão que começou em 1917 teve o Brasil como primeiro “alvo”. O país recebeu sua primeira máquina mecânica automática de processamento de dados, a máquina de Hollerith (Hollerith Tabulating Machine), fornecida pela CTR[[1]](#6-referências).
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Alguns anos mais tarde, em 1917, a IBM (CTR na época) começou sua expansão para o mundo, e, curiosamente, a empresa que atua atualmente na área de informática esteve diretamente ligada ao início da informática no Brasil, visto que essa expansão que começou em 1917 teve o Brasil como primeiro “alvo”. O país recebeu sua primeira máquina mecânica automática de processamento de dados, a máquina de Hollerith (Hollerith Tabulating Machine), fornecida pela CTR[[2]](#6-referências).
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essa expansão, quase que prematura, da IBM para o mundo é um dos motivos pelos quais ela hoje é reconhecida como o principal player do mercado de informática, estando presente em mais de 150 países, além de possuir produtos em diversos segmentos dentro de tecnologia, como IA’s e softwares para empresas, nuvem híbrida, produtos de segurança da informação, e ainda na computação quântica e consultoria.
 
@@ -88,15 +118,15 @@ Remova este bloco ao final
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Podemos citar, em relação às suas principais áreas de atuação, que são: AI and Data Analytics, Cloud Computing, e Consulting, que a IBM oferece diversas soluções de IA, destacando-se o IBM Watson, que abrange desde assistentes virtuais até análise preditiva, automação de processos e ferramentas de Business Intelligence (BI). Eles geram receita através de assinaturas e licenças.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Em relação à Cloud Computing, a IBM tem um forte foco em soluções de nuvem híbrida e multicloud, com o IBM Cloud. Isso inclui tanto IaaS quanto PaaS e também SaaS. A aquisição da Red Hat pela IBM em 2019[[2]](#6-referências), por exemplo, foi uma jogada estratégica para fortalecer sua oferta de soluções de nuvem híbrida. As receitas nessa área são geradas pela provisão de infraestrutura em nuvem, em que os clientes pagam pelo uso de capacidade computacional, armazenamento e outros recursos.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Em relação à Cloud Computing, a IBM tem um forte foco em soluções de nuvem híbrida e multicloud, com o IBM Cloud. Isso inclui tanto IaaS quanto PaaS e também SaaS. A aquisição da Red Hat pela IBM em 2019[[3]](#6-referências), por exemplo, foi uma jogada estratégica para fortalecer sua oferta de soluções de nuvem híbrida. As receitas nessa área são geradas pela provisão de infraestrutura em nuvem, em que os clientes pagam pelo uso de capacidade computacional, armazenamento e outros recursos.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Finalizando a abordagem dos principais produtos e serviços da IBM, temos a consultoria, em que ela ajuda outras empresas a integrar e otimizar suas operações com tecnologia. A IBM Consulting é a divisão que lidera essas iniciativas e vem focando atualmente em IA, como sugeriu a revista Exame[[3]](#6-referências). Nesse serviço, a receita é interessante para a IBM, uma vez que ela não apenas implementa soluções, mas também continua a gerenciá-las e a fornecer suporte contínuo.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Finalizando a abordagem dos principais produtos e serviços da IBM, temos a consultoria, em que ela ajuda outras empresas a integrar e otimizar suas operações com tecnologia. A IBM Consulting é a divisão que lidera essas iniciativas e vem focando atualmente em IA, como sugeriu a revista Exame[[4]](#6-referências). Nesse serviço, a receita é interessante para a IBM, uma vez que ela não apenas implementa soluções, mas também continua a gerenciá-las e a fornecer suporte contínuo.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Assim, dispondo de uma grande quantidade de serviços, produtos e soluções, a IBM consegue atuar em uma grande parte do mercado, oferecendo soluções tecnológicas para seus clientes, que são os mais diversos, visto que estão dentro de várias indústrias, desde saúde, finanças, manufatura, varejo, e governo.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Em relação ao futuro da empresa, a IBM publicou, em 2022, um texto sobre as tendências que acredita que se consolidarão nos próximos anos[[4]](#6-referências). Nele, pode-se entender que a IBM está investindo tanto em tecnologias já consolidadas no mercado quanto em novas e mais arriscadas áreas, como é o caso da computação quântica[[5]](#6-referências). Para isso, ela tem aplicado cada vez mais recursos na contratação e capacitação de colaboradores qualificados e espera que, desta ação, sejam cultivados frutos, como inovações em geral nas áreas em que atua e uma maior conexão entre as empresas de seu ecossistema, o que é muito positivo para o futuro da marca.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Em relação ao futuro da empresa, a IBM publicou, em 2022, um texto sobre as tendências que acredita que se consolidarão nos próximos anos[[5]](#6-referências). Nele, pode-se entender que a IBM está investindo tanto em tecnologias já consolidadas no mercado quanto em novas e mais arriscadas áreas, como é o caso da computação quântica[[6]](#6-referências). Para isso, ela tem aplicado cada vez mais recursos na contratação e capacitação de colaboradores qualificados e espera que, desta ação, sejam cultivados frutos, como inovações em geral nas áreas em que atua e uma maior conexão entre as empresas de seu ecossistema, o que é muito positivo para o futuro da marca.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Por fim, ela também tem investido em aumentar a confiabilidade em relação à cibersegurança, área que, após o caso da CrowdStrike[[6]](#6-referências), empresa norte-americana de cibersegurança, no primeiro semestre deste ano, ficou ainda mais no radar do público em geral, e a sustentabilidade, que tem ganhado maior influência nas decisões de consumo de produtos do público, como aponta a pesquisa Future Consumer Index[[7]](#6-referências).
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Por fim, ela também tem investido em aumentar a confiabilidade em relação à cibersegurança, área que, após o caso da CrowdStrike[[7]](#6-referências), empresa norte-americana de cibersegurança, no primeiro semestre deste ano, ficou ainda mais no radar do público em geral, e a sustentabilidade, que tem ganhado maior influência nas decisões de consumo de produtos do público, como aponta a pesquisa Future Consumer Index[[8]](#6-referências).
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Podemos concluir, então, que a IBM é uma empresa bastante completa em relação aos serviços que oferece, tem uma gama e diversidade de concorrentes e apresenta planos futuros condizentes com a própria marca e tendências de mercado, validadas por acontecimentos e estudos recentes, como foi demonstrado acima.
 
@@ -106,7 +136,7 @@ Remova este bloco ao final
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As cinco forças de Porter, elaboradas por Michael Porter, permitem a compreensão da competição em uma indústria ou setor. Elas incluem o poder de barganha dos fornecedores e compradores, a rivalidade entre concorrentes existentes, a ameaça de novos entrantes e a ameaça de produtos ou serviços substitutos. Essa análise é essencial para empresas identificarem oportunidades e ameaças, capacitando-as a desenvolver estratégias que as mantenham competitivas no mercado. A figura 1 situa as 5 forças de Porter da IBM.
 
 <div align="center">
-  <sub>Figura 1 - 5 Forças de Porter</sub>
+  <sub>Figura 2 - 5 Forças de Porter</sub>
 <img src="../assets/negocios/5forcas.png" alt="Cinco Forças de Porter">
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
@@ -115,15 +145,15 @@ Remova este bloco ao final
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No segmento de hardware, a IBM enfrenta a concorrência de empresas como Microsoft e Oracle, que oferecem soluções integradas para empresas. A Microsoft, além de atuar no hardware, é uma concorrente significativa em software e serviços de nuvem, consolidando uma presença forte no mercado corporativo. Oracle, por sua vez, é conhecida por suas soluções de banco de dados e hardware.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Na área de consultoria, o IBM compete com Hewlett Packard Enterprise (HPE) e Microsoft Azure, entre outros. HPE é um player importante em serviços de tecnologia e consultoria, oferecendo soluções para otimização de infraestrutura e modernização digital. A Microsoft Azure, além de sua atuação em nuvem, também se destacou com sua plataforma esportiva digital baseada em nuvem, que possibilita a criação de campanhas promocionais direcionadas e o uso de dados para rastrear e analisar o comportamento dos fãs para o Real Madrid[[8]](#6-referências).
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Na área de consultoria, o IBM compete com Hewlett Packard Enterprise (HPE) e Microsoft Azure, entre outros. HPE é um player importante em serviços de tecnologia e consultoria, oferecendo soluções para otimização de infraestrutura e modernização digital. A Microsoft Azure, além de sua atuação em nuvem, também se destacou com sua plataforma esportiva digital baseada em nuvem, que possibilita a criação de campanhas promocionais direcionadas e o uso de dados para rastrear e analisar o comportamento dos fãs para o Real Madrid[[9]](#6-referências).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Poder de barganha dos fornecedores:** Moderado, a IBM mantém algumas redes de fornecedores para seus diversos produtos e serviços, que vão desde hardware até serviços de TI[[9]](#6-referências). A empresa estabelece parcerias fortes e estratégicas, como a parceria com a Samsung Electronics para a fabricação de semicondutores, para minimizar a dependência de fornecedores específicos e garantir um fornecimento contínuo de componentes críticos. No entanto, a dependência desses produtos ainda representa um desafio. Durante a pandemia, a escassez global de microchips[[10]](#6-referências) afetou a capacidade de fornecimento da IBM e resultou em uma queda de receita de 5,4%[[11]](#6-referências), evidenciando a importância de diversificar a cadeia de suprimentos para reduzir riscos.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Poder de barganha dos fornecedores:** Moderado, a IBM mantém algumas redes de fornecedores para seus diversos produtos e serviços, que vão desde hardware até serviços de TI[[10]](#6-referências). A empresa estabelece parcerias fortes e estratégicas, como a parceria com a Samsung Electronics para a fabricação de semicondutores, para minimizar a dependência de fornecedores específicos e garantir um fornecimento contínuo de componentes críticos. No entanto, a dependência desses produtos ainda representa um desafio. Durante a pandemia, a escassez global de microchips[[11]](#6-referências) afetou a capacidade de fornecimento da IBM e resultou em uma queda de receita de 5,4%[[12]](#6-referências), evidenciando a importância de diversificar a cadeia de suprimentos para reduzir riscos.
 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No setor de consultoria, o poder de barganha dos fornecedores é menos significativo. O IBM, nesse segmento, conta mais com sua expertise e o valor agregado de seus serviços do que com fornecedores externos. Isso confere à empresa um maior controle sobre suas ofertas de consultoria e reduz o impacto das variações no poder de barganha dos fornecedores, permitindo-lhe manter uma posição mais forte nesse mercado.
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Poder de barganha dos clientes:**  Alto. Os clientes da IBM, que incluem desde grandes corporações até governos, possuem um poder de barganha significativo devido à ampla variedade de alternativas disponíveis no mercado. A competição é acirrada, com grandes players como Amazon, Google Cloud e Microsoft Azure. No primeiro trimestre de 2024, o Google Cloud registrou uma receita superior a 9 bilhões de dólares[[12]](#6-referências). As receitas da AWS, a unidade de serviços na nuvem da Amazon, aumentaram 19%, alcançando 26,3 bilhões de dólares apenas no segundo trimestre de 2024[[13]](#6-referências). Além disso, a Microsoft Azure teve uma receita que superou 31,8 bilhões de dólares no terceiro trimestre[[14]](#6-referências). Dessa forma, os dados demonstram a grande influência que essas empresas possuem no mesmo mercado que a IBM.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Poder de barganha dos clientes:**  Alto. Os clientes da IBM, que incluem desde grandes corporações até governos, possuem um poder de barganha significativo devido à ampla variedade de alternativas disponíveis no mercado. A competição é acirrada, com grandes players como Amazon, Google Cloud e Microsoft Azure. No primeiro trimestre de 2024, o Google Cloud registrou uma receita superior a 9 bilhões de dólares[[13]](#6-referências). As receitas da AWS, a unidade de serviços na nuvem da Amazon, aumentaram 19%, alcançando 26,3 bilhões de dólares apenas no segundo trimestre de 2024[[14]](#6-referências). Além disso, a Microsoft Azure teve uma receita que superou 31,8 bilhões de dólares no terceiro trimestre[[15]](#6-referências). Dessa forma, os dados demonstram a grande influência que essas empresas possuem no mesmo mercado que a IBM.
 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Portanto, esses concorrentes têm uma presença significativa no mercado e oferecem soluções robustas, o que amplia as opções dos clientes na escolha de fornecedores e serviços. Assim, a empresa deve garantir que suas soluções sejam competitivas tanto em termos de preço quanto de desempenho para manter uma posição sólida diante dos concorrentes.
@@ -140,7 +170,7 @@ Remova este bloco ao final
 &nbsp;&nbsp;&nbsp;&nbsp;A análise SWOT é uma ferramenta estratégica amplamente utilizada para avaliar os aspectos internos e externos de uma empresa ou projeto. "SWOT" representa Strengths (Forças), Weaknesses (Fraquezas), Opportunities (Oportunidades) e Threats (Ameaças). As forças e fraquezas são fatores internos, como recursos e capacidades da empresa, enquanto as oportunidades e ameaças são fatores externos, como tendências de mercado. Essa ferramenta permite às empresas identificarem pontos de melhoria, explorarem novas oportunidades e mitigarem riscos, facilitando a tomada de decisões estratégicas. Com a finalidade de compreender o cenário em que a empresa se encontra e como ela se posiciona, a análise SWOT foi criada e está representada na imagem e no quadro explicativo abaixo:
 
 <div align="center">
-  <sub>Figura 2 - Analise SWOT</sub>
+  <sub>Figura 3 - Analise SWOT</sub>
 <img src="../assets/negocios/swot.png" alt="Cinco Forças de Porter">
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
@@ -149,27 +179,27 @@ Remova este bloco ao final
 
 ## Forças (Strengths)
 
-**Marca Global e Reputação:**  A IBM é amplamente reconhecida como uma das marcas mais confiáveis e respeitadas no setor de tecnologia, posicionando-se em 6º lugar no ranking das 50 empresas mais admiradas do mundo[[15]](#6-referências). Sua longa história de inovação e qualidade a posiciona como uma líder no mercado de tecnologia.
+**Marca Global e Reputação:**  A IBM é amplamente reconhecida como uma das marcas mais confiáveis e respeitadas no setor de tecnologia, posicionando-se em 6º lugar no ranking das 50 empresas mais admiradas do mundo[[16]](#6-referências). Sua longa história de inovação e qualidade a posiciona como uma líder no mercado de tecnologia.
 
 
-**Portfólio Diversificado:** A IBM possui um portfólio abrangente que inclui software, hardware, serviços de TI, consultoria, soluções de computação em nuvem e inteligência artificial. Exemplos incluem o IBM Watson, que trouxe mudanças significativas ao vencer o Jeopardy!, uma competição de conhecimentos gerais transmitida na televisão em 2011[[16]](#6-referências), e o IBM Cloud, que oferece uma plataforma de nuvem híbrida.
+**Portfólio Diversificado:** A IBM possui um portfólio abrangente que inclui software, hardware, serviços de TI, consultoria, soluções de computação em nuvem e inteligência artificial. Exemplos incluem o IBM Watson, que trouxe mudanças significativas ao vencer o Jeopardy!, uma competição de conhecimentos gerais transmitida na televisão em 2011[[17]](#6-referências), e o IBM Cloud, que oferece uma plataforma de nuvem híbrida.
 
 
-**Inovação e Pesquisa:**  A IBM é conhecida por seu compromisso com a inovação, evidenciado por seu investimento em pesquisa e desenvolvimento (P&D). A empresa frequentemente lidera o número de patentes registradas[[17]](#6-referências), especialmente em áreas como IA e computação quântica, onde o IBM Quantum é um exemplo de liderança tecnológica.
+**Inovação e Pesquisa:**  A IBM é conhecida por seu compromisso com a inovação, evidenciado por seu investimento em pesquisa e desenvolvimento (P&D). A empresa frequentemente lidera o número de patentes registradas[[18]](#6-referências), especialmente em áreas como IA e computação quântica, onde o IBM Quantum é um exemplo de liderança tecnológica.
 
 
-**Aquisições Estratégicas:** A aquisição da Red Hat é um exemplo de como a IBM se posiciona para ser uma líder em tecnologias emergentes, especialmente em nuvem híbrida, mercado considerado estratégico e transformado em uma das principais fontes de renda da empresa[[18]](#6-referências).
+**Aquisições Estratégicas:** A aquisição da Red Hat é um exemplo de como a IBM se posiciona para ser uma líder em tecnologias emergentes, especialmente em nuvem híbrida, mercado considerado estratégico e transformado em uma das principais fontes de renda da empresa[[19]](#6-referências).
 
 
 **Parcerias e Alianças:** A IBM possui uma vasta rede de parcerias que fortalece sua oferta de serviços, expande seu alcance global e destaca sua capacidade de adaptação e colaboração em diferentes setores. Um exemplo famoso é a cooperação com a Apple para o desenvolvimento de soluções empresariais móveis.
 
-**Amplo Alcance Global:** A IBM opera em mais de 170 países[[19]](#6-referências), o que lhe confere uma base sólida e presença significativa em mercados emergentes e desenvolvidos. Sua infraestrutura global a coloca em uma posição vantajosa para atender grandes corporações multinacionais.
+**Amplo Alcance Global:** A IBM opera em mais de 170 países[[20]](#6-referências), o que lhe confere uma base sólida e presença significativa em mercados emergentes e desenvolvidos. Sua infraestrutura global a coloca em uma posição vantajosa para atender grandes corporações multinacionais.
 
 <br>
 
 ## Fraquezas (Weaknesses)
 
-**Queda de Receita em Segmentos-chave:** Com a mudança de foco para outras áreas, a IBM viu seu antigo foco principal, o hardware, perder relevância, impactando o desempenho financeiro geral da empresa. A IBM tem enfrentado dificuldades em revitalizar esses setores em meio à transição para modelos de negócios digitais[[20]](#6-referências).
+**Queda de Receita em Segmentos-chave:** Com a mudança de foco para outras áreas, a IBM viu seu antigo foco principal, o hardware, perder relevância, impactando o desempenho financeiro geral da empresa. A IBM tem enfrentado dificuldades em revitalizar esses setores em meio à transição para modelos de negócios digitais[[21]](#6-referências).
 
 
 **Imitabilidade de Produtos:** Muitos produtos e serviços da IBM podem ser facilmente imitados por concorrentes, especialmente em um mercado competitivo como o de TI. Por exemplo, o IBM Power Systems enfrenta concorrência direta da Dell EMC PowerEdge, enquanto o IBM zSystems compete com o HPE Superdome Flex. No campo da nuvem, a IBM Cloud disputa espaço com gigantes como AWS, Microsoft Azure e Google Cloud Platform, o que reduz sua vantagem competitiva e pressiona suas margens de lucro.
@@ -181,13 +211,13 @@ Remova este bloco ao final
 
 **Expansão da Computação em Nuvem:** Com a aquisição da Red Hat, a IBM está bem posicionada para se beneficiar do crescimento contínuo do mercado de computação em nuvem, especialmente em soluções de nuvem híbrida. A demanda por infraestrutura em nuvem que combina ambientes públicos e privados é uma grande oportunidade.
 
-**Transformação Digital:** Apesar de terem algumas dificuldades no quesito de aderência da transformação digital, por conta das mudanças bruscas da gestão organizacional das empresas[[21]](#6-referências), a necessidade de transformação digital em indústrias como saúde, finanças e manufatura oferece uma grande oportunidade para os serviços de consultoria da IBM. A crescente digitalização desses setores demanda soluções inovadoras que a IBM está bem posicionada para oferecer. Um exemplo disso é a plataforma bancária inteligente de integração de dados em parceria com o State Bank of India (SBI)[[22]](#6-referências), onde foram envolvidos processos de modernização de infraestrutura, IA, segurança e compliance, automação de processos e resiliência operacional.
+**Transformação Digital:** Apesar de terem algumas dificuldades no quesito de aderência da transformação digital, por conta das mudanças bruscas da gestão organizacional das empresas[[22]](#6-referências), a necessidade de transformação digital em indústrias como saúde, finanças e manufatura oferece uma grande oportunidade para os serviços de consultoria da IBM. A crescente digitalização desses setores demanda soluções inovadoras que a IBM está bem posicionada para oferecer. Um exemplo disso é a plataforma bancária inteligente de integração de dados em parceria com o State Bank of India (SBI)[[23]](#6-referências), onde foram envolvidos processos de modernização de infraestrutura, IA, segurança e compliance, automação de processos e resiliência operacional.
 
 
-**Soluções Sustentáveis:** A demanda crescente por tecnologias sustentáveis oferece à IBM a oportunidade de desenvolver soluções ecológicas, como o uso de IA para otimizar operações e reduzir emissões de gases do efeito estufa. Iniciativas como o IBM Green Horizon mostram o compromisso da empresa com a sustentabilidade[[23]](#6-referências).
+**Soluções Sustentáveis:** A demanda crescente por tecnologias sustentáveis oferece à IBM a oportunidade de desenvolver soluções ecológicas, como o uso de IA para otimizar operações e reduzir emissões de gases do efeito estufa. Iniciativas como o IBM Green Horizon mostram o compromisso da empresa com a sustentabilidade[[24]](#6-referências).
 
 
-**Computação Quântica:** A IBM é pioneira na computação quântica[[24]](#6-referências). Com o IBM Quantum, a empresa tem a oportunidade de liderar essa revolução tecnológica. À medida que a computação quântica se aproxima da comercialização, a IBM está em uma posição estratégica para dominar este novo campo.
+**Computação Quântica:** A IBM é pioneira na computação quântica[[25]](#6-referências). Com o IBM Quantum, a empresa tem a oportunidade de liderar essa revolução tecnológica. À medida que a computação quântica se aproxima da comercialização, a IBM está em uma posição estratégica para dominar este novo campo.
 
 
 **Transformação constante do mercado tecnológico:** O crescimento da demanda por soluções de IA em diversos setores, como saúde e finanças, oferece uma oportunidade substancial para a empresa ampliar sua participação de mercado, visto que em diversos cenários, a IBM se adaptou rapidamente ao mercado. Um exemplo recente é a criação da Kyndryl em 2021, quando a IBM separou sua divisão de serviços de infraestrutura gerenciada. Essa decisão estratégica permitiu à IBM concentrar seus recursos e esforços em áreas de alto crescimento, como inteligência artificial, nuvem híbrida e computação quântica, ao invés de continuar operando em um negócio tradicional de menor crescimento. Essa movimentação exemplifica a capacidade da IBM de reorientar seu foco para capturar novas oportunidades no mercado tecnológico em constante evolução.
@@ -223,13 +253,15 @@ Remova este bloco ao final
 
 ##### 4.1.3.4. Quais são os benefícios trazidos pela solução proposta?
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, a solução proposta trará inúmeros benefícios, tais como um aumento no engajamento e na experiência dos torcedores durante as partidas, a melhoria na qualidade das análises esportivas, e a otimização do desempenho dos jogadores com base em dados concretos, e o aumento da taxa de vendas da IBM. Esses benefícios não só melhoram a experiência geral do futebol, mas também aumentam o valor comercial do esporte ao atrair mais investimentos e patrocinadores interessados em tecnologias inovadoras no esporte, como foi o caso do surgimento do VAR, que foi utilizado no Brasil pela primeira vez no Campeonato Pernambucano, em 2018[[25]](#6-referências).
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, a solução proposta trará inúmeros benefícios, tais como um aumento no engajamento e na experiência dos torcedores durante as partidas, a melhoria na qualidade das análises esportivas, e a otimização do desempenho dos jogadores com base em dados concretos, e o aumento da taxa de vendas da IBM. Esses benefícios não só melhoram a experiência geral do futebol, mas também aumentam o valor comercial do esporte ao atrair mais investimentos e patrocinadores interessados em tecnologias inovadoras no esporte, como foi o caso do surgimento do VAR, que foi utilizado no Brasil pela primeira vez no Campeonato Pernambucano, em 2018[[26]](#6-referências).
 
 ##### 4.1.3.5. Qual será o critério de sucesso e qual medida será utilizada para avaliar?
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Por fim, com relação ao critério de sucesso do projeto, como ainda não temos uma abordagem certa de como isso será desenvolvido, também não podemos afirmar com certeza qual métrica será utilizada, visto que não existe uma métrica padrão, já que podem ser analisados diversos dados para diferentes intuitos em uma partida de futebol. Sendo assim, de forma mais generalista, o que será considerado é a metodologia que estará por trás das variáveis usadas, levando em conta o modelo de negócio que definimos para o projeto, e como o modelo se traduz nesse modelo adotado. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Por fim, com relação ao critério de sucesso do projeto, como ainda não temos uma abordagem definida de como ele será desenvolvido, também não podemos afirmar com certeza qual métrica específica será utilizada. Isso ocorre porque não existe uma métrica padrão, dado que diferentes dados podem ser analisados para distintos propósitos em uma partida de futebol. Sendo assim, de forma mais generalista, o que será considerado é a metodologia por trás das variáveis usadas, levando em conta o modelo de negócio que definimos para o projeto, e como o modelo se traduz nesse modelo adotado.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Entretanto, para não deixar tão em aberto, será adotado, por enquanto, que o critério de sucesso será a capacidade do modelo em realizar previsões consistentes em diferentes cenários, e o quanto ele consegue generalizar e ser específico nessas previsões. Somente assim o objetivo do projeto será atingido.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Entretanto, para não deixar tão em aberto, por enquanto será adotado como critério de sucesso a capacidade do modelo em realizar previsões consistentes em diferentes cenários, e o quanto ele consegue generalizar e ser específico nessas previsões. Para avaliar essa capacidade, utilizaremos métricas de avaliação de modelos de IA, como acurácia, precisão, recall e F1-score. Acurácia mede a proporção de previsões corretas; precisão foca na exatidão das previsões positivas; recall avalia a capacidade do modelo de identificar corretamente os casos positivos; e F1-score combina precisão e recall para um balanço geral.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Além disso, será levada em conta a robustez do modelo, que se refere à sua capacidade de manter bom desempenho em diversos cenários. Um modelo robusto deve evitar overfitting, ou seja, ele deve saber ser generalista, sem ser excessivamente adaptado ao conjunto de dados de treino. Somente assim o objetivo do projeto será atingido.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Concluindo, o EstiMatch entra em campo como uma resposta inovadora à carência de ferramentas preditivas acessíveis e integradas diretamente ao público do futebol. Combinando técnicas avançadas de aprendizado supervisionado e inteligência artificial, a solução visa melhorar a experiência dos torcedores durante os campeonatos e, ainda, auxiliar a IBM em negociações, visto a oportunidade existente com o camarote do Allianz Park. A reverberação (sucesso) desse gol será medido pela capacidade de realizar previsões consistentes e aplicáveis em diversos cenários nas partidas, resultado que, caso alcançado, pode mudar a forma como o futebol é assistido, contribuindo, assim, para o esporte.
 
@@ -241,7 +273,7 @@ Remova este bloco ao final
 
 
 <div align="center">
-  <sub>Figura 3 - Template do Canvas de Proposta de Valor  </sub>
+  <sub>Figura 4 - Template do Canvas de Proposta de Valor  </sub>
 <img src="../assets/negocios/canvas.png" alt="canvas">
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
@@ -318,7 +350,7 @@ Remova este bloco ao final
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O uso desta ferramenta não só facilita a tomada de decisões mais bem fundamentadas, mas também promove um ambiente de trabalho mais seguro e organizado, contribuindo para a realização bem-sucedida dos objetivos do projeto (Figura 4).
 
 <div align="center">
-<sub>Figura 4 - Matriz de Risco do projeto ESTIMATCH</sub>
+<sub>Figura 5 - Matriz de Risco do projeto ESTIMATCH</sub>
 <img src="../assets/negocios/matriz.png" width="100%">
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
@@ -363,48 +395,55 @@ Remova este bloco ao final
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; As personas são representações fictícias de usuários ideais baseadas em pesquisas, fundamentais para guiar estratégias no desenvolvimento de um produto. Elas permitem que empresas e equipes compreendam profundamente as necessidades, comportamentos e objetivos de seus clientes, facilitando a criação de experiências mais personalizadas e eficazes. Ao alinhar produtos e serviços à produção das personas, as organizações podem melhorar a conformidade do projeto com as expectativas do cliente, tornando-se mais próximas de um mercado cada vez mais orientado pelo consumidor.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Em uma pesquisa de campo realizada no dia 12/08, entrevistamos especialistas no contexto do futebol, como Eudes Viana, narrador da Band, e Carlos Vinícius, técnico do River Plate de Andrelândia, Minas Gerais. No entanto, as respostas dos entrevistados indicaram que as personas mencionadas não foram selecionadas com base nas suas contribuições. Ao entrar em contato com Eudes Viana, narrador da Band, ele afirmou que, atualmente, não vê aplicabilidade para o nosso projeto em seu trabalho. Ele explicou que utiliza apenas um pequeno banco de dados com informações passadas dos jogadores e não considera relevante fazer previsões durante as partidas. Da mesma forma, Carlos Vinícius mencionou que o uso de inteligência artificial para auxiliar nos treinos dos jogadores apresenta dificuldades práticas. Ele citou como exemplo o caso dos atacantes, que costumam receber mais bolas, mas observou que com a IA, isso se torna mais complicado.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Inicialmente, planejamos criar personas baseadas em um treinador e um narrador de futebol. Para isso realizamos uma pesquisa de campo  no dia 12/08, entrevistamos especialistas no contexto do futebol, como Eudes Viana, narrador da Band, e Carlos Vinícius, técnico do River Plate de Andrelândia, Minas Gerais. No entanto, as respostas dos especialistas indicaram que eles não veem necessidade de utilizar nossa solução em seus contextos de trabalho. Ao entrar em contato com Eudes Viana, narrador da Band, ele afirmou que, atualmente, não vê aplicabilidade para o nosso projeto em seu trabalho. Ele explicou que utiliza apenas um pequeno banco de dados com informações passadas dos jogadores e não considera relevante fazer previsões durante as partidas. Da mesma forma, Carlos Vinícius mencionou que o uso de inteligência artificial para auxiliar nos treinos dos jogadores apresenta dificuldades práticas. Ele citou como exemplo o caso dos atacantes, que costumam receber mais bolas, mas observou que com a IA, isso se torna mais complicado. 
+  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com base nas entrevistas realizadas, identificamos que as personas iniciais (treinador e narrador) não refletiam uma necessidade real para a aplicação da nossa solução. Portanto, ajustamos nossas personas para perfis mais alinhados ao contexto do projeto. As novas personas incluem um fã de futebol, um analista de desempenho e um empresário que vê valor no uso de modelos preditivos para impulsionar seu negócio. Essas personas foram selecionadas para garantir que nossa solução atenda de forma mais precisa às necessidades dos usuários. A seguir com as 3 imagens explicaremos cada persona e qual é sua necessidade. 
 
 
 
 
 <div align="center">
-  <sub>Figura 5 - Persona 1 (Rafael Silva)</sub>
-<img src="../assets/negocios/personas/rafael.png" alt="Persona 1 (Rafael Silva)">
+ <sub>Figura 5 - Persona 1 (Rafael Silva)</sub>
+<img src="../assets/1.png" alt="Persona 1 (Rafael Silva)">
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
 <div align="center">
-  <sub>Figura 6 - Persona 2 (Ryan Ramos)</sub>
-<img src="../assets/negocios/personas/persona2.png" alt="Persona 2 (Ryan Ramos)">
+ <sub>Figura 6 - Persona 2 (Ryan Ramos)</sub>
+<img src="../assets/2.png" alt="Persona 2 (Ryan Ramos)">
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
 <div align="center">
-  <sub>Figura 7 - Persona 3 (Ricardo Lenz)</sub>
-<img src="../assets/negocios/personas/ricardo.png" alt="Persona 3 (Ricarod Lenz)">
+ <sub>Figura 7 - Persona 3 (Ricardo Lenz)</sub>
+<img src="../assets/3.png" alt="Persona 3 (Ricarod Lenz)">
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Sendo assim, a partir das personas é possível “prever” as experiências e comportamentos dos usuários, de maneira que foi produzido três personas, tal qual todas possuem seus propósitos e dores. Nessa perspectiva, é viável perceber que tais representações fazem uma tangente com o desenvolvimento do projeto e  cada uma conecta suas necessidades com as tecnologias que serão apresentadas dessa forma:
 
-- Rafael Silva
-Rafael como um fã e acompanhador de futebol, representa o utilizador do modelo que usaria suas previsões e estatísticas para conseguir melhor eficiência em seus palpites.
+&nbsp;&nbsp;&nbsp;&nbsp;Para uma melhor visualização das personas, é possível acessar o Canvas [clicando aqui](https://www.canva.com/design/DAGEOHOxLMs/dM2sBuiwAf8U9o8m9eyVbA/edit?utm_content=DAGEOHOxLMs&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton).
 
-- Ryan Ramos
-Ryan, como um Analista de Desempenho, seria um usuário ávido da previsão e avaliação de dados da ferramenta. Nesse sentido, potencializaria a eficiência do seu trabalho, pois aumentaria o número de informações e conhecimento sobre os atletas e dados sobre sua área de trabalho.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A partir das personas desenvolvidas, podemos prever as necessidades e expectativas dos usuários em relação ao nosso projeto. Com isso, nossa solução visa atender diretamente às dores e motivações identificadas:
 
-- Ricardo Lenz 
-Formado em Engenharia Agronômica, Ricardo usaria o modelo preditivo para integrar com seu atual negócio agropecuário, prevendo possíveis pragas e falhas em equipamentos.
+- Rafael Silva: Nossa solução de modelo preditivo fornecerá previsões de jogos e estatísticas detalhadas, ajudando Rafael a tomar decisões mais informadas em suas apostas e melhorar sua experiência como fã de futebol.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sendo assim, visando atingir as personas abordadas acima com nosso projeto de forma a mitigar suas dores e suprir suas motivações e objetivos, a solução que discutimos e foi proposta foi a seguinte:
+- Ryan Ramos: A solução será uma ferramenta essencial para Ryan, oferecendo dados de desempenho e insights analíticos que aprimoram suas avaliações e estratégias no campo esportivo, facilitando seu trabalho como analista de desempenho.
+
+- Ricardo Lenz: Embora Ricardo esteja fora do contexto direto do futebol, a flexibilidade da nossa solução preditiva permite que ele a utilize para prever eventos críticos em sua área de atuação, como pragas em plantações ou falhas de equipamento, ajudando-o a mitigar riscos no setor agropecuário.
+
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sendo assim, visando atingir as personas abordadas acima com nosso projeto de forma a mitigar suas dores e suprir suas motivações e objetivos, a solução geral que discutimos e foi proposta foi a seguinte:
 
 <div align="center">
-  <sub>Figura 8 - Descrição da Solução</sub>
+<sub>Figura 9 - Descrição da Solução</sub>
+<br>
 <img src="../assets/negocios/solução.png" alt="Descrição da Solução">
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
+
+
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, a partir de um modelo preditivo e inteligência artificial poderemos prever os dados das partidas, fornecendo importantes informações para as personas, o que, no fim, resultará em um projeto analgésico para as dores dessas personas e que visa atingir seus objetivos.
 
@@ -425,12 +464,13 @@ Formado em Engenharia Agronômica, Ricardo usaria o modelo preditivo para integr
 &nbsp;&nbsp;&nbsp;&nbsp;A jornada mostra uma curva emocional, onde Rafael começa frustrado, mas à medida que avança no uso da plataforma, suas emoções passam por curiosidade, surpresa, animação, até alcançar a satisfação. A jornada também destaca as oportunidades para personalizar a plataforma, focando em oferecer previsões específicas que atendam aos interesses de Rafael, como jogos do São Paulo. A imagem a seguir representa a jornada do usuário, dentro do mapa destacamos uma oportunidade e responsabilidade geral da jornada. Em seguida, abordaremos as oportunidades e responsabilidades específicas de cada fase.
 
 <div align="center">
-  <sub>Figura 9 - Jornada do Usuário</sub>
+  <sub>Figura 10 - Jornada do Usuário</sub>
   <p align="center">
 <img src="../assets/jornada.jpg" alt="Descrição da Solução">
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
+
 
 &nbsp;&nbsp;&nbsp;&nbsp;Para uma melhor visualização do mapa da jornada do usuário, é possível acessar o Board no Miro [clicando aqui](https://miro.com/app/board/uXjVKlbEFD0=/?share_link_id=593835182845).
 
@@ -463,9 +503,9 @@ Formado em Engenharia Agronômica, Ricardo usaria o modelo preditivo para integr
 #### 4.1.8 Política de Privacidade
 **Última atualização: Agosto de 2024.**
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A Política de Privacidade é um documento que descreve como uma empresa coleta, usa, compartilha e protege as informações pessoais dos usuários[[26]](#6-referências). Sendo importante para garantir transparência nas práticas de tratamento dos dados, auxiliando as pessoas a entenderem como suas informações serão utilizadas e quais direitos possuem em relação a esses dados. A Política abrange amplamente sobre assuntos como, quais tipos de dados são coletados, as finalidades dessa coleta, com quem essas informações podem ser compartilhados e as medidas de segurança adotadas para protegê-los.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A Política de Privacidade é um documento que descreve como uma empresa coleta, usa, compartilha e protege as informações pessoais dos usuários[[27]](#6-referências). Sendo importante para garantir transparência nas práticas de tratamento dos dados, auxiliando as pessoas a entenderem como suas informações serão utilizadas e quais direitos possuem em relação a esses dados. A Política abrange amplamente sobre assuntos como, quais tipos de dados são coletados, as finalidades dessa coleta, com quem essas informações podem ser compartilhados e as medidas de segurança adotadas para protegê-los.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este documento é valioso ao usuário, por estabelecer confiança entre a companhia e seus clientes, demonstrando o compromisso da empresa com a privacidade e a proteção das informações pessoais. Ela também detalha os direitos dos indivíduos sobre seus dados, como o acesso, correção e a exclusão deles, além de explicar como a organização atende às exigências legais em relação à proteção de dados[[27]](#6-referências).
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este documento é valioso ao usuário, por estabelecer confiança entre a companhia e seus clientes, demonstrando o compromisso da empresa com a privacidade e a proteção das informações pessoais. Ela também detalha os direitos dos indivíduos sobre seus dados, como o acesso, correção e a exclusão deles, além de explicar como a organização atende às exigências legais em relação à proteção de dados[[28]](#6-referências).
 
 <br>
 
@@ -497,6 +537,12 @@ Formado em Engenharia Agronômica, Ricardo usaria o modelo preditivo para integr
 - **“Dados Pessoais Sensíveis”**: significa qualquer informação que revele, em relação a uma pessoa natural, origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou a organização de caráter religioso, filosófico ou político, dado referente à saúde ou à vida sexual, dado genético ou biométrico;
 - **“Tratamento de Dados Pessoais”**: significa qualquer operação efetuada no âmbito dos Dados Pessoais, por meio de meios automáticos ou não, tal como a coleta, gravação, organização, estruturação, armazenamento, adaptação ou alteração, recuperação, consulta, utilização, divulgação por transmissão, disseminação ou, alternativamente, disponibilização, harmonização ou associação, restrição, eliminação ou destruição. Também é considerado Tratamento de Dados Pessoais qualquer outra operação prevista nos termos da legislação aplicável;
 - **“Leis de Proteção de Dados”**: significa todas as disposições legais que regulem o Tratamento de Dados Pessoais, incluindo, porém sem se limitar, a Lei nº 13.709/18, Lei Geral de Proteção de Dados Pessoais (“LGPD”).
+
+### Controlador e Operador dos Dados
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta parceria, a IBM BRASIL-INDÚSTRIA E SERVIÇOS DE INFORMÁTICA LTDA. atua como Controlador dos Dados, sendo responsável por definir as finalidades e os meios de tratamento dos Dados Pessoais. Isso significa que a IBM é a entidade que decide quais dados serão coletados, como serão utilizados, e com quais terceiros esses dados poderão ser compartilhados, sempre de acordo com as diretrizes estabelecidas na Lei Geral de Proteção de Dados Pessoais (LGPD).
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O grupo StrikersAI, por sua vez, atua como Operador dos Dados. Isso significa que a equipe StrikersAI realiza o tratamento dos Dados Pessoais em nome da empresa, seguindo rigorosamente as instruções fornecidas pelo Controlador. O Operador não possui autonomia para decidir sobre as finalidades e os meios de tratamento dos dados, devendo agir estritamente conforme o estabelecido pela IBM e em conformidade com as disposições legais.
 
 <!-- Para quais finalidades os dados são utilizados -->
 ### Uso de Dados Pessoais
@@ -688,7 +734,8 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 
 
 <div align="center">
-<sub>Figura 10 - Correlação de estatísticas dos jogadores</sub>
+<sub>Figura 11 - Correlação de estatísticas dos jogadores</sub>
+<br>
 <img src="../assets/graficos/graf1.png" alt="Heatmap">
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
@@ -710,7 +757,8 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Após essa filtragem, o dataset ficou mais enxuto e focado, o que nos permitirá conduzir análises mais precisas e relevantes nas etapas subsequentes.
 
 <div align="center">
-<sub>Figura 11 - Histograma de gols do time da casa</sub>
+<sub>Figura 12 - Histograma de gols do time da casa</sub>
+<br>
 <img src="../assets/graficos/grafico_matche1.png" alt="Histograma de Gols do Time da Casa">
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
@@ -718,7 +766,8 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O histograma acima mostra a distribuição dos gols marcados pelo time da casa ao longo das partidas. O gráfico revela a frequência com que diferentes quantidades de gols são marcadas, proporcionando dados sobre padrões de desempenho ofensivo. A distribuição pode indicar se há uma tendência predominante, como um número comum de gols marcados em um grande número de partidas, ou se os resultados são mais variados.
 
 <div align="center">
-<sub>Figura 12 - Gráfico de barras dos resultados</sub>
+<sub>Figura 13 - Gráfico de barras dos resultados</sub>
+<br>
 <img src="../assets/graficos/grafico_matche2.png" alt="Gráfico de Barras dos Resultados">
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
@@ -797,7 +846,8 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para testar essa hipótese, foi desenvolvido um gráfico de correlação (heatmap) que analisa o número de minutos jogados e os gols marcados tanto em jogos em casa quanto fora de casa. O heatmap revelou uma correlação moderada de aproximadamente 0,40 entre o tempo jogado e os gols marcados, indicando que, embora exista alguma relação, o tempo que um jogador permanece em campo não é um fator fortemente determinante para o número de gols marcados em jogos específicos.
 
 <div align="center">
-<sub>Figura 13 - Correlação de estatísticas dos atacantes</sub>
+<sub>Figura 14 - Correlação de estatísticas dos atacantes</sub>
+<br>
 <img src="../assets/graficos/graf1.png" alt="Análise entre minutos jogados e gols marcados">
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
@@ -806,7 +856,7 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para complementar a análise, desenvolvemos outro gráfico que mostra uma relação mais clara entre o tempo jogado e o número de gols marcados. Cada ponto no gráfico representa o número de gols de um jogador específico em relação ao tempo que ele passou em campo. Este gráfico reforça a ideia de que jogadores que permanecem mais tempo em campo tendem a marcar mais gols, sugerindo que o tempo de jogo pode ter um impacto significativo na produtividade ofensiva dos jogadores.
 
 <div align="center">
-<sub>Figura 14 - Relação entre tempo jogado e os gols marcados</sub>
+<sub>Figura 15 - Relação entre tempo jogado e os gols marcados</sub>
 <img src="../assets/graficos/graf2.png" alt="Gráfico de tempo jogado e os gols marcados">
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
@@ -825,57 +875,253 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas hipóteses e suas respectivas análises fornecem insights importantes sobre os fatores que influenciam o desempenho de jogadores e times, ajudando a orientar futuras estratégias de jogo e modelagens preditivas no contexto esportivo.
 
 <div align="center">
-<sub>Figura 15 - Relação de vitoria por passe de bola</sub>
+<sub>Figura 16 - Relação de vitória por passe de bola</sub>
+<br>
 <img src="../assets/graficos/grafico_teams.png" alt="Gráfico de Barras dos Resultados">
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
-##### 4.2.3.3. Hipótese: Relação entre Posse de Bola e Resultado da Partida (Tabela Teams)
+##### 4.2.3.3. Hipótese: Probabilidade de qual time vai ganhar (Tabela Matches)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Esta hipótese explora a relação entre a posse de bola e o resultado da partida, com o objetivo de verificar se o time que mantém maior posse de bola tende a vencer o jogo. A posse de bola é frequentemente associada ao controle do jogo, e, portanto, a hipótese sugere que times com maior posse de bola têm mais chances de vitória. No entanto, é importante considerar que a posse de bola isoladamente pode não ser suficiente para garantir a vitória, já que a conversão das oportunidades de gol também desempenha um papel importante.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Esta hipótese investiga a relação entre a performance dos times e a probabilidade de vitória em um confronto específico, como por exemplo, Flamengo x Palmeiras, que foi utilizado apenas para teste de exploração e onde as probabilidades foram imputadas manualmente. O objetivo é verificar qual time tem mais chances de ganhar a partida com base em dados históricos e observações exploratórias. A hipótese sugere que o Flamengo, com base nas análises realizadas, tem uma probabilidade maior de vitória em comparação ao Palmeiras.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A análise foi dividida em três cenários: vitórias do time da casa, empates e vitórias do time adversário. Para cada cenário, foi examinada a distribuição da posse de bola entre o time da casa e o time adversário, a fim de identificar padrões que possam estar associados ao resultado final da partida.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nos casos de **vitória do time da casa**, a posse de bola do time da casa está mais concentrada acima de 50%, indicando que, geralmente, quando o time da casa vence, ele tende a ter mais posse de bola. Em contrapartida, a posse de bola do time adversário está mais distribuída abaixo dos 50%, sugerindo que eles têm menos posse de bola quando o time da casa vence.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nos casos de **empate**, as distribuições de posse de bola entre o time da casa e o time adversário estão muito próximas em torno da marca de 50%, o que indica um equilíbrio na posse de bola entre as duas equipes.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Por fim, nos casos de **vitória do time adversário**, a posse de bola do time da casa está mais concentrada abaixo dos 50%, sugerindo que, quando o time adversário vence, o time da casa tende a ter menos posse de bola. Neste caso, o time adversário geralmente tem mais posse de bola, como evidenciado pela distribuição concentrada acima dos 50%.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para realizar essa análise, foi gerado um gráfico que ilustra visualmente as probabilidades de vitória entre os dois times, com base na hipótese. A probabilidade de 65% foi atribuída ao Flamengo, enquanto 35% foi atribuída ao Palmeiras. Esses valores foram sugeridos apenas para testar a hipótese e não resultam de um modelo preditivo.
 
 <div align="center">
-<sub>Figura 15 - Distribuição da posse de bola em diferentes resultados de partidas</sub>
-<img src="../assets/graficos/grafico_hipotese_matche.png" alt="Distribuição da posse de bola">
+<sub>Figura 18 - Gráfico de Probabilidade de Vitória - Flamengo x Palmeiras</sub>
+<br>
+<img src="../assets/graficos/grafico_hipotese_matche.png" alt="Probabilidade de vitória Flamengo x Palmeiras">
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os resultados dessa análise indicam que existe uma correlação entre a posse de bola e o resultado da partida. Especificamente, o time que tem maior posse de bola tende a vencer, enquanto, em jogos empatados, a posse de bola é geralmente equilibrada entre as duas equipes. Quando o time adversário vence, ele tende a ter maior posse de bola do que o time da casa.
-
-
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os resultados dessa hipótese indicam que o Flamengo seria o favorito para vencer a partida, com 65% de probabilidade, enquanto o Palmeiras teria 35%. Esses números foram atribuídos manualmente apenas para testar a hipótese e não refletem a realidade com base em algoritmos preditivos ou dados mais detalhados. O gráfico serve apenas para demonstrar a lógica da hipótese.
 
 
 ### 4.3. Preparação dos Dados e Modelagem
-```
-Caso seu projeto seja Modelo Supervisionado, apresentar: 
-a) Organização dos dados (conjunto de treinamento, validação e testes)
-b) Modelagem para o problema (proposta de features com a explicação 
-   completa da linha de raciocínio).
-c) Métricas relacionadas ao modelo (pelo menos 3).
-d) Apresentar o primeiro modelo candidato, e uma discussão sobre os 
-   resultados deste modelo (discussão sobre as métricas para esse 
-   modelo candidato).
 
-Caso seu projeto seja Modelo Não-Supervisionado, apresentar:
-a) Modelagem para o problema (proposta de features com a explicação 
-   completa da linha de raciocínio).
-b) Primeiro modelo candidato para o problema.
-c) Justificativa para a definição do K do modelo.
-d) Escolha de um tipo de sistema de recomendação e a justificativa 
-   para essa escolha.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ao longo desta seção, trataremos do processo de preparação dos dados e da construção do modelo preditivo em si. Para realizar tal tarefa, em ordem, primeiro temos a etapa de preparação dos dados, que já foi realizada na seção 4.2, "Compreensão dos dados", e que foi muito importante pois influencia na performance do modelo diretamente. Apenas relembrando brevemente, nela foram tratados diferentes tipos de dados, como valores nulos, outliers, foi feita a normalização e codificação de variáveis, entre outros.
 
-Remova este bloco ao final
-```
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nessa seção, inicialmente, focaremos na **organização dos dados** em conjuntos de treinamento, validação e testes, garantindo que a distribuição dos dados reflita o problema.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Em seguida, detalharemos a **modelagem**, abordando a escolha e a construção das features que melhor ajudam na predição das informações que queremos obter e nas hipóteses que formulamos, também abordadas na seção 4.2. Cada feature será discutida em termos de sua relevância e impacto potencial no desempenho do modelo.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Além disso, apresentaremos as **métricas** utilizadas para avaliar o modelo, escolhidas para refletir diferentes aspectos de sua performance, como acurácia, precisão e capacidade de generalização. Por fim, falaremos do **primeiro modelo candidato**, explicaremos por que escolhemos ele, suas métricas e comparações com outros modelos.
+
+#### 4.3.1 Organização dos dados
+&nbsp;&nbsp;&nbsp;&nbsp;A divisão de datasets em treino e teste é um procedimento utilizado no aprendizado supervisionado, que divide o conjunto de dados (dataset) em dois grupos distintos para permitir a medição da performance de algoritmos de previsão e classificação.
+
+- **Treino:** Esse conjunto de dados é usado para o treino. Por exemplo, numa regressão os parâmetros são ajustados para minimizar o erro neste dataset.
+- **Teste:** Esse dataset é utilizado para uma avaliação final do modelo. Ou seja, os dados separados para teste não são utilizados usado durante o treinamento do modelo.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Além desses dois grupos, ainda há o de **validação**, usado para a avaliação não-viesada da performance do modelo durante o ajuste de hiperparâmetros [30]. Esse grupo será implementado no momento em que será realizada a comparação entre modelos.
+
+&nbsp;&nbsp;&nbsp;&nbsp;No geral, as hipóteses testadas nos notebooks mantiveram um padrão de 60% de dados de treinamento e 40% de dados de teste. Para casos em que era possível validar a predição feita nos modelos, as porcentagens foram testadas manualmente com o intuito de chegar a uma proporção que melhor generalizasse todas as instâncias dos dados.
+
+
+#### 4.3.2 Modelagem para o problema (Seleção das features importantes)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As features (ou variáveis explicativas) são os atributos ou características utilizadas como entrada no modelo de machine learning para prever o que se deseja e são essenciais porque fornecem os dados que o modelo utiliza para fazer suas previsões.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Utilizamos o algoritmo **Random Forest** para identificar as principais features do nosso modelo e avaliar se elas estão alinhadas com o objetivo. O Random Forest, além de selecionar as features, também nos ajuda a medir a importância de cada uma, o que nos permite entender quais variáveis têm maior impacto na previsão do modelo.
+
+##### 4.3.2.1 Tabela Players
+
+Na tabela `players`, queremos prever a probabilidade de um jogador marcar um gol. Abaixo estão as principais features selecionadas pelo modelo, em ordem de importância:
+
+- **shot_conversion_rate_overall** (Taxa de Conversão de Finalizações: 0.105859):  
+  Mede a porcentagem de finalizações que resultam em gols. Quanto mais eficiente o jogador é em converter chutes em gols, maior a probabilidade dele marcar em futuras oportunidades. Uma alta taxa de conversão indica um jogador letal nas finalizações.
+
+- **min_per_goal_overall** (Minutos por Gol: 0.095433):  
+  Representa o tempo médio, em minutos, que o jogador precisa para marcar um gol. Jogadores que marcam com mais frequência, ou seja, em menos minutos, tendem a ser mais influentes no ataque.
+
+- **sm_goals_scored_total_overall** (Total de Gols Marcados: 0.090072):  
+  Refere-se ao total de gols que o jogador já marcou na temporada. Mais gols indicam maior probabilidade de marcar novamente.
+
+- **xg_total_overall** (Total de Expected Goals: 0.085555):  
+  O xG (Expected Goals) estima a probabilidade de um chute resultar em gol. Considera as chances de marcar, ajudando a prever futuras oportunidades de gol.
+
+- **goals_per_90_overall** (Gols por 90 Minutos: 0.064465):  
+  Mede a média de gols que um jogador marca a cada 90 minutos jogados, padronizando o desempenho dos jogadores.
+
+- **rank_in_club_top_scorer** (Posição no Ranking de Artilheiros do Clube: 0.064220):  
+  Refere-se à posição do jogador no ranking dos artilheiros do clube, sendo relevante para prever sua contribuição ofensiva.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas features foram selecionadas com base na sua capacidade de explicar e prever a probabilidade de um jogador marcar um gol, focando nas variáveis mais importantes.
+
+##### 4.3.2.2 Tabela Matches
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Na tabela `matches`, nosso objetivo é prever o resultado de uma partida (vitória, empate ou derrota). As principais features selecionadas são:
+
+- **away_ppg** (Pontos Por Jogo da Equipe Visitante: 0.097563):  
+  Representa a média de pontos conquistados pela equipe visitante por jogo, indicando seu desempenho fora de casa.
+
+- **home_team_goal_count** (Número de Gols da Equipe Mandante: 0.096299):  
+  Refere-se ao número de gols marcados pela equipe da casa, fortemente ligado ao resultado final.
+
+- **away_team_goal_count** (Número de Gols da Equipe Visitante: 0.085862):  
+  Contabiliza os gols marcados pela equipe visitante, influenciando diretamente o resultado.
+
+- **home_ppg** (Pontos Por Jogo da Equipe Mandante: 0.063956):  
+  Representa a média de pontos obtidos pela equipe da casa, sugerindo alta probabilidade de vitória em casa.
+
+- **average_cards_per_match_pre_match** (Média de Cartões por Partida Antes do Jogo: 0.046174):  
+  Cartões indicam comportamento indisciplinado, podendo afetar negativamente o desempenho de uma equipe.
+
+- **home_team_possession** (Posse de Bola da Equipe Mandante: 0.040926):  
+  A maior posse de bola sugere controle do jogo, o que aumenta as chances de vitória.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas features foram selecionadas por sua relevância em prever o desfecho de uma partida, capturando diferentes aspectos do jogo.
+
+##### 4.3.2.3 Tabela Teams 1
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Assim como na tabela  `players`, na `teams1`, queremos identificar as features mais importantes para prever o resultado das partidas, comparando com a tabela `matches`.
+
+- **average_possession** (Posse de Bola Média: 0.052714):  
+  Mede a porcentagem média de posse de bola da equipe. Uma posse elevada indica controle do jogo.
+
+- **league_position_home** (Posição no Campeonato Jogando em Casa: 0.052674):  
+  Representa a posição da equipe no campeonato jogando em casa, sugerindo maior probabilidade de vitória.
+
+- **goals_scored_home** (Gols Marcados em Casa: 0.051444):  
+  Mede a capacidade ofensiva da equipe em seu estádio.
+
+- **xg_for_avg_home** (Média de Expected Goals em Casa: 0.041611):  
+  Estima a quantidade média de chances de gol criadas pela equipe em casa.
+
+- **average_possession_home** (Posse de Bola Média em Casa: 0.039723):  
+  Similar à primeira feature, mas focada em jogos em casa.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas features explicam o desempenho das equipes, especialmente em partidas, complementando as classes citadas na tabela `matches`.
+
+##### 4.3.2.4 Tabela Teams 2
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Na tabela `teams2`, foram selecionadas as principais variáveis para prever o número de minutos necessários para fazer um gol. Abaixo estão essas variáveis.
+
+- **minutes_per_goal_scored_home** (Minutos por Gol Marcado em Casa: 0.116667):  
+  Representa o tempo médio que a equipe precisa para marcar um gol jogando em casa.
+
+- **goals_conceded_2h_per_match_away** (Gols Sofridos no 2º Tempo por Jogo Fora de Casa: 0.095299):  
+  Indica o número médio de gols sofridos pela equipe no segundo tempo fora de casa.
+
+- **goals_conceded_2h_away** (Total de Gols Sofridos no 2º Tempo Fora de Casa: 0.071368):  
+  Reflete o total de gols sofridos no segundo tempo em jogos fora de casa.
+
+- **shots_off_target_per_match_away** (Chutes Fora do Alvo por Jogo Fora de Casa: 0.051211):  
+  Mede os chutes fora do alvo em partidas fora de casa, indicando eficiência nas finalizações.
+
+- **half_time_points_home** (Pontos ao Intervalo Jogando em Casa: 0.050000):  
+  Mede os pontos acumulados ao final do primeiro tempo em jogos em casa.
+
+- **clean_sheets_2h_overall** (Jogos sem Sofrer Gols no 2º Tempo: 0.050000):  
+  Mede o número de vezes que a equipe evitou sofrer gols no segundo tempo.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas features destacam o desempenho ofensivo e defensivo das equipes, fundamenteis para prever o número de minutos necessários para marcar um gol.
+
+#### 4.3.3 Métricas relacionadas ao modelo
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Durante o desenvolvimento de um modelo preditivo é fundamental que sejam realizadas as métricas, isto é, a análise de desempenho do modelo, elas ajudam a identificar se o modelo está executando eficientemente ou se precisa ser ajustado. As métricas acompanham todos os passos em um modelo, tanto na tomada de decisão referente a escolha de algoritimo e seus parâmetros, quanto a identificação do problema, como na detecção de overfitting e a escolha adequada de cada métrica.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Tendo esses conceitos em vista, para um melhor entendimento da aplicação das métricas em um cenário do projeto, iremos usar como exemplo apenas o modelo preditivo feito usando a tabela matches (partidas), que se resume em todas as partidas jogadas durante o período de abril a dezembro na série A do Brasileirão. 
+Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquina desempenhou, isto é, comparar os dados previstos com o conjunto de dados de testes. Nessa perspectiva, usamos 5 ferramentas principais para fazer essa análise, elas são:
+
+ - Matriz de confusão: A matriz de confusão, é uma ferramenta amplamente utilizada em modelos de classificação para examinar se as previsões estão condizentes com os dados reais. Nesse gráfico, as linhas da matriz representam os dados previstos e as colunas os dados reais, tendo uma análise superficial, é possível encontrar 4 tipos de informações principais:
+
+   - Verdadeiros Positivos - Representam os dados que foram previstos como positivos e realmente são positivos
+   - Verdadeiros Negativos -  Representam os dados que foram previstos como negativos e realmente são negativos
+   - Falsos Positivos -  Representam os dados que foram previstos como positivos, mas que na realidade são negativos
+   - Falsos Negativos  - Representam os dados que foram previstos como negativos, mas na realidade são positivos
+
+    Nessa concepção, a matriz de confusão se mostra como uma das métricas mais fundamentais quando se trata de verificar o desempenho das predições, ela é a base de todas as outras métricas
+
+ - Acurácia e Acurácia Balanceada: A acurácia é a métrica que mede a partir de uma fórmula matemática, o quão bem as predições corretas desempenharam comparado ao número total de tentativas. Já a acurácia balanceada, possui o mesmo intuito, porém é aplicada quando enfrentamos classes (features) desbalanceadas. Nesse sentido, a acurácia balanceada cálcula a média da sensibilidade (recall) e da especificidade.
+
+ - Precisão: Comumente adotada, a precisão mede a atuação de uma máquina a partir das predições positivas do modelo. Em vista disso, sua medição é feita pelos verdadeiros positivos, divididos pela soma do mesmo com os falsos positivos. Em casos onde o foco é diminuir os falsos positivos, a precisão toma a dianteira como a melhor métrica.
+
+ - Recall: Analisando o desempenho pelos dados reais, o recall (revocação ou sensibilidade) é uma relação matemática que é determinada pelas variáveis verdadeiro positivo e falso negativo. Sua aplicação geralmente é usada quando devemos minimizar os falsos negativos, como em casos de detecção de doenças. Porém, em nosso projeto não possui uma notabilidade tão grande, apesar de ainda ser importante.
+
+ - F1-Score: Ao combinar o recall e a precisão, e fazendo sua média harmônica, obtemos uma métrica que se aplica quando é importante não apenas acertar o maior número de classificações corretas (precisão), mas também minimizar os falsos negativos (revocação), o F1-Score fornece uma visão clara do desempenho. No projeto, o F1- Score desempenha um papel de extrema importância, pois além de trabalharmos constantemente com dados desbalanceados, sua fórmula combina os conceitos do recall e precisão, focando no número de classificações corretas e em minimizar os falsos negativos.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Conclui-se que a avaliação de um modelo preditivo depende fortemente do uso adequado de métricas, as quais permitem verificar e ajustar o desempenho do modelo em diferentes etapas de seu desenvolvimento. No exemplo utilizado com a tabela de partidas da Série A do Brasileirão, foram aplicadas ferramentas como a matriz de confusão, acurácia, precisão, recall e F1-Score, sendo cada uma delas fundamental para medir o sucesso das predições. A matriz de confusão destaca-se por fornecer uma visão ampla do desempenho do modelo, enquanto métricas como acurácia balanceada, precisão e recall auxiliam na detecção de possíveis desajustes, especialmente em cenários com classes desbalanceadas. O F1-Score, por sua vez, revelou-se crucial no contexto do projeto, proporcionando uma visão equilibrada entre a precisão e a sensibilidade das predições. Dessa forma, o uso dessas métricas possibilita não apenas a mensuração do desempenho preditivo, mas também a orientação para ajustes necessários, visando à otimização do modelo desenvolvido.
+
+#### 4.3.4 Apresentar o primeiro modelo
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ao pensar nos modelos de aprendizado que iríamos usar no projeto, consideramos usar o aprendizado supervisionado quanto o não supervisionado. Inicialmente, avaliamos o aprendizado não supervisionado, mas percebemos que ele não seria ideal para fazer previsões de jogos de futebol. Esse tipo de aprendizado é mais útil para descobrir padrões ocultos ou agrupar dados que não têm rótulos, enquanto o que precisamos é fazer previsões claras baseadas em dados rotulados.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dentro dos modelos supervisionados, também analisamos algumas opções que não se encaixam bem no nosso projeto. Entre eles, consideramos e descartamos as redes neurais, o k-Nearest Neighbors (k-NN), a regressão linear e a regressão logística. A seguir, explicaremos os motivos pelos quais esses modelos não foram considerados escolhidos para o nosso projeto.
+
+<div align="center">
+<sub>Figura 18 - Algoritmo de Classificação e Regressão</sub>
+<br>
+<img src="../assets/secao_4.3/Aprendizado-supervisionada.png" alt="Algoritmo de Classificação e Regressão">
+<br>
+<sup>Fonte: Lean Saúde (2019)<a href="#6-referências">[29]</a></sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No caso das redes neurais, optamos por não utilizá-las como modelo de aprendizado devido a algumas limitações. Redes neurais precisam de uma grande quantidade de dados para serem treinadas de forma eficaz, pois só assim conseguem capturar padrões complexos e fazer previsões que realmente se aplicam a novos dados. No nosso caso, o parceiro forneceu uma quantidade bastante limitada de dados, com apenas 20 linhas em cada uma das 5 tabelas. Isso está bem abaixo do ideal, que seria ter pelo menos algumas milhares de linhas para que o modelo pudesse funcionar bem e entregar resultados mais precisos.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Além disso, existe um alto risco de overfitting. Overfitting ocorre quando o modelo se ajusta muito bem aos dados de treinamento, a ponto de "memorizar" os exemplos em vez de aprender padrões que possam ser aplicados a novos dados. Isso poderia acontecer porque temos poucos dados, pois o modelo não iria possuir exemplos suficientes para capturar variedades de padrões que existem em partidas de futebol.  Assim levando a um desempenho ruim quando o modelo é testado com dados que ele nunca viu antes.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O segundo modelo que decidimos não usar foi o k-Nearest Neighbors (k-NN), pois ele é mais utilizado para classificação ou regressão. Em vez de fornecer uma previsão específica para novos dados, o k-NN apenas compara os dados de entrada com exemplos existentes, classificando-os conforme os vizinhos mais próximos. Com isso achamos melhor não utilizar já que nosso objetivo com os modelos é ter uma previsão das partidas.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O terceiro modelo foi a Regressão Logística, que é muito comum em problemas de classificação binária. Embora a regressão logística seja uma boa escolha para prever probabilidades, ela não se adequa bem ao nosso projeto, que precisa lidar com múltiplas classes e variáveis complexas. Além disso, o nosso problema envolve mais do que apenas uma classificação simples entre dois resultados (por exemplo, vitória ou derrota), já que estamos interessados em prever também o placar exato e outros eventos, como o autor do primeiro gol. Esse grau de complexidade não é bem capturado por um modelo de regressão logística, que pode ser limitado em sua capacidade de capturar interações mais sutis entre as variáveis.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Por fim, a Regressão Linear, que é geralmente utilizada para prever valores contínuos. No entanto, o problema que estamos abordando não envolve diretamente a previsão de valores numéricos contínuos, mas sim a classificação de eventos e probabilidades (como o vencedor de uma partida ou o momento mais provável de um gol). Embora possamos adaptar a regressão linear para alguns aspectos específicos (como prever o número total de gols em uma partida), ela não é a melhor escolha para capturar a natureza categórica e probabilística das previsões que queremos fazer. Além disso, a regressão linear pode ser muito sensível a outliers e, com o nosso conjunto de dados limitado e não completamente balanceado, isso poderia resultar em previsões distorcidas.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Após descartarmos os modelos mencionados devido às suas limitações, procuramos um modelo para trabalhar com dados limitados e flexível o suficiente para lidar com diferentes tipos de variáveis. Nesse contexto, a Random Forest foi escolhida por resolver problemas de classificação complexos e por ser uma técnica que, ao combinar várias árvores de decisão, é capaz de melhorar a precisão das previsões, além de reduzir o risco de overfitting. Cada árvore de decisão da Random Forest é treinada em um subconjunto aleatório dos dados, e a previsão final é baseada na média ou na maioria das previsões individuais dessas árvores. Isso significa que, mesmo se uma ou outra árvore fizer uma previsão incorreta, a combinação de múltiplas árvores pode fornecer um resultado confiável.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Vale destacar que a Random Forest é extremamente flexível em lidar com diferentes tipos de variáveis. Nosso conjunto de dados inclui informações distintas, como características de jogadores (nome, time, posição), resultados de partidas (data, times, placar), e estatísticas do jogo (posse de bola, chutes a gol, faltas, escanteios). A Random Forest consegue facilmente lidar com essa combinação de variáveis categóricas e numéricas, independentemente do tipo de dado envolvido.
+
+#### 4.3.4.1 Modelo Preditivo Players
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Utilizando a tabela players, o modelo Random Forest é treinado para prever a probabilidade de um jogador marcar um gol. Para isso, criamos uma variável target com base na coluna goals_overall, transformando-a em um valor binário (1 para pelo menos um gol, 0 caso contrário). As features são padronizadas usando StandardScaler para garantir que todas estejam na mesma escala, o que é importante para o modelo interpretar corretamente as variáveis de entrada. O Random Forest é configurado com um número fixo de árvores e um parâmetro random_state definido para assegurar reprodutibilidade dos resultados, e é treinado usando os dados padronizados de treino.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O código também inclui a função predict_player_goal(player_id), que utiliza o modelo treinado para prever a probabilidade de um jogador específico marcar um gol. A função ajusta os dados do jogador, padroniza-os e usa o modelo para calcular a probabilidade. Por exemplo, ao fornecer o ID de um jogador, a função pode retornar uma probabilidade como "A probabilidade do jogador com ID 105 marcar um gol é de 45.67%". Isso permite análises detalhadas de desempenho individual e pode ser usado para as previsões dos jogos.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Em termos de resultados, o modelo é avaliado com métricas como acurácia, precisão, recall e F1-score, que fornecem uma visão abrangente do desempenho. A acurácia mede a proporção de previsões corretas em geral, enquanto a precisão e o recall avaliam o desempenho específico em prever corretamente jogadores que marcaram gols versus os que não marcaram. O F1-score combina precisão e recall em uma única métrica, mostrando o equilíbrio entre eles. Além disso, uma matriz de confusão é gerada e visualizada através de um heatmap, destacando onde o modelo acerta e onde erra, para as classes "Positivo" (jogadores que marcaram) e "Negativo" (jogadores que não marcaram).
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O modelo Random Forest demonstrou bons resultados em termos de previsões precisas, identificando corretamente a maioria dos casos positivos e negativos. A matriz de confusão revelou que, embora o modelo seja eficaz, ainda há algumas previsões incorretas que podem ser ajustadas com futuras melhorias no pré-processamento dos dados ou na otimização dos parâmetros do modelo. No geral, a Random Forest foi uma escolha robusta para o problema, fornecendo previsões confiáveis mesmo com um conjunto de dados limitado e variado, e provando ser uma valiosa  análise de desempenho em contextos esportivos.
+
+
+
+#### 4.3.4.2 Modelo Preditivo Matches
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para este modelo preditivo, utilizamos um Random Forest com o objetivo de prever o resultado de uma partida de futebol, fornecendo as probabilidades de vitória da equipe da casa, empate ou vitória da equipe visitante. A partir da tabela contendo as estatísticas das partidas, preparamos o conjunto de dados selecionando features que capturam o desempenho pré-jogo e durante o jogo das equipes, como a posse de bola, chutes a gol, cartões, entre outros.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A variável target foi criada com base na coluna de resultados da partida, onde 2 representa uma vitória da equipe da casa, 1 uma vitória da equipe visitante e 0 um empate. O conjunto de dados foi padronizado utilizando o método StandardScaler para garantir que todas as variáveis tenham a mesma escala, melhorando o desempenho do algoritmo de Random Forest.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O modelo é então treinado com esses dados padronizados. Após o treinamento, ele foi avaliado com métricas como acurácia, acurácia balanceada, precisão, recall e F1-score para garantir que ele não apenas previsse corretamente, mas também lidasse bem com o desequilíbrio nas classes, como a dificuldade em prever empates, que são menos frequentes em relação às vitórias.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Além disso, foi desenvolvida a função predict_match_result(home_team_encoded, away_team_encoded) que, dada a codificação dos times da casa e visitante, prevê o resultado da partida. Se o jogo não estiver no conjunto de dados, a função utiliza estatísticas médias históricas das equipes para fazer a previsão. Após os dados serem ajustados e padronizados, o modelo retorna a probabilidade de vitória da casa, empate ou vitória do visitante. Por exemplo, ao chamar a função para uma partida específica, o modelo pode prever: "Probabilidade de vitória da casa: 68%, Empate: 21%, Vitória do visitante: 11%".
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Além das previsões, o modelo também identifica as principais features que mais influenciam o resultado da partida, como o número de chutes a gol, posse de bola e cartões. Esse processo de identificar a importância das variáveis é essencial para entender os fatores que têm mais impacto no resultado final e ajuda na tomada de decisões estratégicas, como quais estatísticas focar para melhorar o desempenho de um time.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O código também gera uma matriz de confusão, visualizada através de um heatmap, que mostra a contagem de previsões corretas e incorretas do modelo. A diagonal da matriz, representada em verde, indica as previsões corretas (vitória da casa, empate, vitória do visitante), enquanto o restante em vermelho indica os erros do modelo, como prever uma vitória do visitante quando o resultado real foi empate.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Em resumo, o modelo Random Forest é capaz de prever o resultado de uma partida com base em dados históricos e pre-match de ambas as equipes. A função predict_match_result retorna as probabilidades de cada possível resultado, fornecendo insights detalhados, como "A probabilidade de vitória da equipe da casa é de 68.0%, enquanto a chance de vitória do visitante é de 11.0%". Além disso, a visualização da matriz de confusão ajuda a identificar onde o modelo está acertando e errando, possibilitando ajustes futuros para melhorar sua precisão, especialmente em classes mais difíceis como empates.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Por fim, o processo de análise das features mais importantes revelou que variáveis como chutes a gol, posse de bola e cartões são as mais influentes na previsão do resultado de uma partida. Isso proporciona uma visão estratégica de quais aspectos podem ser mais decisivos para a performance de um time, permitindo melhorar o modelo e fornecer previsões mais confiáveis para futuras análises de partidas.
+
+<div align="center">
+<sub>Figura 19 - Gráfico das principais features - Tabela Matches</sub>
+<br>
+<img src="../assets/secao_4.3/features-matches.png" alt="Gráfico das princiapis features">
+<br>
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+
+
+#### 4.3.4.3 Modelo Preditivo Teams
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com relação à tabela teams, o Random Forest Regressor foi escolhido para a predição da hipótese de vitórias até o final do campeonato devido à sua eficácia em lidar com problemas de regressão que envolvem dados numéricos complexos, como a previsão de vitórias ou gols de um time. Esse modelo também foi escolhido por sua capacidade de capturar interações não lineares entre as variáveis e por ser bom na questão de não ter muito overfitting, que é comum quando temos poucos dados, que é o caso das tabelas teams, visto que elas possuem apenas 20 linhas.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O funcionamento do Random Forest Regressor baseia-se na criação de múltiplas árvores de decisão, cada uma treinada em subconjuntos aleatórios dos dados. Ao combinar as previsões dessas várias árvores, o modelo consegue reduzir o impacto de erros que poderiam ocorrer em árvores individuais, resultando em previsões mais precisas e confiáveis. Essa técnica de combinação é geralmente feita pela média das previsões de todas as árvores, o que ajuda a garantir que o modelo capture melhor a variabilidade e os padrões presentes nos dados.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para a utilização do Random Forest nessas tabelas, o treinamento do modelo com um número padrão de 100 árvores, que é mais recomendável pois gera um equilíbrio entre a precisão das previsões e o desempenho computacional. Ao fazer previsões para novas partidas, o modelo combina os resultados das árvores, oferecendo uma estimativa final, mesmo em cenários complexos como o futebol, onde as interações entre as variáveis são difíceis de prever com modelos mais simples.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sendo assim, a escolha do Random Forest Regressor se baseia em sua capacidade de lidar com dados não lineares, suas propriedades de generalização, e sua flexibilidade em cenários como a previsão de vitórias e gols, características fundamentais para este projeto.
 
 ### 4.4. Comparação de Modelos
 ```
@@ -920,60 +1166,65 @@ Remova este bloco ao final
 ```
 
 ## <a name="c6"></a>6. Referências
+[1] Data Science Process Alliance. CRISP-DM: A Standard Methodology to Ensure a Successful Data Mining Project. Disponível em: <https://www.datascience-pm.com/crisp-dm-2/>. Acesso em: 3 set. 2024.
 
-[1] Linha do Tempo 2. Disponível em: <https://museu-informatica.com.br/linhatempo.php>. Acesso em: 14 ago. 2024.
+[2] Linha do Tempo 2. Disponível em: <https://museu-informatica.com.br/linhatempo.php>. Acesso em: 14 ago. 2024.
 
-[2] IBM Completes Acquisition of Red Hat. Disponível em: <https://www.ibm.com/investor/news/ibm-completes-acquisition-of-red-hat#:~:text=On%20July%209%2C%202019%2C%20IBM>. Acesso em: 14 ago. 2024.
+[3] IBM Completes Acquisition of Red Hat. Disponível em: <https://www.ibm.com/investor/news/ibm-completes-acquisition-of-red-hat#:~:text=On%20July%209%2C%202019%2C%20IBM>. Acesso em: 14 ago. 2024.
 
-[3] LOPES, A. IBM Consulting troca gerente geral para renovar foco em projetos de inteligência artificial. Disponível em: <https://exame.com/tecnologia/ibm-consulting-troca-gerente-geral-para-renovar-foco-em-projetos-de-inteligencia-artificial/>. Acesso em: 14 ago. 2024.
+[4] LOPES, A. IBM Consulting troca gerente geral para renovar foco em projetos de inteligência artificial. Disponível em: <https://exame.com/tecnologia/ibm-consulting-troca-gerente-geral-para-renovar-foco-em-projetos-de-inteligencia-artificial/>. Acesso em: 14 ago. 2024.
 
-[4] IBM apresenta 5 tendências que vão transformar os negócios no Brasil e na América Latina - IBM Comunica. Disponível em: <https://www.ibm.com/blogs/ibm-comunica/ibm-apresenta-5-tendencias-que-vao-transformar-os-negocios-no-brasil-e-na-america-latina/>. Acesso em: 14 ago. 2024.
+[5] IBM apresenta 5 tendências que vão transformar os negócios no Brasil e na América Latina - IBM Comunica. Disponível em: <https://www.ibm.com/blogs/ibm-comunica/ibm-apresenta-5-tendencias-que-vao-transformar-os-negocios-no-brasil-e-na-america-latina/>. Acesso em: 14 ago. 2024.
 
-[5] IBM oferece a primeira certificação quântica da indústria para desenvolvedores. Disponível em: <https://www.ibm.com/blogs/ibm-comunica/certificacao-quantica/>. Acesso em: 14 ago. 2024.
+[6] IBM oferece a primeira certificação quântica da indústria para desenvolvedores. Disponível em: <https://www.ibm.com/blogs/ibm-comunica/certificacao-quantica/>. Acesso em: 14 ago. 2024.
 
-[6] CrowdStrike e Microsoft: entenda a interrupção cibernética que deu “tela azul” em vários países. Disponível em: <https://g1.globo.com/mundo/noticia/2024/07/19/crowdstrike-falcon-microsoft-apagao-mundo.ghtml>. Acesso em: 14 ago. 2024.
+[7] CrowdStrike e Microsoft: entenda a interrupção cibernética que deu “tela azul” em vários países. Disponível em: <https://g1.globo.com/mundo/noticia/2024/07/19/crowdstrike-falcon-microsoft-apagao-mundo.ghtml>. Acesso em: 14 ago. 2024.
 
-[7] Preocupação dos brasileiros com o planeta afeta consumo e 73% estão mudando para opções sustentáveis. Disponível em: <https://exame.com/esg/preocupacao-dos-brasileiros-com-o-planeta-afeta-consumo-e-73-estao-mudando-para-opcoes-sustentaveis/>. Acesso em: 14 ago. 2024.
+[8] Preocupação dos brasileiros com o planeta afeta consumo e 73% estão mudando para opções sustentáveis. Disponível em: <https://exame.com/esg/preocupacao-dos-brasileiros-com-o-planeta-afeta-consumo-e-73-estao-mudando-para-opcoes-sustentaveis/>. Acesso em: 14 ago. 2024.
 
-[8]PRIME, G. W. How Location Technology Helps Real Madrid Improve Team Performance. Disponível em: <https://www.geospatialworld.net/prime/case-study/location-and-business-intelligence/how-location-technology-helps-real-madrid-improve-team-performance-2/>. Acesso em: 15 ago. 2024.
+[9]PRIME, G. W. How Location Technology Helps Real Madrid Improve Team Performance. Disponível em: <https://www.geospatialworld.net/prime/case-study/location-and-business-intelligence/how-location-technology-helps-real-madrid-improve-team-performance-2/>. Acesso em: 15 ago. 2024.
 
-[9]THE4. Quais são as cinco forças de Porter da International Business Machines Corporation (IBM)? Disponível em: <https://dcf.fm/pt/products/ibm-porters-five-forces-analysis>. Acesso em: 16 ago. 2024.
+[10]THE4. Quais são as cinco forças de Porter da International Business Machines Corporation (IBM)? Disponível em: <https://dcf.fm/pt/products/ibm-porters-five-forces-analysis>. Acesso em: 16 ago. 2024.
 
-[10]ADRIANA DE LUCA. Pandemia impacta produção de microchips e faz preço de eletroeletrônico subir. Disponível em: <https://www.cnnbrasil.com.br/tecnologia/pandemia-impacta-producao-de-microchips-e-faz-preco-de-eletroeletronico-subir/>. Acesso em: 16 ago. 2024.
+[11]ADRIANA DE LUCA. Pandemia impacta produção de microchips e faz preço de eletroeletrônico subir. Disponível em: <https://www.cnnbrasil.com.br/tecnologia/pandemia-impacta-producao-de-microchips-e-faz-preco-de-eletroeletronico-subir/>. Acesso em: 16 ago. 2024.
 
-[11]Receita da IBM cai 5,4% no 2º trimestre; mas serviços de nuvem crescem 30%. Disponível em: https://www.cnnbrasil.com.br/tecnologia/receita-da-ibm-cai-5-4-no-2-trimestre-mas-servicos-de-nuvem-crescem-30/. Acesso em: 15 ago. 2024.
+[12]Receita da IBM cai 5,4% no 2º trimestre; mas serviços de nuvem crescem 30%. Disponível em: https://www.cnnbrasil.com.br/tecnologia/receita-da-ibm-cai-5-4-no-2-trimestre-mas-servicos-de-nuvem-crescem-30/. Acesso em: 15 ago. 2024.
 
-[12]DatacenterDynamics. Receita da Microsoft Cloud supera 31.8 bilhões de dólares no trimestre. Disponível em: https://www.datacenterdynamics.com/br/not%C3%ADcias/receita-da-microsoft-cloud-supera-318-bilhoes-de-dolares-no-trimestre/. Acesso em: 15 ago. 2024.
+[13]DatacenterDynamics. Receita da Microsoft Cloud supera 31.8 bilhões de dólares no trimestre. Disponível em: https://www.datacenterdynamics.com/br/not%C3%ADcias/receita-da-microsoft-cloud-supera-318-bilhoes-de-dolares-no-trimestre/. Acesso em: 15 ago. 2024.
 
-[13] DatacenterDynamics. Receita da Microsoft Cloud supera 31.8 bilhões de dólares no trimestre. Disponível em: https://www.datacenterdynamics.com/br/not%C3%ADcias/receita-da-microsoft-cloud-supera-318-bilhoes-de-dolares-no-trimestre/. Acesso em: 15 ago. 2024.
+[14] DatacenterDynamics. Receita da Microsoft Cloud supera 31.8 bilhões de dólares no trimestre. Disponível em: https://www.datacenterdynamics.com/br/not%C3%ADcias/receita-da-microsoft-cloud-supera-318-bilhoes-de-dolares-no-trimestre/. Acesso em: 15 ago. 2024.
 
-[14] NOGUEIRA, P. VAR estreou no Brasil há 6 anos: veja em qual jogo foi e a 1a polêmica. Disponível em: <https://gizmodo.uol.com.br/var-estreou-no-brasil-ha-6-anos-veja-em-qual-jogo-foi-e-a-1a-polemica/>. Acesso em: 14 ago. 2024.
+[15] NOGUEIRA, P. VAR estreou no Brasil há 6 anos: veja em qual jogo foi e a 1a polêmica. Disponível em: <https://gizmodo.uol.com.br/var-estreou-no-brasil-ha-6-anos-veja-em-qual-jogo-foi-e-a-1a-polemica/>. Acesso em: 14 ago. 2024.
 
-[15] AKHTAR, O. et al. World’s Most Admired Companies: IBM ranks No. 6. Disponível em: <https://money.cnn.com/magazines/fortune/most-admired/2013/snapshots/225.html>. Acesso em: 16 ago. 2024.
+[16] AKHTAR, O. et al. World’s Most Admired Companies: IBM ranks No. 6. Disponível em: <https://money.cnn.com/magazines/fortune/most-admired/2013/snapshots/225.html>. Acesso em: 16 ago. 2024.
 
-[16] IBM. Watson, Jeopardy! champion | IBM. Disponível em: <https://www.ibm.com/history/watson-jeopardy>. Acesso em: 16 ago. 2024.
+[17] IBM. Watson, Jeopardy! champion | IBM. Disponível em: <https://www.ibm.com/history/watson-jeopardy>. Acesso em: 16 ago. 2024.
 
-[17] IBM lidera o ranking de patentes dos EUA pelo 28o ano consecutivo, com inovações em Inteligência Artificial, Nuvem Híbrida, Computação Quântica e Cibersegurança. Disponível em: <https://www.ibm.com/blogs/ibm-comunica/ibm-lidera-ranking-de-patentes-dos-eua/>. Acesso em: 16 ago. 2024.
+[18] IBM lidera o ranking de patentes dos EUA pelo 28o ano consecutivo, com inovações em Inteligência Artificial, Nuvem Híbrida, Computação Quântica e Cibersegurança. Disponível em: <https://www.ibm.com/blogs/ibm-comunica/ibm-lidera-ranking-de-patentes-dos-eua/>. Acesso em: 16 ago. 2024.
 
-[18] DA. IBM conclui a compra da Red Hat por US$ 34 bilhões. Disponível em: <https://g1.globo.com/economia/tecnologia/noticia/2019/07/09/ibm-conclui-a-compra-da-red-hat-por-us-34-bilhoes.ghtml>. Acesso em: 16 ago. 2024.
+[19] DA. IBM conclui a compra da Red Hat por US$ 34 bilhões. Disponível em: <https://g1.globo.com/economia/tecnologia/noticia/2019/07/09/ibm-conclui-a-compra-da-red-hat-por-us-34-bilhoes.ghtml>. Acesso em: 16 ago. 2024.
 
-[19] IBM. International scope of IBM | IBM. Disponível em: <https://www.ibm.com/history/international-scope>.
+[20] IBM. International scope of IBM | IBM. Disponível em: <https://www.ibm.com/history/international-scope>.
 
-[20] How IBM Makes Most Of Its Money Might Surprise You, and Excite You. Disponível em: <https://finance.yahoo.com/news/ibm-makes-most-money-might-131500463.html>. Acesso em: 16 ago. 2024.
+[21] How IBM Makes Most Of Its Money Might Surprise You, and Excite You. Disponível em: <https://finance.yahoo.com/news/ibm-makes-most-money-might-131500463.html>. Acesso em: 16 ago. 2024.
 
-[21] Leading a Digital Transformation: The Challenges and the Promise. Disponível em: <https://www.ibm.com/blogs/ibm-canada/2021/02/leading-a-digital-transformation-the-challenges-and-the-promise/>. Acesso em: 16 ago. 2024.
+[22] Leading a Digital Transformation: The Challenges and the Promise. Disponível em: <https://www.ibm.com/blogs/ibm-canada/2021/02/leading-a-digital-transformation-the-challenges-and-the-promise/>. Acesso em: 16 ago. 2024.
 
-[22] FINN, T. Digital transformation examples. Disponível em: <https://ibm.com/blog/digital-transformation-examples/>. Acesso em: 16 abr. 2024. 
+[23] FINN, T. Digital transformation examples. Disponível em: <https://ibm.com/blog/digital-transformation-examples/>. Acesso em: 16 abr. 2024. 
 
-[23] Soluções de sustentabilidade empresarial | IBM. Disponível em: <https://ibm.com/br-pt/sustainability>. Acesso em: 16 ago. 2024.
+[24] Soluções de sustentabilidade empresarial | IBM. Disponível em: <https://ibm.com/br-pt/sustainability>. Acesso em: 16 ago. 2024.
 
-[24] CHM. A Brief History of IBM’s Quantum Computers. Disponível em: <https://livebookai.com/post/7q9epv6bm3vd4zma>. Acesso em: 16 ago. 2024.
+[25] CHM. A Brief History of IBM’s Quantum Computers. Disponível em: <https://livebookai.com/post/7q9epv6bm3vd4zma>. Acesso em: 16 ago. 2024.
 
-[25] NOGUEIRA, P. VAR estreou no Brasil há 6 anos: veja em qual jogo foi e a 1a polêmica. Disponível em: https://gizmodo.uol.com.br/var-estreou-no-brasil-ha-6-anos-veja-em-qual-jogo-foi-e-a-1a-polemica/. Acesso em: 14 ago. 2024.
+[26] NOGUEIRA, P. VAR estreou no Brasil há 6 anos: veja em qual jogo foi e a 1a polêmica. Disponível em: https://gizmodo.uol.com.br/var-estreou-no-brasil-ha-6-anos-veja-em-qual-jogo-foi-e-a-1a-polemica/. Acesso em: 14 ago. 2024.
 
-[26] Lei Geral de Proteção de Dados Pessoais (LGPD), LEI Nº 13.709, DE 14 DE AGOSTO DE 2018. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm>. Acesso em: 15 ago. 2024.
+[27] Lei Geral de Proteção de Dados Pessoais (LGPD), LEI Nº 13.709, DE 14 DE AGOSTO DE 2018. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm>. Acesso em: 15 ago. 2024.
 
-[27] LGPD: 13 conceitos básicos para começar a entender. Disponível em: <https://institutolegado.org/blog/lgpd-13-conceitos-basicos-para-comecar-a-entender/?gad_source=1&gclid=Cj0KCQjwq_G1BhCSARIsACc7NxqYlWyJx62AVPXQGt7EtpAkqxGrWZiQGooHsws1PukPo-k3KdeiE1oaAuflEALw_wcB>. Acesso em: 15 ago. 2024.
+[28] LGPD: 13 conceitos básicos para começar a entender. Disponível em: <https://institutolegado.org/blog/lgpd-13-conceitos-basicos-para-comecar-a-entender/?gad_source=1&gclid=Cj0KCQjwq_G1BhCSARIsACc7NxqYlWyJx62AVPXQGt7EtpAkqxGrWZiQGooHsws1PukPo-k3KdeiE1oaAuflEALw_wcB>. Acesso em: 15 ago. 2024.
+
+[29] TECNICO. Aprendizado Supervisionado vs. Aprendizado Não-Supervisionado em machine learning. Lean Saúde. Disponível em: <https://www.leansaude.com.br/aprendizado-supervisionado-vs-aprendizado-nao-supervisionado-em-machine-learning/>. Acesso em: 07 set. 2024.
+
+[30] K, Komesu D. “Divisão de Dados Em Treino, Validação E Teste Para Machine Learning.” Dkko.me, Daniel Komesu, 15 Feb. 2022, dkko.me/posts/treino-teste-validacao/. Accessed 13 Sept. 2024.
 
 ## <a name="attachments"></a>Anexos
 
