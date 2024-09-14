@@ -907,7 +907,7 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Em seguida, detalharemos a **modelagem**, abordando a escolha e a construção das features que melhor ajudam na predição das informações que queremos obter e nas hipóteses que formulamos, também abordadas na seção 4.2. Cada feature será discutida em termos de sua relevância e impacto potencial no desempenho do modelo.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Além disso, apresentaremos as **métricas** utilizadas para avaliar o modelo, escolhidas para refletir diferentes aspectos de sua performance, como acurácia, precisão e capacidade de generalização. E, por fim, falaremos do **primeiro modelo candidato**, explicaremos por que escolhemos ele, suas métricas e comparações com outros modelos.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Além disso, apresentaremos as **métricas** utilizadas para avaliar o modelo, escolhidas para refletir diferentes aspectos de sua performance, como acurácia, precisão e capacidade de generalização. Por fim, falaremos do **primeiro modelo candidato**, explicaremos por que escolhemos ele, suas métricas e comparações com outros modelos.
 
 #### 4.3.1 Organização dos dados
 &nbsp;&nbsp;&nbsp;&nbsp;A divisão de datasets em treino e teste é um procedimento utilizado no aprendizado supervisionado, que divide o conjunto de dados (dataset) em dois grupos distintos para permitir a medição da performance de algoritmos de previsão e classificação.
@@ -976,7 +976,7 @@ Na tabela `players`, queremos prever a probabilidade de um jogador marcar um gol
 
 ##### 4.3.2.3 Tabela Teams 1
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Na tabela `teams1`, queremos identificar as features mais importantes para o desempenho das equipes:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Assim como na tabela  `players`, na `teams1`, queremos identificar as features mais importantes para prever o resultado das partidas, comparando com a tabela `matches`.
 
 - **average_possession** (Posse de Bola Média: 0.052714):  
   Mede a porcentagem média de posse de bola da equipe. Uma posse elevada indica controle do jogo.
@@ -993,11 +993,11 @@ Na tabela `players`, queremos prever a probabilidade de um jogador marcar um gol
 - **average_possession_home** (Posse de Bola Média em Casa: 0.039723):  
   Similar à primeira feature, mas focada em jogos em casa.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas features explicam o desempenho das equipes, especialmente em partidas jogadas em casa.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas features explicam o desempenho das equipes, especialmente em partidas, complementando as classes citadas na tabela `matches`.
 
 ##### 4.3.2.4 Tabela Teams 2
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Na tabela `teams2`, as principais features selecionadas foram:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Na tabela `teams2`, foram selecionadas as principais variáveis para prever o número de minutos necessários para fazer um gol. Abaixo estão essas variáveis.
 
 - **minutes_per_goal_scored_home** (Minutos por Gol Marcado em Casa: 0.116667):  
   Representa o tempo médio que a equipe precisa para marcar um gol jogando em casa.
@@ -1017,7 +1017,7 @@ Na tabela `players`, queremos prever a probabilidade de um jogador marcar um gol
 - **clean_sheets_2h_overall** (Jogos sem Sofrer Gols no 2º Tempo: 0.050000):  
   Mede o número de vezes que a equipe evitou sofrer gols no segundo tempo.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas features destacam o desempenho ofensivo e defensivo das equipes, especialmente em jogos fora e em casa.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas features destacam o desempenho ofensivo e defensivo das equipes, fundamenteis para prever o número de minutos necessários para marcar um gol.
 
 
 #### 4.3.3 Métricas relacionadas ao modelo
@@ -1036,19 +1036,19 @@ Na tabela `players`, queremos prever a probabilidade de um jogador marcar um gol
 <sup>Fonte: Lean Saúde (2019)<a href="#6-referências">[29]</a></sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No caso das redes neurais, optamos por não utilizá-las como modelo de aprendizado devido a algumas limitações. Redes neurais precisam de uma grande quantidade de dados para serem treinadas de forma eficaz, pois só assim conseguem capturar padrões complexos e fazer previsões que realmente se aplicam a novos dados. No nosso caso, o parceiro forneceu uma quantidade bastante limitada de dados, com apenas 20 linhas em cada uma das 5 tabelas. Isso está bem abaixo do ideal, que seria ter pelo menos algumas milhares de linhas para que o modelo pudesse funcionar bem e entregar resultados mais precisos.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No caso das redes neurais, optamos por não utilizá-las como modelo de aprendizado devido a algumas limitações. Redes neurais precisam de uma grande quantidade de dados para serem treinadas de forma eficaz, pois só assim conseguem capturar padrões complexos e fazer previsões que realmente se aplicam a novos dados. No nosso caso, temos uma quantidade limitada de dados, com alguns dados nulos e com poucos jogos durante a temporada. Isso acaba sendo longe do ideal, ou seja, precisaríamos de mais linhas para que o modelo pudesse funcionar bem e entregar resultados mais precisos.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Além disso, existe um alto risco de overfitting. Overfitting ocorre quando o modelo se ajusta muito bem aos dados de treinamento, a ponto de "memorizar" os exemplos em vez de aprender padrões que possam ser aplicados a novos dados. Isso poderia acontecer porque temos poucos dados, pois o modelo não iria possuir exemplos suficientes para capturar variedades de padrões que existem em partidas de futebol.  Assim levando a um desempenho ruim quando o modelo é testado com dados que ele nunca viu antes.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Além disso, existe um alto risco de overfitting, ocorrendo quando o modelo se ajusta muito bem aos dados de treinamento, a ponto de "memorizar" os exemplos em vez de aprender padrões que possam ser aplicados a novos dados. Assim, o modelo não possui informações suficientes para capturar as variedades de padrões que existem em partidas de futebol. Dessa forma, levando a um desempenho ruim quando o modelo é testado com dados diferentes das tabela.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O segundo modelo que decidimos não usar foi o k-Nearest Neighbors (k-NN), pois ele é mais utilizado para classificação ou regressão. Em vez de fornecer uma previsão específica para novos dados, o k-NN apenas compara os dados de entrada com exemplos existentes, classificando-os conforme os vizinhos mais próximos. Com isso achamos melhor não utilizar já que nosso objetivo com os modelos é ter uma previsão das partidas.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O segundo modelo excluído foi o k-Nearest Neighbors (k-NN), pois ele é mais utilizado para classificação ou regressão. Em vez de fornecer uma previsão específica para novos dados, o k-NN apenas compara os dados de entrada com exemplos existentes, classificando-os conforme os vizinhos mais próximos. Com isso, sua utilização prejudicaria nosso modelo, já que, nosso objetivo é ter uma previsão das partidas e não realizar uma classificação.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O terceiro modelo foi a Regressão Logística, que é muito comum em problemas de classificação binária. Embora a regressão logística seja uma boa escolha para prever probabilidades, ela não se adequa bem ao nosso projeto, que precisa lidar com múltiplas classes e variáveis complexas. Além disso, o nosso problema envolve mais do que apenas uma classificação simples entre dois resultados (por exemplo, vitória ou derrota), já que estamos interessados em prever também o placar exato e outros eventos, como o autor do primeiro gol. Esse grau de complexidade não é bem capturado por um modelo de regressão logística, que pode ser limitado em sua capacidade de capturar interações mais sutis entre as variáveis.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O terceiro modelo excluído foi a Regressão Logística, que é muito comum em problemas de classificação binária. Embora a regressão logística seja uma boa escolha para prever probabilidades, ela não se adequa bem ao nosso projeto, pois precisamos lidar com múltiplas classes e variáveis complexas. Além disso, o problema envolve mais do que apenas uma classificação simples entre dois resultados (vitória ou derrota), já que estamos interessados em prever também o placar e outros eventos, como o autor do primeiro gol. Esse grau de complexidade não é bem capturado por um modelo de regressão logística, que pode ser limitado em sua capacidade de capturar interações mais sutis entre as variáveis.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Por fim, a Regressão Linear, que é geralmente utilizada para prever valores contínuos. No entanto, o problema que estamos abordando não envolve diretamente a previsão de valores numéricos contínuos, mas sim a classificação de eventos e probabilidades (como o vencedor de uma partida ou o momento mais provável de um gol). Embora possamos adaptar a regressão linear para alguns aspectos específicos (como prever o número total de gols em uma partida), ela não é a melhor escolha para capturar a natureza categórica e probabilística das previsões que queremos fazer. Além disso, a regressão linear pode ser muito sensível a outliers e, com o nosso conjunto de dados limitado e não completamente balanceado, isso poderia resultar em previsões distorcidas.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Por fim, a Regressão Linear, geralmente utilizada para prever valores contínuos, também foi retirada, pois o problema abordado não envolve diretamente a previsão de valores numéricos contínuos, mas sim a classificação de eventos e cálculo de probabilidades (vencedor de uma partida ou o momento mais provável de um gol). Embora possamos adaptar a regressão linear para alguns aspectos específicos (número total de gols em uma partida), ela não é a melhor escolha para capturar a natureza categórica e probabilística das previsões buscadas pela equipe. Além disso, a regressão linear pode ser muito sensível a outliers, com o nosso conjunto de dados limitado e não completamente balanceado, poderia acabar resultando em previsões distorcidas.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Após descartarmos os modelos mencionados devido às suas limitações, procuramos um modelo para trabalhar com dados limitados e flexível o suficiente para lidar com diferentes tipos de variáveis. Nesse contexto, a Random Forest foi escolhida por resolver problemas de classificação complexos e por ser uma técnica que, ao combinar várias árvores de decisão, é capaz de melhorar a precisão das previsões, além de reduzir o risco de overfitting. Cada árvore de decisão da Random Forest é treinada em um subconjunto aleatório dos dados, e a previsão final é baseada na média ou na maioria das previsões individuais dessas árvores. Isso significa que, mesmo se uma ou outra árvore fizer uma previsão incorreta, a combinação de múltiplas árvores pode fornecer um resultado confiável.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Após descartarmos os modelos mencionados devido às suas limitações, procuramos um modelo com dados limitados e flexíveis o suficiente para lidar com diferentes tipos de variáveis. Nesse contexto, o Random Forest foi escolhido para resolver problemas de classificação complexos e por ser uma técnica que, ao combinar várias árvores de decisão, é capaz de melhorar a precisão das previsões, além de reduzir o risco de overfitting. Dessa forma, cada árvore de decisão da Random Forest é treinado em um subconjunto aleatório dos dados, e a previsão final é baseada na média ou na maioria das previsões individuais dessas árvores. Isso significa que, mesmo se uma ou outra árvore fizer uma previsão incorreta, a combinação de múltiplas árvores pode fornecer um resultado confiável.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Vale destacar que a Random Forest é extremamente flexível em lidar com diferentes tipos de variáveis. Nosso conjunto de dados inclui informações distintas, como características de jogadores (nome, time, posição), resultados de partidas (data, times, placar), e estatísticas do jogo (posse de bola, chutes a gol, faltas, escanteios). A Random Forest consegue facilmente lidar com essa combinação de variáveis categóricas e numéricas, independentemente do tipo de dado envolvido.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Portanto, vale destacar que a Random Forest é flexível em lidar com diferentes tipos de variáveis. O conjunto de dados inclui informações distintas, como características de jogadores (nome, time, posição), resultados de partidas (data, times, placar), e estatísticas do jogo (posse de bola, chutes a gol, faltas, escanteios). O Random Forest consegue facilmente lidar com essa combinação de variáveis categóricas e numéricas, independentemente do tipo de dado envolvido.
 
 ### 4.4. Comparação de Modelos
 ```
