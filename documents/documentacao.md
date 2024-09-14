@@ -889,7 +889,7 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para realizar essa análise, foi gerado um gráfico que ilustra visualmente as probabilidades de vitória entre os dois times, com base na hipótese. A probabilidade de 65% foi atribuída ao Flamengo, enquanto 35% foi atribuída ao Palmeiras. Esses valores foram sugeridos apenas para testar a hipótese e não resultam de um modelo preditivo.
 
 <div align="center">
-<sub>Figura 18 - Gráfico de Probabilidade de Vitória - Flamengo x Palmeiras</sub>
+<sub>Figura 17 - Gráfico de Probabilidade de Vitória - Flamengo x Palmeiras</sub>
 <br>
 <img src="../assets/graficos/grafico_hipotese_matche.png" alt="Probabilidade de vitória Flamengo x Palmeiras">
 <br>
@@ -1049,6 +1049,48 @@ Na tabela `players`, queremos prever a probabilidade de um jogador marcar um gol
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Após descartarmos os modelos mencionados devido às suas limitações, procuramos um modelo para trabalhar com dados limitados e flexível o suficiente para lidar com diferentes tipos de variáveis. Nesse contexto, a Random Forest foi escolhida por resolver problemas de classificação complexos e por ser uma técnica que, ao combinar várias árvores de decisão, é capaz de melhorar a precisão das previsões, além de reduzir o risco de overfitting. Cada árvore de decisão da Random Forest é treinada em um subconjunto aleatório dos dados, e a previsão final é baseada na média ou na maioria das previsões individuais dessas árvores. Isso significa que, mesmo se uma ou outra árvore fizer uma previsão incorreta, a combinação de múltiplas árvores pode fornecer um resultado confiável.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Vale destacar que a Random Forest é extremamente flexível em lidar com diferentes tipos de variáveis. Nosso conjunto de dados inclui informações distintas, como características de jogadores (nome, time, posição), resultados de partidas (data, times, placar), e estatísticas do jogo (posse de bola, chutes a gol, faltas, escanteios). A Random Forest consegue facilmente lidar com essa combinação de variáveis categóricas e numéricas, independentemente do tipo de dado envolvido.
+
+#### 4.3.4.1 Modelo Preditivo Players
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Utilizando a tabela players, o modelo Random Forest é treinado para prever a probabilidade de um jogador marcar um gol. Para isso, criamos uma variável target com base na coluna goals_overall, transformando-a em um valor binário (1 para pelo menos um gol, 0 caso contrário). As features são padronizadas usando StandardScaler para garantir que todas estejam na mesma escala, o que é importante para o modelo interpretar corretamente as variáveis de entrada. O Random Forest é configurado com um número fixo de árvores e um parâmetro random_state definido para assegurar reprodutibilidade dos resultados, e é treinado usando os dados padronizados de treino.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O código também inclui a função predict_player_goal(player_id), que utiliza o modelo treinado para prever a probabilidade de um jogador específico marcar um gol. A função ajusta os dados do jogador, padroniza-os e usa o modelo para calcular a probabilidade. Por exemplo, ao fornecer o ID de um jogador, a função pode retornar uma probabilidade como "A probabilidade do jogador com ID 105 marcar um gol é de 45.67%". Isso permite análises detalhadas de desempenho individual e pode ser usado para as previsões dos jogos.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Em termos de resultados, o modelo é avaliado com métricas como acurácia, precisão, recall e F1-score, que fornecem uma visão abrangente do desempenho. A acurácia mede a proporção de previsões corretas em geral, enquanto a precisão e o recall avaliam o desempenho específico em prever corretamente jogadores que marcaram gols versus os que não marcaram. O F1-score combina precisão e recall em uma única métrica, mostrando o equilíbrio entre eles. Além disso, uma matriz de confusão é gerada e visualizada através de um heatmap, destacando onde o modelo acerta e onde erra, para as classes "Positivo" (jogadores que marcaram) e "Negativo" (jogadores que não marcaram).
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O modelo Random Forest demonstrou bons resultados em termos de previsões precisas, identificando corretamente a maioria dos casos positivos e negativos. A matriz de confusão revelou que, embora o modelo seja eficaz, ainda há algumas previsões incorretas que podem ser ajustadas com futuras melhorias no pré-processamento dos dados ou na otimização dos parâmetros do modelo. No geral, a Random Forest foi uma escolha robusta para o problema, fornecendo previsões confiáveis mesmo com um conjunto de dados limitado e variado, e provando ser uma valiosa  análise de desempenho em contextos esportivos.
+
+
+
+#### 4.3.4.2 Modelo Preditivo Matches
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para este modelo preditivo, utilizamos um Random Forest com o objetivo de prever o resultado de uma partida de futebol, fornecendo as probabilidades de vitória da equipe da casa, empate ou vitória da equipe visitante. A partir da tabela contendo as estatísticas das partidas, preparamos o conjunto de dados selecionando features que capturam o desempenho pré-jogo e durante o jogo das equipes, como a posse de bola, chutes a gol, cartões, entre outros.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A variável target foi criada com base na coluna de resultados da partida, onde 2 representa uma vitória da equipe da casa, 1 uma vitória da equipe visitante e 0 um empate. O conjunto de dados foi padronizado utilizando o método StandardScaler para garantir que todas as variáveis tenham a mesma escala, melhorando o desempenho do algoritmo de Random Forest.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O modelo é então treinado com esses dados padronizados. Após o treinamento, ele foi avaliado com métricas como acurácia, acurácia balanceada, precisão, recall e F1-score para garantir que ele não apenas previsse corretamente, mas também lidasse bem com o desequilíbrio nas classes, como a dificuldade em prever empates, que são menos frequentes em relação às vitórias.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Além disso, foi desenvolvida a função predict_match_result(home_team_encoded, away_team_encoded) que, dada a codificação dos times da casa e visitante, prevê o resultado da partida. Se o jogo não estiver no conjunto de dados, a função utiliza estatísticas médias históricas das equipes para fazer a previsão. Após os dados serem ajustados e padronizados, o modelo retorna a probabilidade de vitória da casa, empate ou vitória do visitante. Por exemplo, ao chamar a função para uma partida específica, o modelo pode prever: "Probabilidade de vitória da casa: 68%, Empate: 21%, Vitória do visitante: 11%".
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Além das previsões, o modelo também identifica as principais features que mais influenciam o resultado da partida, como o número de chutes a gol, posse de bola e cartões. Esse processo de identificar a importância das variáveis é essencial para entender os fatores que têm mais impacto no resultado final e ajuda na tomada de decisões estratégicas, como quais estatísticas focar para melhorar o desempenho de um time.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O código também gera uma matriz de confusão, visualizada através de um heatmap, que mostra a contagem de previsões corretas e incorretas do modelo. A diagonal da matriz, representada em verde, indica as previsões corretas (vitória da casa, empate, vitória do visitante), enquanto o restante em vermelho indica os erros do modelo, como prever uma vitória do visitante quando o resultado real foi empate.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Em resumo, o modelo Random Forest é capaz de prever o resultado de uma partida com base em dados históricos e pre-match de ambas as equipes. A função predict_match_result retorna as probabilidades de cada possível resultado, fornecendo insights detalhados, como "A probabilidade de vitória da equipe da casa é de 68.0%, enquanto a chance de vitória do visitante é de 11.0%". Além disso, a visualização da matriz de confusão ajuda a identificar onde o modelo está acertando e errando, possibilitando ajustes futuros para melhorar sua precisão, especialmente em classes mais difíceis como empates.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Por fim, o processo de análise das features mais importantes revelou que variáveis como chutes a gol, posse de bola e cartões são as mais influentes na previsão do resultado de uma partida. Isso proporciona uma visão estratégica de quais aspectos podem ser mais decisivos para a performance de um time, permitindo melhorar o modelo e fornecer previsões mais confiáveis para futuras análises de partidas.
+
+<div align="center">
+<sub>Figura 19 - Gráfico das principais features - Tabela Matches</sub>
+<br>
+<img src="../assets/secao_4.3/features-matches.png" alt="Gráfico das princiapis features">
+<br>
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+
+
+#### 4.3.4.3 Modelo Preditivo Teams
 
 ### 4.4. Comparação de Modelos
 ```
