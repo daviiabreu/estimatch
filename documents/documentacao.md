@@ -1013,6 +1013,31 @@ Na tabela `players`, queremos prever a probabilidade de um jogador marcar um gol
 
 #### 4.3.3 Métricas relacionadas ao modelo
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Durante o desenvolvimento de um modelo preditivo é fundamental que sejam realizadas as métricas, isto é, a análise de desempenho do modelo, elas ajudam a identificar se o modelo está executando eficientemente ou se precisa ser ajustado. As métricas acompanham todos os passos em um modelo, tanto na tomada de decisão referente a escolha de algoritimo e seus parâmetros, quanto a identificação do problema, como na detecção de overfitting e a escolha adequada de cada métrica.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Tendo esses conceitos em vista, para um melhor entendimento da aplicação das métricas em um cenário do projeto, iremos usar como exemplo apenas o modelo preditivo feito usando a tabela matches (partidas), que se resume em todas as partidas jogadas durante o período de abril a dezembro na série A do Brasileirão. 
+Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquina desempenhou, isto é, comparar os dados previstos com o conjunto de dados de testes. Nessa perspectiva, usamos 5 ferramentas principais para fazer essa análise, elas são:
+
+ - Matriz de confusão: A matriz de confusão, é uma ferramenta amplamente utilizada em modelos de classificação para examinar se as previsões estão condizentes com os dados reais. Nesse gráfico, as linhas da matriz representam os dados previstos e as colunas os dados reais, tendo uma análise superficial, é possível encontrar 4 tipos de informações principais:
+
+   - Verdadeiros Positivos - Representam os dados que foram previstos como positivos e realmente são positivos
+   - Verdadeiros Negativos -  Representam os dados que foram previstos como negativos e realmente são negativos
+   - Falsos Positivos -  Representam os dados que foram previstos como positivos, mas que na realidade são negativos
+   - Falsos Negativos  - Representam os dados que foram previstos como negativos, mas na realidade são positivos
+
+    Nessa concepção, a matriz de confusão se mostra como uma das métricas mais fundamentais quando se trata de verificar o desempenho das predições, ela é a base de todas as outras métricas
+
+ - Acurácia e Acurácia Balanceada: A acurácia é a métrica que mede a partir de uma fórmula matemática, o quão bem as predições corretas desempenharam comparado ao número total de tentativas. Já a acurácia balanceada, possui o mesmo intuito, porém é aplicada quando enfrentamos classes (features) desbalanceadas. Nesse sentido, a acurácia balanceada cálcula a média da sensibilidade (recall) e da especificidade.
+
+ - Precisão: Comumente adotada, a precisão mede a atuação de uma máquina a partir das predições positivas do modelo. Em vista disso, sua medição é feita pelos verdadeiros positivos, divididos pela soma do mesmo com os falsos positivos. Em casos onde o foco é diminuir os falsos positivos, a precisão toma a dianteira como a melhor métrica.
+
+ - Recall: Analisando o desempenho pelos dados reais, o recall (revocação ou sensibilidade) é uma relação matemática que é determinada pelas variáveis verdadeiro positivo e falso negativo. Sua aplicação geralmente é usada quando devemos minimizar os falsos negativos, como em casos de detecção de doenças. Porém, em nosso projeto não possui uma notabilidade tão grande, apesar de ainda ser importante.
+
+ - F1-Score: Ao combinar o recall e a precisão, e fazendo sua média harmônica, obtemos uma métrica que se aplica quando é importante não apenas acertar o maior número de classificações corretas (precisão), mas também minimizar os falsos negativos (revocação), o F1-Score fornece uma visão clara do desempenho. No projeto, o F1- Score desempenha um papel de extrema importância, pois além de trabalharmos constantemente com dados desbalanceados, sua fórmula combina os conceitos do recall e precisão, focando no número de classificações corretas e em minimizar os falsos negativos.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Conclui-se que a avaliação de um modelo preditivo depende fortemente do uso adequado de métricas, as quais permitem verificar e ajustar o desempenho do modelo em diferentes etapas de seu desenvolvimento. No exemplo utilizado com a tabela de partidas da Série A do Brasileirão, foram aplicadas ferramentas como a matriz de confusão, acurácia, precisão, recall e F1-Score, sendo cada uma delas fundamental para medir o sucesso das predições. A matriz de confusão destaca-se por fornecer uma visão ampla do desempenho do modelo, enquanto métricas como acurácia balanceada, precisão e recall auxiliam na detecção de possíveis desajustes, especialmente em cenários com classes desbalanceadas. O F1-Score, por sua vez, revelou-se crucial no contexto do projeto, proporcionando uma visão equilibrada entre a precisão e a sensibilidade das predições. Dessa forma, o uso dessas métricas possibilita não apenas a mensuração do desempenho preditivo, mas também a orientação para ajustes necessários, visando à otimização do modelo desenvolvido.
+
+
 #### 4.3.4 Apresentar o primeiro modelo
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ao pensar nos modelos de aprendizado que iríamos usar no projeto, consideramos usar o aprendizado supervisionado quanto o não supervisionado. Inicialmente, avaliamos o aprendizado não supervisionado, mas percebemos que ele não seria ideal para fazer previsões de jogos de futebol. Esse tipo de aprendizado é mais útil para descobrir padrões ocultos ou agrupar dados que não têm rótulos, enquanto o que precisamos é fazer previsões claras baseadas em dados rotulados.
