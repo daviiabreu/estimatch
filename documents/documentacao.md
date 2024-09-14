@@ -910,6 +910,15 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Além disso, apresentaremos as **métricas** utilizadas para avaliar o modelo, escolhidas para refletir diferentes aspectos de sua performance, como acurácia, precisão e capacidade de generalização. E, por fim, falaremos do **primeiro modelo candidato**, explicaremos por que escolhemos ele, suas métricas e comparações com outros modelos.
 
 #### 4.3.1 Organização dos dados
+&nbsp;&nbsp;&nbsp;&nbsp;A divisão de datasets em treino e teste é um procedimento utilizado no aprendizado supervisionado, que divide o conjunto de dados (dataset) em dois grupos distintos para permitir a medição da performance de algoritmos de previsão e classificação.
+
+- **Treino:** Esse conjunto de dados é usado para o treino. Por exemplo, numa regressão os parâmetros são ajustados para minimizar o erro neste dataset.
+- **Teste:** Esse dataset é utilizado para uma avaliação final do modelo. Ou seja, os dados separados para teste não são utilizados usado durante o treinamento do modelo.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Além desses dois grupos, ainda há o de **validação**, usado para a avaliação não-viesada da performance do modelo durante o ajuste de hiperparâmetros [30]. Esse grupo será implementado no momento em que será realizada a comparação entre modelos.
+
+&nbsp;&nbsp;&nbsp;&nbsp;No geral, as hipóteses testadas nos notebooks mantiveram um padrão de 60% de dados de treinamento e 40% de dados de teste. Para casos em que era possível validar a predição feita nos modelos, as porcentagens foram testadas manualmente com o intuito de chegar a uma proporção que melhor generalizasse todas as instâncias dos dados.
+
 
 #### 4.3.2 Modelagem para o problema (Seleção das features importantes)
 
@@ -1141,6 +1150,8 @@ Remova este bloco ao final
 [28] LGPD: 13 conceitos básicos para começar a entender. Disponível em: <https://institutolegado.org/blog/lgpd-13-conceitos-basicos-para-comecar-a-entender/?gad_source=1&gclid=Cj0KCQjwq_G1BhCSARIsACc7NxqYlWyJx62AVPXQGt7EtpAkqxGrWZiQGooHsws1PukPo-k3KdeiE1oaAuflEALw_wcB>. Acesso em: 15 ago. 2024.
 
 [29] TECNICO. Aprendizado Supervisionado vs. Aprendizado Não-Supervisionado em machine learning. Lean Saúde. Disponível em: <https://www.leansaude.com.br/aprendizado-supervisionado-vs-aprendizado-nao-supervisionado-em-machine-learning/>. Acesso em: 07 set. 2024.
+
+[30] K, Komesu D. “Divisão de Dados Em Treino, Validação E Teste Para Machine Learning.” Dkko.me, Daniel Komesu, 15 Feb. 2022, dkko.me/posts/treino-teste-validacao/. Accessed 13 Sept. 2024.
 
 ## <a name="attachments"></a>Anexos
 
