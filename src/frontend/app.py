@@ -53,15 +53,31 @@ def categorize_win_probability(prob):
     else:
         return "Grandes chances de ganhar"
 
-# Função para realizar a previsão
-def predict_match_result_with_averages(home_team_encoded, away_team_encoded):
+def predict_match_result_with_averages(home_team, away_team):
     global imputer, scaler, rf
-    
+
+    # Verificando se o input foi um ID ou nome e buscando o código correspondente
+    if isinstance(home_team, str):
+        home_team_encoded = df[df['home_team_name'] == home_team]['home_team_encoded'].values[0]
+        home_team_name = home_team
+    else:
+        home_team_encoded = home_team
+        home_team_name = df[df['home_team_encoded'] == home_team_encoded]['home_team_name'].values[0]
+
+    if isinstance(away_team, str):
+        away_team_encoded = df[df['away_team_name'] == away_team]['away_team_encoded'].values[0]
+        away_team_name = away_team
+    else:
+        away_team_encoded = away_team
+        away_team_name = df[df['away_team_encoded'] == away_team_encoded]['away_team_name'].values[0]
+
+    # Continuando com a lógica de previsão
     match_data = df[(df['home_team_encoded'] == home_team_encoded) & (df['away_team_encoded'] == away_team_encoded)].copy()
-    
+
     if match_data.empty:
-        home_team_stats = df[df['home_team_encoded'] == home_team_encoded].mean()
-        away_team_stats = df[df['away_team_encoded'] == away_team_encoded].mean()
+        # Cálculo das médias se não houver correspondência de dados exatos
+        home_team_stats = df[df['home_team_encoded'] == home_team_encoded].select_dtypes(include=[np.number]).mean()
+        away_team_stats = df[df['away_team_encoded'] == away_team_encoded].select_dtypes(include=[np.number]).mean()
         
         match_data = pd.DataFrame({
             'Pre-Match PPG (Home)': [home_team_stats['Pre-Match PPG (Home)']],
@@ -101,68 +117,76 @@ def predict_match_result_with_averages(home_team_encoded, away_team_encoded):
     match_data = match_data[X.columns]
     match_data_imputed = imputer.transform(match_data)
     match_data_scaled = scaler.transform(match_data_imputed)
-    
+
     probabilities = rf.predict_proba(match_data_scaled)[0]
     home_win_prob = probabilities[2]
     draw_prob = probabilities[0]
     away_win_prob = probabilities[1]
-    
+
     home_team_chance = categorize_win_probability(home_win_prob)
     away_team_chance = categorize_win_probability(away_win_prob)
-    
+
     result = {
+        'home_team_name': home_team_name,
+        'away_team_name': away_team_name,
         'Probabilidade de Vitória da Casa': home_win_prob * 100,
         'Chance de Vitória da Casa': home_team_chance,
         'Probabilidade de Empate': draw_prob * 100,
         'Probabilidade de Vitória do Visitante': away_win_prob * 100,
         'Chance de Vitória do Visitante': away_team_chance
     }
-    
+
     return result
+
 
 # Interface Streamlit
 st.title("Previsão de Resultado da Partida")
 st.markdown("Este aplicativo preve os resultados de partidas de futebol com base em dados históricos.")
 
 st.sidebar.header("Configurações da Partida")
-home_team_encoded = st.sidebar.number_input("Código do time da casa:", min_value=1)
-away_team_encoded = st.sidebar.number_input("Código do time visitante:", min_value=1)
+
+# Inputs para time ou ID
+home_team_input = st.sidebar.text_input("Nome do time da casa ou código do time:")
+away_team_input = st.sidebar.text_input("Nome do time visitante ou código do time:")
 
 if st.sidebar.button('Prever Resultado'):
-    resultado = predict_match_result_with_averages(home_team_encoded, away_team_encoded)
-    
-    st.subheader("Resultado da Previsão")
-    
-    # Exibição de métricas e probabilidades em formato estilizado
-    col1, col2, col3 = st.columns(3)
+    try:
+        # Convertendo para int se for um código
+        home_team = int(home_team_input) if home_team_input.isdigit() else home_team_input
+        away_team = int(away_team_input) if away_team_input.isdigit() else away_team_input
+        
+        resultado = predict_match_result_with_averages(home_team, away_team)
+        
+        st.subheader(f"Resultado da Previsão: {resultado['home_team_name']} vs {resultado['away_team_name']}")
+        
+        # Exibição de métricas e probabilidades em formato estilizado
+        col1, col2, col3 = st.columns(3)
 
-    with col1:
-        st.metric(label="🏠 Vitória do Time da Casa", value=f"{resultado['Probabilidade de Vitória da Casa']:.2f}%", delta=resultado['Chance de Vitória da Casa'])
+        with col1:
+            st.metric(label=f"🏠 Vitória do {resultado['home_team_name']}", 
+                      value=f"{resultado['Probabilidade de Vitória da Casa']:.2f}%", 
+                      delta=resultado['Chance de Vitória da Casa'])
 
-    with col2:
-        st.metric(label="⚖️ Empate", value=f"{resultado['Probabilidade de Empate']:.2f}%")
+        with col2:
+            st.metric(label="⚖️ Empate", value=f"{resultado['Probabilidade de Empate']:.2f}%")
 
-    with col3:
-        st.metric(label="✈️ Vitória do Visitante", value=f"{resultado['Probabilidade de Vitória do Visitante']:.2f}%", delta=resultado['Chance de Vitória do Visitante'])
+        with col3:
+            st.metric(label=f"✈️ Vitória do {resultado['away_team_name']}", 
+                      value=f"{resultado['Probabilidade de Vitória do Visitante']:.2f}%", 
+                      delta=resultado['Chance de Vitória do Visitante'])
 
-    # Adicionando gráficos de pizza para melhorar visualização
-    st.subheader("Distribuição das Probabilidades")
-    fig_pizza = go.Figure(data=[go.Pie(
-        labels=["Vitória da Casa", "Empate", "Vitória do Visitante"],
-        values=[resultado['Probabilidade de Vitória da Casa'], 
-                resultado['Probabilidade de Empate'], 
-                resultado['Probabilidade de Vitória do Visitante']],
-        hole=0.3
-    )])
-    fig_pizza.update_layout(title_text="Distribuição das Probabilidades")
-    st.plotly_chart(fig_pizza)
+            st.subheader("Distribuição das Probabilidades")
+        fig_pizza = go.Figure(data=[go.Pie(
+            labels=["Vitória da Casa", "Empate", "Vitória do Visitante"],
+            values=[resultado['Probabilidade de Vitória da Casa'], 
+                    resultado['Probabilidade de Empate'], 
+                    resultado['Probabilidade de Vitória do Visitante']],
+            hole=0.3,
+            marker=dict(colors=["#1f77b4", "#ff7f0e", "#2ca02c"])  # Alterando as cores
+        )])
+        fig_pizza.update_layout(title_text="Distribuição das Probabilidades")
+        st.plotly_chart(fig_pizza)
 
 
-    
-    # Feedback visual adicional para probabilidade de vitória alta
-    if resultado['Probabilidade de Vitória da Casa'] > 75:
-        st.success("Alta chance de vitória para o time da casa! 🎉")
-    elif resultado['Probabilidade de Vitória do Visitante'] > 75:
-        st.warning("Alta chance de vitória para o visitante! ⚠️")
-    else:
-        st.info("O jogo parece estar equilibrado, pode ser imprevisível! 🤔")
+    except Exception as e:
+        st.error(f"Erro: {str(e)}")
