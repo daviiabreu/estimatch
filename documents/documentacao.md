@@ -1134,6 +1134,82 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 
 Remova este bloco ao final
 ```
+#### 4.4.1.1 Hipótese 1: Probabilidade do time vencer (Matches) - Random Forest Classificação
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O **Random Forest** é um algoritmo de aprendizado supervisionado que combina múltiplas árvores de decisão para melhorar a precisão das previsões. Ele é amplamente utilizado para tarefas de classificação e regressão devido à sua capacidade de lidar com dados complexos, variáveis categóricas e numéricas, e reduzir o risco de overfitting. Esse algoritmo é particularmente eficaz quando há muitos atributos disponíveis e uma relação não linear complexa entre as variáveis independentes e a variável-alvo. A hipótese central ao utilizar o Random Forest para prever resultados de partidas é que, ao analisar características como posse de bola, finalizações e desempenho passado, podemos calcular a probabilidade de qual time vencerá a partida, permitindo que tomemos decisões informadas.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Random Forest funciona criando várias árvores de decisão independentes durante o treinamento, aplicando o método de "bootstrap aggregation" (bagging), onde cada árvore é construída a partir de uma amostra aleatória dos dados de treinamento com reposição. Cada árvore é treinada usando um subconjunto aleatório de atributos, o que aumenta a diversidade das árvores e melhora a capacidade do modelo de generalizar para novos dados. A previsão final é obtida pela média (em regressão) ou pela votação majoritária (em classificação) das previsões das árvores individuais, resultando em um modelo robusto, que combina as forças de múltiplas árvores para lidar melhor com os dados ruidosos e reduzir a variância. Nesse contexto, a votação majoritária das árvores permite que o modelo forneça uma probabilidade mais precisa de vitória de um dos times, oferecendo insights valiosos para analistas e treinadores.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para avaliar o desempenho do modelo, foram utilizadas as seguintes métricas:
+
+- **Acurácia**: 0.8082. Mede a proporção de previsões corretas em relação ao total. Essa métrica indica o quão frequentemente o modelo acerta.
+- **Acurácia Balanceada**: 0.7600. Mede a média da acurácia obtida em cada classe, corrigindo o impacto de classes desbalanceadas. É útil quando há desbalanceamento entre as classes.
+- **Precisão (Precision)**: Avalia a proporção de verdadeiros positivos em relação aos positivos previstos. Resultados:
+  - Classe 0 (ex.: time visitante vence): 0.50
+  - Classe 1 (ex.: empate): 0.91
+  - Classe 2 (ex.: time da casa vence): 0.89
+- **Recall (Sensibilidade)**: Mede a capacidade do modelo de identificar corretamente os verdadeiros positivos. Resultados:
+  - Classe 0: 0.57
+  - Classe 1: 0.77
+  - Classe 2: 0.94
+- **F1-Score**: Combina precisão e recall em uma métrica única, balanceando ambas. Resultados:
+  - Classe 0: 0.53
+  - Classe 1: 0.83
+  - Classe 2: 0.91
+- **AUC-ROC (Área sob a Curva ROC)**: Avalia a capacidade do modelo em distinguir entre as classes, medindo a sensibilidade contra a especificidade, o que é crucial para identificar qual classe é mais provável, como prever corretamente qual time tem mais chance de vencer.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A matriz de confusão é apresentada a seguir, mostrando as previsões versus os valores reais. Ela indica quantas vezes o modelo acertou ou errou cada classe:
+
+<div align="center">
+<sub>Figura 20 - Matriz de Confusão - Tabela Matches</sub>
+<br>
+<img src="../assets/secao_4.4/confusao_match.png" alt="Matriz de Confusão - Tabela Matches">
+<br>
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A matriz mostra que a maioria dos erros ocorrem entre as classes 0 e 1, enquanto a classe 2 é frequentemente bem classificada. Isso pode indicar que o modelo tem mais facilidade em prever vitórias do time da casa, alinhado com a hipótese do projeto sobre qual time tem maior probabilidade de vencer.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os principais hiperparâmetros ajustados para o Random Forest incluem:
+
+- **Número de árvores (`n_estimators`)**: Define quantas árvores compõem a floresta. Um número maior geralmente aumenta a precisão até certo ponto, mas também eleva o tempo de computação.
+- **Máxima profundidade das árvores (`max_depth`)**: Limita a profundidade das árvores para evitar overfitting. No caso otimizado, `max_depth` foi ajustado para `None`, permitindo que as árvores crescessem até o fim, aumentando a precisão para os dados.
+- **Número de atributos considerados em cada divisão (`max_features`)**: Controla a diversidade entre as árvores ao limitar os atributos utilizados para cada decisão.
+- **Critério de divisão (`criterion`)**: Utiliza métricas como "Gini" ou "Entropia" para determinar as melhores divisões nas árvores.
+- **Mínimo de amostras para divisão (`min_samples_split`)** e **folhas (`min_samples_leaf`)**: Controlam o número mínimo de amostras necessárias para realizar uma divisão e para formar uma folha, impactando diretamente a complexidade do modelo.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para otimizar esses hiperparâmetros, utilizamos a técnica de **Grid Search com Validação Cruzada**, que testa combinações de valores para encontrar a configuração que maximiza a performance do modelo com base nas métricas selecionadas. Os melhores hiperparâmetros encontrados foram: `{'bootstrap': False, 'max_depth': None, 'min_samples_leaf': 2, 'min_samples_split': 2, 'n_estimators': 300}`.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com esses ajustes, os resultados das métricas foram os seguintes:
+
+<div align="center">
+<sub>Figura 21 - Matriz de Confusão com Hiperparâmetros - Tabela Matches</sub>
+<br>
+<img src="../assets/secao_4.4/confusao_hiper_match.png" alt="Matriz de Confusão com Hiperparâmetros - Tabela Matches">
+<br>
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A otimização dos hiperparâmetros resultou em uma leve melhoria na acurácia balanceada e em algumas das métricas de precisão e recall, especialmente nas classes minoritárias. Isso indica que os ajustes ajudaram a equilibrar melhor o modelo, reduzindo erros em previsões específicas e melhorando a robustez geral sem comprometer significativamente o desempenho. No entanto, a melhoria não foi substancial, sugerindo que o modelo já estava relativamente bem ajustado com os parâmetros iniciais.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Além disso, a **validação cruzada** foi implementada para garantir a robustez do modelo, permitindo a avaliação de seu desempenho em diferentes subconjuntos dos dados. Essa técnica ajuda a evitar overfitting, garantindo que o modelo não apenas aprenda as particularidades dos dados de treinamento, mas também se generalize bem para dados não vistos.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os resultados da validação cruzada foram os seguintes:
+
+- **Acurácia média da validação cruzada**: 0.8469. Isso indica que o modelo acertou aproximadamente 84.69% das previsões em média, sugerindo um bom desempenho geral do modelo.
+- **Desvio padrão da validação cruzada**: 0.0222. Um desvio padrão baixo mostra que o desempenho do modelo é consistente entre as diferentes divisões dos dados, reforçando a estabilidade do modelo.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para complementar a avaliação do modelo, a **Curva ROC** e a **AUC** foram analisadas. A Curva ROC (Receiver Operating Characteristic) ilustra a relação entre a taxa de verdadeiros positivos (sensibilidade) e a taxa de falsos positivos para diferentes limiares de classificação, demonstrando o desempenho do modelo na distinção entre as classes. A AUC (Área sob a Curva ROC) quantifica essa capacidade de discriminação do modelo; quanto maior o valor da AUC, melhor o modelo é em distinguir entre as classes.
+
+<div align="center">
+<sub>Figura 22 - Curva ROC - Tabela Matches</sub>
+<br>
+<img src="../assets/secao_4.4/curva_roc_matches.png" alt="Curva ROC - Tabela Matches">
+<br>
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No gráfico da Curva ROC apresentado acima, observa-se que o modelo alcançou uma **AUC de 0.97**, o que indica uma excelente capacidade de discriminação entre as classes. Esse valor próximo a 1 sugere que o modelo é altamente eficaz em prever corretamente as classes positivas e negativas, minimizando os erros. A linha diagonal vermelha representa a linha de aleatoriedade (AUC = 0.5), servindo como uma referência; quanto mais distante a curva ROC do modelo estiver dessa linha, melhor é o desempenho do modelo. Essa alta AUC reforça a eficácia do modelo Random Forest ao discriminar corretamente entre as diferentes classes (ex.: vitórias do time da casa, empates e vitórias do visitante) com base nas variáveis analisadas. 
 
 ### 4.5. Avaliação
 ```
