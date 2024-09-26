@@ -261,7 +261,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Entretanto, para não deixar tão em aberto, por enquanto será adotado como critério de sucesso a capacidade do modelo em realizar previsões consistentes em diferentes cenários, e o quanto ele consegue generalizar e ser específico nessas previsões. Para avaliar essa capacidade, utilizaremos métricas de avaliação de modelos de IA, como acurácia, precisão, recall e F1-score. Acurácia mede a proporção de previsões corretas; precisão foca na exatidão das previsões positivas; recall avalia a capacidade do modelo de identificar corretamente os casos positivos; e F1-score combina precisão e recall para um balanço geral.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Além disso, será levada em conta a robustez do modelo, que se refere à sua capacidade de manter bom desempenho em diversos cenários. Um modelo robusto deve evitar overfitting, ou seja, ele deve saber ser generalista, sem ser excessivamente adaptado ao conjunto de dados de treino. Somente assim o objetivo do projeto será atingido.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Além disso, será levada em conta a robustez do modelo, que se refere à sua capacidade de manter bom desempenho em diversos cenários. Um modelo deve evitar overfitting, ou seja, ele deve saber ser generalista, sem ser excessivamente adaptado ao conjunto de dados de treino. Somente assim o objetivo do projeto será atingido.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Concluindo, o EstiMatch entra em campo como uma resposta inovadora à carência de ferramentas preditivas acessíveis e integradas diretamente ao público do futebol. Combinando técnicas avançadas de aprendizado supervisionado e inteligência artificial, a solução visa melhorar a experiência dos torcedores durante os campeonatos e, ainda, auxiliar a IBM em negociações, visto a oportunidade existente com o camarote do Allianz Park. A reverberação (sucesso) desse gol será medido pela capacidade de realizar previsões consistentes e aplicáveis em diversos cenários nas partidas, resultado que, caso alcançado, pode mudar a forma como o futebol é assistido, contribuindo, assim, para o esporte.
 
@@ -1153,9 +1153,9 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 
 #### 4.4.1.1 Hipótese 1: Probabilidade do time vencer (Matches) - Random Forest Classificação
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O **Random Forest** é um algoritmo de aprendizado supervisionado que combina múltiplas árvores de decisão para melhorar a precisão das previsões. Ele é amplamente utilizado para tarefas de classificação e regressão devido à sua capacidade de lidar com dados complexos, variáveis categóricas e numéricas, e reduzir o risco de overfitting. Esse algoritmo é particularmente eficaz quando há muitos atributos disponíveis e uma relação não linear complexa entre as variáveis independentes e a variável-alvo. A hipótese central ao utilizar o Random Forest para prever resultados de partidas é que, ao analisar características como posse de bola, finalizações e desempenho passado, podemos calcular a probabilidade de qual time vencerá a partida, permitindo que tomemos decisões informadas.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O **Random Forest** é um algoritmo de aprendizado supervisionado que utiliza múltiplas árvores de decisão para melhorar a precisão das previsões. Ele é amplamente utilizado para tarefas de classificação e regressão devido à sua capacidade de lidar com dados complexos, variáveis categóricas e numéricas, e reduzir o risco de overfitting. Esse algoritmo é particularmente eficaz quando há muitos atributos disponíveis e uma relação não linear complexa entre as variáveis independentes e a variável-alvo. A hipótese central ao utilizar o Random Forest para prever resultados de partidas é que, ao analisar características como posse de bola, finalizações e desempenho passado, podemos calcular a probabilidade de qual time vencerá a partida, permitindo que tomemos decisões informadas.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Random Forest funciona criando várias árvores de decisão independentes durante o treinamento, aplicando o método de "bootstrap aggregation" (bagging), onde cada árvore é construída a partir de uma amostra aleatória dos dados de treinamento com reposição. Cada árvore é treinada usando um subconjunto aleatório de atributos, o que aumenta a diversidade das árvores e melhora a capacidade do modelo de generalizar para novos dados. A previsão final é obtida pela média (em regressão) ou pela votação majoritária (em classificação) das previsões das árvores individuais, resultando em um modelo robusto, que combina as forças de múltiplas árvores para lidar melhor com os dados ruidosos e reduzir a variância. Nesse contexto, a votação majoritária das árvores permite que o modelo forneça uma probabilidade mais precisa de vitória de um dos times, oferecendo insights valiosos para analistas e treinadores.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Random Forest funciona criando várias árvores de decisão independentes durante o treinamento, aplicando o método de "bootstrap aggregation" (bagging), onde cada árvore é construída a partir de uma amostra aleatória dos dados de treinamento com reposição. Cada árvore é treinada usando um subconjunto aleatório de atributos, o que aumenta a diversidade das árvores e melhora a capacidade do modelo de generalizar para novos dados. A previsão final é obtida pela média (em regressão) ou pela votação majoritária (em classificação) das previsões das árvores individuais, que combina múltiplas árvores para lidar melhor com os dados ruidosos e reduzir a variância. Nesse contexto, a votação majoritária das árvores permite que o modelo forneça uma probabilidade mais precisa de vitória de um dos times, oferecendo insights valiosos para analistas e treinadores.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para avaliar o desempenho do modelo, foram utilizadas as seguintes métricas:
 
@@ -1228,6 +1228,100 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No gráfico da Curva ROC apresentado acima, observa-se que o modelo alcançou uma **AUC de 0.97**, o que indica uma excelente capacidade de discriminação entre as classes. Esse valor próximo a 1 sugere que o modelo é altamente eficaz em prever corretamente as classes positivas e negativas, minimizando os erros. A linha diagonal vermelha representa a linha de aleatoriedade (AUC = 0.5), servindo como uma referência; quanto mais distante a curva ROC do modelo estiver dessa linha, melhor é o desempenho do modelo. Essa alta AUC reforça a eficácia do modelo Random Forest ao discriminar corretamente entre as diferentes classes (ex.: vitórias do time da casa, empates e vitórias do visitante) com base nas variáveis analisadas. 
 
+#### 4.4.1.2 Hipótese 2: Probabilidade do time vencer (Matches) - Regressão Logística
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A Regressão Logística é um modelo estatístico utilizado para modelar a relação entre uma variável dependente binária (com dois resultados possíveis, como "sim" ou "não", "vitória" ou "derrota") e um ou mais preditores independentes, que podem ser contínuos ou categóricos. Diferente da regressão linear, que prevê valores contínuos, a regressão logística estima a probabilidade de ocorrência de um evento.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No processo de treinamento, o objetivo é encontrar os coeficientes que melhor ajustam os dados históricos, modelando a relação entre as variáveis independentes (por exemplo, estatísticas dos times, condições do jogo, desempenho dos jogadores) e a variável dependente binária (vitória ou derrota de um time). Isso é feito através da maximização da função de verossimilhança, que busca os coeficientes que tornam as previsões do modelo o mais próximo possível dos resultados observados. Com isso, é feita a predição, que usa os coeficientes para calcular a função linear, aplica a função sigmoide para obter probabilidades e converte em classes binárias com base em um limiar. Para uma nova observação (por exemplo, um próximo jogo), calcula-se usando os valores das variáveis independentes e os coeficientes estimados. E, por fim, encontram-se as probabilidades estimadas de cada resultado, permitindo uma interpretação mais detalhada das previsões do modelo.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para prever a probabilidade de cada time vencer, foram utilizadas várias métricas para avaliar o desempenho do modelo. A **acurácia** representa a proporção de previsões corretas feitas pelo modelo em relação ao total de previsões realizadas. A **acurácia balanceada**, especialmente útil em casos de classes desbalanceadas, é a média das taxas de acerto para cada classe, calculada como a média entre a sensibilidade (recall da classe positiva) e a especificidade (recall da classe negativa). A **precisão** indica a proporção de previsões positivas corretas em relação ao total de previsões positivas feitas pelo modelo, enquanto o **recall** reflete a proporção de verdadeiros positivos identificados corretamente em relação ao total de positivos reais. O **F1-Score** é a média harmônica entre a precisão e o recall, proporcionando um equilíbrio entre os dois. Por fim, a **matriz de confusão** é uma tabela que resume o desempenho do modelo de classificação, mostrando o número de previsões corretas e incorretas divididas por classe.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A imagem mostra alguns resultados das métricas selecionadas:
+
+<div align="center">
+<sub>Figura 23 - Resultados das métricas - Tabela Matches</sub>
+<br>
+<img src="../assets/secao_4.4/metricas.png" alt="Métricas - Tabela Matches">
+<br>
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os principais hiperparâmetros utilizados no modelo de Regressão Logística são:
+
+- **penalty**: O modelo foi ajustado utilizando tanto a regularização L1 (Lasso) quanto L2 (Ridge). A L1 tende a eliminar variáveis irrelevantes ao zerar seus coeficientes, tornando o modelo mais independente, ideal quando há muitas variáveis pouco informativas. Já a L2 encolhe os coeficientes das variáveis, o que ajuda a prevenir overfitting em cenários onde há muitas variáveis relevantes.
+
+- **C**: Esse hiperparâmetro controla a intensidade da regularização. Valores menores indicam uma regularização mais forte, que tende a reduzir o overfitting ao custo de um possível viés (underfitting). No modelo, foram testados os valores 0.01 e 0.1, onde esses valores aplicam uma regularização mais agressiva.
+
+- **solver**: O solver escolhido foi o 'liblinear', que é particularmente eficaz para problemas menores ou médios e suporta tanto as regularizações L1 quanto L2. Este solucionador é eficiente para problemas de classificação binária ou multiclasse e se adapta bem aos cenários onde o número de observações não é muito grande.
+
+- **max_iter**: O número máximo de iterações foi configurado para 1000, a fim de garantir que o algoritmo tenha iterações suficientes para convergir, especialmente ao trabalhar com regularização e conjuntos de dados que possuem muitas variáveis.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para otimizar os hiperparâmetros, foi utilizada a técnica de **GridSearchCV**, uma abordagem que testa diferentes combinações de valores dos hiperparâmetros para encontrar a configuração que maximiza o desempenho do modelo. O GridSearchCV avalia o desempenho de cada combinação de hiperparâmetros com base na acurácia média obtida em um processo de validação cruzada. Essa abordagem garante que o modelo esteja utilizando o melhor conjunto de hiperparâmetros, resultando em um desempenho otimizado.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com os ajustes, os resultados das métricas obtidos acabaram sendo menores:
+
+<div align="center">
+<sub>Figura 24 - Métricas com Hiperparâmetros - Tabela Matches</sub>
+<br>
+<img src="../assets/secao_4.4/metricas_hiper.png" alt="Matriz de Confusão com Hiperparâmetros - Tabela Matches">
+<br>
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Foi aplicado a **validação cruzada**, permitindo a avaliação de seu desempenho em diferentes subconjuntos dos dados. Essa técnica ajuda a evitar overfitting, garantindo que o modelo aprenda as particularidades dos dados de treinamento.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os resultados da validação cruzada foram os seguintes:
+
+- **Acurácia média da validação cruzada**: 0.8273. Isso indica que o modelo acertou aproximadamente 82.73% das previsões em média.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Por fim, aplicamos na avaliação do modelo, a **Curva ROC** e a **AUC**. A Curva ROC (Receiver Operating Characteristic) mostra a relação entre a taxa de verdadeiros positivos e a taxa de falsos positivos para diferentes limiares de classificação, demonstrando o desempenho do modelo na distinção entre as classes. A AUC (Área sob a Curva ROC) quantifica essa capacidade de discriminação do modelo; quanto maior o valor da AUC, melhor o modelo é em distinguir entre as classes.
+
+<div align="center">
+<sub>Figura 25 - Curva ROC e AUC - Tabela Matches</sub>
+<br>
+<img src="../assets/secao_4.4/roc_auc_rl.png" alt="Curva ROC - Tabela Matches">
+<br>
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No gráfico da Curva ROC apresentado acima, observa-se que o modelo teve um **AUC de 0.94**, o que indica uma excelente capacidade de discriminação entre as classes. Esse valor próximo a 1 sugere que o modelo é eficaz em prever corretamente as classes positivas e negativas. A linha diagonal vermelha representa a linha de aleatoriedade (AUC = 0.5), servindo como uma referência; quanto mais distante a curva ROC do modelo estiver dessa linha, melhor é o desempenho do modelo. 
+
+
+#### 4.4.1.3 Comparação entre as métricas dos modelos da Hipótese 1
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ao comparar os dois modelos utilizados para prever a probabilidade de vitória de um time em uma partida, é possível notar diferenças claras em seus desempenhos. O modelo Random Forest obteve uma acurácia de 80,82%, demonstrando ser eficaz na maioria das previsões realizadas. Além disso, com uma acurácia balanceada de 76%, ele conseguiu compensar parcialmente o efeito de um possível desbalanceamento entre as classes. Um destaque do desempenho do modelo foi o recall de 94% para a classe "2" (vitória do time da casa), o que mostra que o Random Forest identificou corretamente quase todas as vitórias do time da casa. A precisão para essa classe foi de 89%, reforçando sua eficiência. No entanto, o desempenho foi inferior na classe "0" (vitória do time visitante), com um recall de apenas 57% e uma precisão de 50%, o que sugere que as previsões para essa classe foram menos confiáveis. A matriz de confusão também mostrou que o modelo teve mais dificuldade em distinguir entre as classes "0" e "1", embora tenha sido eficiente na previsão de vitórias do time da casa (classe "2"). A distribuição equilibrada da importância das features indica que o Random Forest considerou uma gama mais ampla de variáveis para suas previsões.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Por outro lado, o modelo de Regressão Logística apresentou uma acurácia média de 82,73% e uma AUC de 0,94, o que aponta uma boa capacidade de distinguir entre as classes. No entanto, após a otimização dos hiperparâmetros, observou-se uma leve queda no desempenho geral do modelo. Embora a Regressão Logística tenha se mostrado precisa em algumas situações, sua menor flexibilidade para capturar interações mais complexas entre as variáveis independentes e o resultado da partida fez com que seu desempenho fosse menos balanceado entre as classes.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Essa tabela resume as principais métricas de desempenho dos dois modelos, permitindo uma comparação direta dos resultados.
+
+<div align="center">
+<sub>Quadro 02 - Quadro com a comparação das Métricas </sub>
+</div>
+<br>
+
+
+| Métrica            | Random Forest        | Regressão Logística   |
+|--------------------|----------------------|-----------------------|
+| *Acurácia*       | 80,82%               | 89,69%                |
+| *Acurácia Balanceada* | 76,00%               | 82,45%         |
+| *Precisão (Classe 0)* | 50%                 | 48%                   |
+| *Precisão (Classe 1)* | 91%                 | 83%                   |
+| *Precisão (Classe 2)* | 89%                 | 84%                   |
+| *Recall (Classe 0)*   | 57%                 | 55%                   |
+| *Recall (Classe 1)*   | 77%                 | 75%                   |
+| *Recall (Classe 2)*   | 94%                 | 92%                   |
+| *F1-Score (Classe 0)* | 53%                 | 51%                   |
+| *F1-Score (Classe 1)* | 83%                 | 79%                   |
+| *F1-Score (Classe 2)* | 91%                 | 87%                   |
+| *AUC*                 | 0.97                | 0.94                  |
+
+<div align="center">
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+#### 4.4.1.4 Conclusão
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ao comparar ambos os modelos, o Random Forest destacou-se ao prever vitórias do time da casa (classe "2"), apresentando métricas de recall e precisão mais elevadas do que a Regressão Logística. A habilidade do Random Forest de lidar melhor com a complexidade dos dados e distribuir a importância das variáveis de forma mais uniforme reforça sua robustez como modelo. Apesar de a Regressão Logística ter obtido um bom valor de AUC, ela apresentou dificuldades em generalizar adequadamente para todas as classes, especialmente após o ajuste dos hiperparâmetros. Assim, o Random Forest mostrou-se a opção mais equilibrada e eficaz para prever o resultado das partidas, particularmente no que se refere à identificação de vitórias do time da casa e empates.
+
 ### 4.4.2 Modelos para Hipótese 2
 
 #### 4.4.2.1 Hipótese 2: Probabilidade de um jogador marcar um gol (Players) - Random Forest
@@ -1245,11 +1339,11 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 
 
 #### 4.4.2.3 Comparação entre as métricas dos modelos da Hipótese 2
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ao comparar os dois modelos desenvolvidos para prever a probabilidade de um jogador marcar um gol, podemos observar diferenças marcantes em suas métricas de desempenho. **XGBoost** apresentou uma acurácia de 41,24% e uma acurácia balanceada de 50%. O modelo teve um recall de 100% para a classe "1" (jogadores que marcaram gols), identificando corretamente todos os jogadores que marcaram. No entanto, isso resultou em muitos falsos positivos, com uma precisão de apenas 41% para essa classe. Para a classe "0" (não marcar gol), o recall foi de 0%, ou seja, o modelo não conseguiu identificar nenhum jogador que não marcou gols. A matriz de confusão mostrou 73 verdadeiros positivos e 0 verdadeiros negativos, evidenciando o viés do modelo em prever quase exclusivamente a classe "1". Além disso, as distribuições das features tiveram uma importância muito mais concentrada no XGBoost, indicando que o modelo se apoiou fortemente em poucas variáveis.<br></br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ao comparar os dois modelos desenvolvidos para prever a probabilidade de um jogador marcar um gol, podemos observar diferenças marcantes em suas métricas de desempenho. **XGBoost** apresentou uma acurácia de 41,24% e uma acurácia balanceada de 50%. O modelo teve um recall de 100% para a classe "1" (jogadores que marcaram gols), identificando corretamente todos os jogadores que marcaram. No entanto, isso resultou em muitos falsos positivos, com uma precisão de apenas 41% para essa classe. Para a classe "0" (não marcar gol), o recall foi de 0%, ou seja, o modelo não conseguiu identificar nenhum jogador que não marcou gols. A matriz de confusão mostrou 73 verdadeiros positivos e 0 verdadeiros negativos, evidenciando o viés do modelo em prever quase exclusivamente a classe "1". Além disso, as distribuições das features tiveram uma importância muito mais concentrada no XGBoost, indicando que o modelo se apoiou fortemente em poucas variáveis.<br></br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Random Forest** apresentou uma boa acurácia de 88,14%, com um desempenho mais equilibrado entre as classes. Para a classe "0", o recall foi de 58%, demonstrando que o modelo identificou corretamente a maioria dos jogadores que não marcaram gols. Para a classe "1", o recall foi de 100%, com uma precisão de 62%. A matriz de confusão mostrou 60 verdadeiros negativos e 73 verdadeiros positivos. Comparado ao XGBoost, o Random Forest distribuiu melhor a importância das features, resultando em um modelo menos dependente de poucas variáveis e mais equilibrado em suas previsões.
 
 #### 4.4.2.4 Conclusão
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; O Random Forest superou o XGBoost ao prever a probabilidade de um jogador marcar um gol. Com uma acurácia mais alta e uma capacidade melhor de identificar tanto os jogadores que marcaram quanto os que não marcaram, o Random Forest demonstrou um desempenho mais robusto. Embora o XGBoost tenha concentrado mais importância em um pequeno conjunto de features, isso resultou em previsões tendenciosas. Por outro lado, o Random Forest distribuiu a importância das variáveis de maneira mais uniforme, o que levou a um desempenho mais eficaz e balanceado para esse problema.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; O Random Forest superou o XGBoost ao prever a probabilidade de um jogador marcar um gol. Com uma acurácia mais alta e uma capacidade melhor de identificar tanto os jogadores que marcaram quanto os que não marcaram, o Random Forest demonstrou um desempenho melhor. Embora o XGBoost tenha concentrado mais importância em um pequeno conjunto de features, isso resultou em previsões tendenciosas. Por outro lado, o Random Forest distribuiu a importância das variáveis de maneira mais uniforme, o que levou a um desempenho mais eficaz e balanceado para esse problema.
 
 ### 4.4.3 Modelos para Hipótese 3 
 
