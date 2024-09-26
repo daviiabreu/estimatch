@@ -898,6 +898,23 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os resultados dessa hipótese indicam que o Flamengo seria o favorito para vencer a partida, com 65% de probabilidade, enquanto o Palmeiras teria 35%. Esses números foram atribuídos manualmente apenas para testar a hipótese e não refletem a realidade com base em algoritmos preditivos ou dados mais detalhados. O gráfico serve apenas para demonstrar a lógica da hipótese.
 
+##### 4.2.3.4. Hipótese: A Influência de Marcar o Primeiro Gol no Desempenho das Equipes no Brasileirão
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Essa hipótese explora se marcar o primeiro gol em uma partida está correlacionado com um desempenho superior no ranking geral das equipes. A análise se baseia no conceito de que sair na frente no placar pode fornecer uma vantagem psicológica e tática para a equipe, criando pressão sobre o adversário e permitindo que o time que abriu o placar ajuste sua estratégia com mais flexibilidade.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; A hipótese propõe que times que marcam o primeiro gol tendem a ter uma maior probabilidade de vitória, o que, em última análise, resulta em uma melhor colocação no ranking. O Fortaleza é citado como exemplo de equipe que frequentemente toma a dianteira no placar, e que, por isso, apresenta um desempenho superior no campeonato. Em contrapartida, o Vitória está entre os times que menos conseguem marcar primeiro, o que reflete em sua colocação mais baixa.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; No entanto, assim como no caso da posse de bola, marcar o primeiro gol não garante automaticamente o sucesso ao final da partida. Fatores como a capacidade de sustentar essa vantagem, a resiliência do adversário, e o planejamento defensivo após a abertura do placar também são essenciais.
+
+<div align="center">
+<sub>Figura XX - Gráfico da Influência de Marcar o Primeiro Gol X Desempenho das Equipes no Brasileirão</sub>
+<br>
+<img src="../assets/graficos/grafico2_teams.png" alt="A Influência de Marcar o Primeiro Gol X Desempenho das Equipes no Brasileirão">
+<br>
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; A análise sugere que marcar o primeiro gol é, de fato, um indicador significativo de sucesso em uma partida, já que equipes que abrem o placar frequentemente terminam com melhores colocações. No entanto, a habilidade de administrar essa vantagem ao longo da partida e adaptar-se ao comportamento do adversário também desempenha um papel fundamental. Assim, marcar primeiro é um fator importante, mas, como outros aspectos do futebol, não é o único determinante para o sucesso.
 
 ### 4.3. Preparação dos Dados e Modelagem
 
