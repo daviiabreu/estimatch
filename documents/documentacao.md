@@ -1236,6 +1236,65 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No gráfico da Curva ROC apresentado acima, observa-se que o modelo alcançou uma **AUC de 0.97**, o que indica uma excelente capacidade de discriminação entre as classes. Esse valor próximo a 1 sugere que o modelo é altamente eficaz em prever corretamente as classes positivas e negativas, minimizando os erros. A linha diagonal vermelha representa a linha de aleatoriedade (AUC = 0.5), servindo como uma referência; quanto mais distante a curva ROC do modelo estiver dessa linha, melhor é o desempenho do modelo. Essa alta AUC reforça a eficácia do modelo Random Forest ao discriminar corretamente entre as diferentes classes (ex.: vitórias do time da casa, empates e vitórias do visitante) com base nas variáveis analisadas. 
 
+#### 4.4.1.2 Hipótese 2: Probabilidade do time vencer (Matches) - Regressão Logística
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A Regressão Logística é um modelo estatístico utilizado para modelar a relação entre uma variável dependente binária (com dois resultados possíveis, como "sim" ou "não", "vitória" ou "derrota") e um ou mais preditores independentes, que podem ser contínuos ou categóricos. Diferente da regressão linear, que prevê valores contínuos, a regressão logística estima a probabilidade de ocorrência de um evento.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No processo de treinamento, o objetivo é encontrar os coeficientes que melhor ajustam os dados históricos, modelando a relação entre as variáveis independentes (por exemplo, estatísticas dos times, condições do jogo, desempenho dos jogadores) e a variável dependente binária (vitória ou derrota de um time). Isso é feito através da maximização da função de verossimilhança, que busca os coeficientes que tornam as previsões do modelo o mais próximo possível dos resultados observados. Com isso, é feita a predição, que usa os coeficientes para calcular a função linear, aplica a função sigmoide para obter probabilidades e converte em classes binárias com base em um limiar. Para uma nova observação (por exemplo, um próximo jogo), calcula-se usando os valores das variáveis independentes e os coeficientes estimados. E, por fim, encontram-se as probabilidades estimadas de cada resultado, permitindo uma interpretação mais detalhada das previsões do modelo.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para prever a probabilidade de cada time vencer, foram utilizadas várias métricas para avaliar o desempenho do modelo. A **acurácia** representa a proporção de previsões corretas feitas pelo modelo em relação ao total de previsões realizadas. A **acurácia balanceada**, especialmente útil em casos de classes desbalanceadas, é a média das taxas de acerto para cada classe, calculada como a média entre a sensibilidade (recall da classe positiva) e a especificidade (recall da classe negativa). A **precisão** indica a proporção de previsões positivas corretas em relação ao total de previsões positivas feitas pelo modelo, enquanto o **recall** reflete a proporção de verdadeiros positivos identificados corretamente em relação ao total de positivos reais. O **F1-Score** é a média harmônica entre a precisão e o recall, proporcionando um equilíbrio entre os dois. Por fim, a **matriz de confusão** é uma tabela que resume o desempenho do modelo de classificação, mostrando o número de previsões corretas e incorretas divididas por classe.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A imagem mostra alguns resultados das métricas selecionadas:
+
+<div align="center">
+<sub>Figura 23 - Resultados das métricas - Tabela Matches</sub>
+<br>
+<img src="../assets/secao_4.4/metricas.png" alt="Métricas - Tabela Matches">
+<br>
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os principais hiperparâmetros utilizados no modelo de Regressão Logística são:
+
+- **penalty**: O modelo foi ajustado utilizando tanto a regularização L1 (Lasso) quanto L2 (Ridge). A L1 tende a eliminar variáveis irrelevantes ao zerar seus coeficientes, tornando o modelo mais independente, ideal quando há muitas variáveis pouco informativas. Já a L2 encolhe os coeficientes das variáveis, o que ajuda a prevenir overfitting em cenários onde há muitas variáveis relevantes.
+
+- **C**: Esse hiperparâmetro controla a intensidade da regularização. Valores menores indicam uma regularização mais forte, que tende a reduzir o overfitting ao custo de um possível viés (underfitting). No modelo, foram testados os valores 0.01 e 0.1, onde esses valores aplicam uma regularização mais agressiva.
+
+- **solver**: O solver escolhido foi o 'liblinear', que é particularmente eficaz para problemas menores ou médios e suporta tanto as regularizações L1 quanto L2. Este solucionador é eficiente para problemas de classificação binária ou multiclasse e se adapta bem aos cenários onde o número de observações não é muito grande.
+
+- **max_iter**: O número máximo de iterações foi configurado para 1000, a fim de garantir que o algoritmo tenha iterações suficientes para convergir, especialmente ao trabalhar com regularização e conjuntos de dados que possuem muitas variáveis.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para otimizar os hiperparâmetros, foi utilizada a técnica de **GridSearchCV**, uma abordagem que testa diferentes combinações de valores dos hiperparâmetros para encontrar a configuração que maximiza o desempenho do modelo. O GridSearchCV avalia o desempenho de cada combinação de hiperparâmetros com base na acurácia média obtida em um processo de validação cruzada. Essa abordagem garante que o modelo esteja utilizando o melhor conjunto de hiperparâmetros, resultando em um desempenho otimizado.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com os ajustes, os resultados das métricas obtidos acabaram sendo menores:
+
+<div align="center">
+<sub>Figura 24 - Métricas com Hiperparâmetros - Tabela Matches</sub>
+<br>
+<img src="../assets/secao_4.4/metricas_hiper.png" alt="Matriz de Confusão com Hiperparâmetros - Tabela Matches">
+<br>
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Foi aplicado a **validação cruzada**, permitindo a avaliação de seu desempenho em diferentes subconjuntos dos dados. Essa técnica ajuda a evitar overfitting, garantindo que o modelo aprenda as particularidades dos dados de treinamento.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os resultados da validação cruzada foram os seguintes:
+
+- **Acurácia média da validação cruzada**: 0.8273. Isso indica que o modelo acertou aproximadamente 82.73% das previsões em média.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Por fim, aplicamos na avaliação do modelo, a **Curva ROC** e a **AUC**. A Curva ROC (Receiver Operating Characteristic) mostra a relação entre a taxa de verdadeiros positivos e a taxa de falsos positivos para diferentes limiares de classificação, demonstrando o desempenho do modelo na distinção entre as classes. A AUC (Área sob a Curva ROC) quantifica essa capacidade de discriminação do modelo; quanto maior o valor da AUC, melhor o modelo é em distinguir entre as classes.
+
+<div align="center">
+<sub>Figura 25 - Curva ROC e AUC - Tabela Matches</sub>
+<br>
+<img src="../assets/secao_4.4/roc_auc_rl.png" alt="Curva ROC - Tabela Matches">
+<br>
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No gráfico da Curva ROC apresentado acima, observa-se que o modelo teve um **AUC de 0.94**, o que indica uma excelente capacidade de discriminação entre as classes. Esse valor próximo a 1 sugere que o modelo é eficaz em prever corretamente as classes positivas e negativas. A linha diagonal vermelha representa a linha de aleatoriedade (AUC = 0.5), servindo como uma referência; quanto mais distante a curva ROC do modelo estiver dessa linha, melhor é o desempenho do modelo. 
+
+
 ### 4.4.2 Modelos para Hipótese 2
 
 #### 4.4.2.1 Hipótese 2: Probabilidade de um jogador marcar um gol (Players) - Random Forest
