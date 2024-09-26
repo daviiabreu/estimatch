@@ -664,6 +664,12 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 
 #### 4.2.1. Exploração de dados
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Notebooks com a exploração:
+[Teams1](../notebooks/exploracao/teams1_explorado.ipynb)
+[Teams2](../notebooks/exploracao/teams2_explorado.ipynb)
+[Matches](../notebooks/exploracao/matches_explorado.ipynb)
+[Players](../notebooks/exploracao/players_explorado.ipynb)
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Na área da análise de dados, o processo de compreensão dos dados é dividido em várias etapas, sendo a exploração de dados a primeira e uma das mais importantes. Esta etapa consiste em explorar e visualizar os dados de forma sistemática, com o objetivo de identificar padrões, tendências e anomalias que possam influenciar as decisões analíticas subsequentes. Durante essa fase, diversas técnicas são empregadas, incluindo a estatística descritiva e a visualização de dados, que permitem uma interpretação intuitiva e gráfica das informações. Essas ferramentas ajudam a identificar relações entre variáveis, detectar outliers, entender a distribuição dos dados e avaliar a qualidade e integridade do dataset. A exploração de dados fornece os dados necessários, que orientam as fases seguintes, como o pré-processamento, a modelagem e a interpretação dos resultados.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Além de preparar o dataset para as etapas subsequentes, a exploração de dados possibilita a formulação de hipóteses e o desenvolvimento de soluções mais eficazes. Com essas técnicas, os analistas conseguem reconhecer as necessidades específicas de tratamento dos dados, como a manipulação de valores ausentes, normalização e codificação de variáveis categóricas. Esse processo é documentado de forma detalhada, permitindo que a equipe tenha uma compreensão clara das características dos dados e do caminho escolhido para o tratamento e análise subsequente. No contexto deste projeto, a exploração e o pré-processamento dos dados foram realizados e documentados no arquivo específico do grupo StrikersAI, disponível na seção de [Anexos](#attachments).
@@ -786,7 +792,13 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Em suma, com a exploração das tabelas **Matches** e **Players** permitiu refinar os dados e poder continuar para as próximas etapas da análise. Através da identificação de padrões, limpeza e transformação das variáveis, obtivemos um conjunto de dados, pronto para ser utilizado no pré-processamento e na modelagem preditiva.
 
-#### 4.2.2. Pré-processamento dos dados
+#### 4.2.2. Pré-processamento dos dados 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Notebooks com o pré-processamento:
+[Teams1](../notebooks/pre_processamento/teams1_processado.ipynb)
+[Teams2](../notebooks/pre_processamento/teams2_processado.ipynb)
+[Matches](../notebooks/pre_processamento/matches_processado.ipynb)
+[Players](../notebooks/pre_processamento/players_processado.ipynb)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; O pré-processamento de dados é uma etapa fundamental na construção de modelos preditivos, sendo responsável pela preparação de grandes dados para análise. Este processo envolve a aplicação de diversas técnicas que visam melhorar a qualidade dos dados, transformando-os para serem utilizados em algoritmos de machine learning eficientemente. Em um cenário onde a precisão dos modelos preditivos é importante, como no projeto atual, para predição de jogos de futebol a partir de dados, o pré-processamento assume um papel ainda mais vital. <br>
 
@@ -898,11 +910,11 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os resultados dessa hipótese indicam que o Flamengo seria o favorito para vencer a partida, com 65% de probabilidade, enquanto o Palmeiras teria 35%. Esses números foram atribuídos manualmente apenas para testar a hipótese e não refletem a realidade com base em algoritmos preditivos ou dados mais detalhados. O gráfico serve apenas para demonstrar a lógica da hipótese.
 
-##### 4.2.3.4. Hipótese: A Influência de Marcar o Primeiro Gol no Desempenho das Equipes no Brasileirão
+##### 4.2.3.4. Hipótese: A Influência de Marcar o Primeiro Gol no Desempenho das Equipes no Brasileirão ([Notebook Hipótese 3 - Seção 3 ](../notebooks/hipoteses/teams_hipoteses.ipynb))
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Essa hipótese explora se marcar o primeiro gol em uma partida está correlacionado com um desempenho superior no ranking geral das equipes. A análise se baseia no conceito de que sair na frente no placar pode fornecer uma vantagem psicológica e tática para a equipe, criando pressão sobre o adversário e permitindo que o time que abriu o placar ajuste sua estratégia com mais flexibilidade.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; A hipótese propõe que times que marcam o primeiro gol tendem a ter uma maior probabilidade de vitória, o que, em última análise, resulta em uma melhor colocação no ranking. O Fortaleza é citado como exemplo de equipe que frequentemente toma a dianteira no placar, e que, por isso, apresenta um desempenho superior no campeonato. Em contrapartida, o Vitória está entre os times que menos conseguem marcar primeiro, o que reflete em sua colocação mais baixa.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; A hipótese propõe que times que marcam o primeiro gol tendem a ter uma maior probabilidade de vitória, o que, em última análise, resulta em uma *melhor colocação no ranking*. O Fortaleza é citado como exemplo de equipe que frequentemente toma a dianteira no placar, e que, por isso, apresenta um desempenho superior no campeonato. Em contrapartida, o Vitória está entre os times que menos conseguem marcar primeiro, o que reflete em sua colocação mais baixa.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; No entanto, assim como no caso da posse de bola, marcar o primeiro gol não garante automaticamente o sucesso ao final da partida. Fatores como a capacidade de sustentar essa vantagem, a resiliência do adversário, e o planejamento defensivo após a abertura do placar também são essenciais.
 
@@ -947,22 +959,22 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 
 Na tabela `players`, queremos prever a probabilidade de um jogador marcar um gol. Abaixo estão as principais features selecionadas pelo modelo, em ordem de importância:
 
-- **shot_conversion_rate_overall** (Taxa de Conversão de Finalizações: 0.105859):  
+- **shot_conversion_rate_overall**:  
   Mede a porcentagem de finalizações que resultam em gols. Quanto mais eficiente o jogador é em converter chutes em gols, maior a probabilidade dele marcar em futuras oportunidades. Uma alta taxa de conversão indica um jogador letal nas finalizações.
 
-- **min_per_goal_overall** (Minutos por Gol: 0.095433):  
+- **min_per_goal_overall**:  
   Representa o tempo médio, em minutos, que o jogador precisa para marcar um gol. Jogadores que marcam com mais frequência, ou seja, em menos minutos, tendem a ser mais influentes no ataque.
 
-- **sm_goals_scored_total_overall** (Total de Gols Marcados: 0.090072):  
+- **sm_goals_scored_total_overall**:  
   Refere-se ao total de gols que o jogador já marcou na temporada. Mais gols indicam maior probabilidade de marcar novamente.
 
-- **xg_total_overall** (Total de Expected Goals: 0.085555):  
+- **xg_total_overall**:  
   O xG (Expected Goals) estima a probabilidade de um chute resultar em gol. Considera as chances de marcar, ajudando a prever futuras oportunidades de gol.
 
-- **goals_per_90_overall** (Gols por 90 Minutos: 0.064465):  
+- **goals_per_90_overall**:  
   Mede a média de gols que um jogador marca a cada 90 minutos jogados, padronizando o desempenho dos jogadores.
 
-- **rank_in_club_top_scorer** (Posição no Ranking de Artilheiros do Clube: 0.064220):  
+- **rank_in_club_top_scorer**:  
   Refere-se à posição do jogador no ranking dos artilheiros do clube, sendo relevante para prever sua contribuição ofensiva.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas features foram selecionadas com base na sua capacidade de explicar e prever a probabilidade de um jogador marcar um gol, focando nas variáveis mais importantes.
@@ -971,70 +983,49 @@ Na tabela `players`, queremos prever a probabilidade de um jogador marcar um gol
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Na tabela `matches`, nosso objetivo é prever o resultado de uma partida (vitória, empate ou derrota). As principais features selecionadas são:
 
-- **away_ppg** (Pontos Por Jogo da Equipe Visitante: 0.097563):  
+- **away_ppg**:  
   Representa a média de pontos conquistados pela equipe visitante por jogo, indicando seu desempenho fora de casa.
 
-- **home_team_goal_count** (Número de Gols da Equipe Mandante: 0.096299):  
+- **home_team_goal_count**:  
   Refere-se ao número de gols marcados pela equipe da casa, fortemente ligado ao resultado final.
 
-- **away_team_goal_count** (Número de Gols da Equipe Visitante: 0.085862):  
+- **away_team_goal_count**:  
   Contabiliza os gols marcados pela equipe visitante, influenciando diretamente o resultado.
 
-- **home_ppg** (Pontos Por Jogo da Equipe Mandante: 0.063956):  
+- **home_ppg**:  
   Representa a média de pontos obtidos pela equipe da casa, sugerindo alta probabilidade de vitória em casa.
 
-- **average_cards_per_match_pre_match** (Média de Cartões por Partida Antes do Jogo: 0.046174):  
+- **average_cards_per_match_pre_match**:  
   Cartões indicam comportamento indisciplinado, podendo afetar negativamente o desempenho de uma equipe.
 
-- **home_team_possession** (Posse de Bola da Equipe Mandante: 0.040926):  
+- **home_team_possession**:  
   A maior posse de bola sugere controle do jogo, o que aumenta as chances de vitória.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas features foram selecionadas por sua relevância em prever o desfecho de uma partida, capturando diferentes aspectos do jogo.
 
-##### 4.3.2.3 Tabela Teams 1
+##### 4.4.3.5 Tabela Teams ([Notebook Modelo](../notebooks/modelo/teams_predicao.ipynb))
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Assim como na tabela  `players`, na `teams1`, queremos identificar as features mais importantes para prever o resultado das partidas, comparando com a tabela `matches`.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para prever o número de vitórias que uma equipe pode alcançar até o final do campeonato, as features mais relevantes foram selecionadas com base no impacto que elas têm sobre o desempenho geral do time. Abaixo estão as variáveis mais importantes identificadas para a modelagem com o **Random Forest Regressor** e a **Regressão Linear**.
 
-- **average_possession** (Posse de Bola Média: 0.052714):  
-  Mede a porcentagem média de posse de bola da equipe. Uma posse elevada indica controle do jogo.
+- **league_position**:  
+  Reflete a posição atual da equipe na tabela de classificação. Times em posições mais altas geralmente têm maior chance de acumular vitórias restantes no campeonato.
 
-- **league_position_home** (Posição no Campeonato Jogando em Casa: 0.052674):  
-  Representa a posição da equipe no campeonato jogando em casa, sugerindo maior probabilidade de vitória.
+- **points_per_game**:  
+  Mede o número médio de pontos obtidos por jogo ao longo da temporada. Equipes com uma média alta tendem a manter um desempenho consistente até o final.
 
-- **goals_scored_home** (Gols Marcados em Casa: 0.051444):  
-  Mede a capacidade ofensiva da equipe em seu estádio.
+- **goal_difference**:  
+  Representa a diferença entre gols marcados e sofridos. Um saldo de gols positivo sugere maior controle do jogo e maior probabilidade de vitória nas partidas restantes.
 
-- **xg_for_avg_home** (Média de Expected Goals em Casa: 0.041611):  
-  Estima a quantidade média de chances de gol criadas pela equipe em casa.
+- **goals_conceded**:  
+  Mede o número de gols sofridos pela equipe até o momento. Times que sofrem menos gols geralmente têm uma defesa mais sólida, o que aumenta suas chances de vencer jogos futuros.
 
-- **average_possession_home** (Posse de Bola Média em Casa: 0.039723):  
-  Similar à primeira feature, mas focada em jogos em casa.
+- **draws_home**:  
+  Indica o número de empates da equipe quando joga em casa. Empates podem reduzir as chances de vitória, especialmente em partidas em que se espera um desempenho superior.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas features explicam o desempenho das equipes, especialmente em partidas, complementando as classes citadas na tabela `matches`.
+- **shots_on_target**:  
+  Mede o número de finalizações da equipe que foram no alvo. Um maior número de chutes no alvo está fortemente relacionado à capacidade ofensiva e à probabilidade de converter oportunidades em gols.
 
-##### 4.3.2.4 Tabela Teams 2
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Na tabela `teams2`, foram selecionadas as principais variáveis para prever o número de minutos necessários para fazer um gol. Abaixo estão essas variáveis.
-
-- **minutes_per_goal_scored_home** (Minutos por Gol Marcado em Casa: 0.116667):  
-  Representa o tempo médio que a equipe precisa para marcar um gol jogando em casa.
-
-- **goals_conceded_2h_per_match_away** (Gols Sofridos no 2º Tempo por Jogo Fora de Casa: 0.095299):  
-  Indica o número médio de gols sofridos pela equipe no segundo tempo fora de casa.
-
-- **goals_conceded_2h_away** (Total de Gols Sofridos no 2º Tempo Fora de Casa: 0.071368):  
-  Reflete o total de gols sofridos no segundo tempo em jogos fora de casa.
-
-- **shots_off_target_per_match_away** (Chutes Fora do Alvo por Jogo Fora de Casa: 0.051211):  
-  Mede os chutes fora do alvo em partidas fora de casa, indicando eficiência nas finalizações.
-
-- **half_time_points_home** (Pontos ao Intervalo Jogando em Casa: 0.050000):  
-  Mede os pontos acumulados ao final do primeiro tempo em jogos em casa.
-
-- **clean_sheets_2h_overall** (Jogos sem Sofrer Gols no 2º Tempo: 0.050000):  
-  Mede o número de vezes que a equipe evitou sofrer gols no segundo tempo.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas features destacam o desempenho ofensivo e defensivo das equipes, fundamenteis para prever o número de minutos necessários para marcar um gol.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas variáveis fornecem uma visão abrangente do desempenho passado e das chances futuras de vitória de uma equipe. O impacto de fatores como a **posição na liga**, o **saldo de gols** e o **número de pontos por jogo** explicam em grande parte o número de vitórias que uma equipe pode conseguir nas rodadas restantes, e foram fundamentais tanto para o **Random Forest Regressor** quanto para a **Regressão Linear**.
 
 #### 4.3.3 Métricas relacionadas ao modelo
 
@@ -1132,7 +1123,7 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 
 #### 4.3.4.3 Modelo Preditivo Teams
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com relação à tabela teams, o Random Forest Regressor foi escolhido para a predição da hipótese de vitórias até o final do campeonato devido à sua eficácia em lidar com problemas de regressão que envolvem dados numéricos complexos, como a previsão de vitórias ou gols de um time. Esse modelo também foi escolhido por sua capacidade de capturar interações não lineares entre as variáveis e por ser bom na questão de não ter muito overfitting, que é comum quando temos poucos dados, que é o caso das tabelas teams, visto que elas possuem apenas 20 linhas.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com relação à tabela teams, o Random Forest Regressor foi escolhido para a predição da hipótese de vitórias até o final do campeonato ([Notebook Hipótese 3 - Seção 3 ](../notebooks/hipoteses/teams_hipoteses.ipynb)) devido à sua eficácia em lidar com problemas de regressão que envolvem dados numéricos complexos, como a previsão de vitórias ou gols de um time. Esse modelo também foi escolhido por sua capacidade de capturar interações não lineares entre as variáveis e por ser bom na questão de não ter muito overfitting, que é comum quando temos poucos dados, que é o caso das tabelas teams, visto que elas possuem apenas 20 linhas.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O funcionamento do Random Forest Regressor baseia-se na criação de múltiplas árvores de decisão, cada uma treinada em subconjuntos aleatórios dos dados. Ao combinar as previsões dessas várias árvores, o modelo consegue reduzir o impacto de erros que poderiam ocorrer em árvores individuais, resultando em previsões mais precisas e confiáveis. Essa técnica de combinação é geralmente feita pela média das previsões de todas as árvores, o que ajuda a garantir que o modelo capture melhor a variabilidade e os padrões presentes nos dados.
 
@@ -1151,11 +1142,12 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; A segunda hipótese visou prever se um jogador teria probabilidade de marcar um gol durante a partida. Para essa hipótese, foram explorados dois modelos:
 - **XGBoost:** Um algoritmo de boosting que otimiza a performance ajustando os pesos de erros cometidos em iterações anteriores, ideal para problemas de classificação como este.
 - **Random Forest Classificação:** Usado novamente para detectar interações não lineares entre as variáveis e prever a probabilidade de um jogador marcar um gol.
-#### Hipótese 3: Probabilidade de uma equipe vencer o campeonato
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Nesta hipótese, o objetivo foi prever qual equipe teria maior probabilidade de vencer o campeonato ao final da temporada, considerando o desempenho acumulado das equipes ao longo de várias partidas, além de outras variáveis relevantes, como saldo de gols e confrontos diretos.
-- **Random Forest Regressão:** Esse modelo foi utilizado para identificar padrões ao longo do campeonato e prever a equipe vencedora, analisando os fatores que mais influenciam o desempenho final de cada time.
-- **Regressão Logística:** Usada para prever a probabilidade de uma equipe vencer, considerando variáveis como saldo de gols e confrontos diretos.
-<br> </br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Em seguida, serão detalhados com mais profundidade os modelos desenvolvidos para cada hipótese, explicando seu funcionamento, as métricas utilizadas, os hiperparâmetros ajustados e otimizações realizadas, além de uma comparação entre os modelos e a justificativa para a escolha de um modelo específico.
+#### Hipótese 3: Probabilidade de uma equipe vencer partidas até o final do campeonato
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Nesta hipótese, o objetivo foi prever a quantidade de partidas que cada equipe venceria de acordo com as partidas restantes do campeonato, considerando o desempenho acumulado das equipes até o momento da predição, além de outras variáveis relevantes, como saldo de gols e confrontos diretos.
+- **Random Forest Regressor:** Esse modelo foi utilizado para identificar padrões ao longo do campeonato e prever a quantidade partidas que a equipe venceria em relalção às partidas restantes, analisando os fatores que mais influenciam o desempenho em cada partida.
+- **Regressão Logística:** Também usada para prever a quantidade de partidas que uma equipe deve vencer das suas partidas restantes, considerando variáveis como saldo de gols, desempenho ofensivo e defensivo, e confrontos diretos.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Em seguida, serão detalhados com mais profundidade os modelos desenvolvidos para cada hipótese, explicando seu funcionamento, as métricas utilizadas, os hiperparâmetros ajustados e otimizações realizadas, além de uma comparação entre os modelos e a justificativa para a escolha de um modelo específico.
 
 ### 4.4.1 Modelos para Hipótese 1
 
@@ -1259,11 +1251,79 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 #### 4.4.2.4 Conclusão
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; O Random Forest superou o XGBoost ao prever a probabilidade de um jogador marcar um gol. Com uma acurácia mais alta e uma capacidade melhor de identificar tanto os jogadores que marcaram quanto os que não marcaram, o Random Forest demonstrou um desempenho mais robusto. Embora o XGBoost tenha concentrado mais importância em um pequeno conjunto de features, isso resultou em previsões tendenciosas. Por outro lado, o Random Forest distribuiu a importância das variáveis de maneira mais uniforme, o que levou a um desempenho mais eficaz e balanceado para esse problema.
 
-### 4.4.3 Modelos para Hipótese 3
+### 4.4.3 Modelos para Hipótese 3 
 
+[Notebook Modelo](../notebooks/modelo/teams_predicao.ipynb)
 
+#### 4.4.3.1 Hipótese 3: Probabilidade de vencer partidas até o final do campeonato - Random Forest Regressor
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para a hipótese de previsão de quantas partidas um time pode vencer até o final do campeonato ([Notebook Hipótese 3 - Seção 3 ](../notebooks/hipoteses/teams_hipoteses.ipynb)), utilizamos o **Random Forest Regressor**. Este modelo é amplamente aplicado em problemas de regressão, pois combina múltiplas árvores de decisão para melhorar a precisão das previsões, especialmente em cenários com relações não lineares entre as variáveis. Ao utilizar o Random Forest, conseguimos capturar padrões complexos nos dados, levando em consideração variáveis como desempenho prévio, saldo de gols, posição na liga, e confrontos diretos. Isso nos permite prever o número de vitórias até o final da temporada, reduzindo o risco de overfitting e garantindo generalização para novos dados.
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O **Random Forest Regressor** cria várias árvores de decisão baseadas em diferentes subconjuntos dos dados de treino, com a previsão final sendo obtida pela média das previsões das árvores. Isso contribui para a redução da variância do modelo e melhora sua precisão. O modelo também fornece uma estimativa da importância das variáveis, o que permite identificar quais fatores têm maior influência na previsão do número de vitórias. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A escolha do **Random Forest** para este problema foi baseada em sua capacidade de lidar com dados mistos, incluindo variáveis categóricas e numéricas, além de sua boa atuação em cenários com muitas variáveis interdependentes. Ao utilizar o Random Forest, podemos capturar interações entre variáveis, como o impacto de saldo de gols e confrontos diretos sobre o desempenho de uma equipe.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para avaliar o desempenho do modelo, foram utilizadas as seguintes métricas de regressão:
+
+- **MAE (Mean Absolute Error)**: Mede o erro médio absoluto entre as previsões e os valores reais, indicando o quanto as previsões do modelo estão, em média, distantes do número real de vitórias.
+- **MSE (Mean Squared Error)**: Penaliza mais fortemente erros maiores, sendo útil para capturar grandes desvios nas previsões.
+- **RMSE (Root Mean Squared Error)**: A raiz quadrada do MSE, fornecendo uma métrica diretamente comparável aos valores reais das previsões.
+- **R² (Coeficiente de Determinação)**: Mede a proporção da variabilidade dos dados que o modelo consegue explicar. Quanto mais próximo de 1, melhor o ajuste do modelo.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os resultados para o **Random Forest Regressor** foram os seguintes:
+
+- **MAE**: 0.365
+- **MSE**: 0.206
+- **RMSE**: 0.454
+- **R² Score**: 0.881
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Esses resultados indicam que o **Random Forest Regressor** teve um desempenho satisfatório ao prever o número de vitórias até o final do campeonato. O erro médio absoluto (MAE) foi relativamente baixo, sugerindo que, em média, as previsões do modelo foram próximas dos valores reais. Além disso, o R² de 0.881 indica que o modelo conseguiu explicar cerca de 88,1% da variação nos dados, o que demonstra uma boa capacidade de previsão.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para visualizar a importância das variáveis, o **Random Forest Regressor** destacou os seguintes fatores como os mais relevantes:
+
+- **Posição na Liga** (25,5%): Reflete a posição atual do time na tabela de classificação, indicando um forte relacionamento entre a posição do time e suas chances de vencer partidas restantes.
+- **Pontos por Jogo** (24,1%): A média de pontos obtidos por jogo se mostrou uma métrica importante para prever vitórias, uma vez que times mais consistentes tendem a manter um bom desempenho nas rodadas finais.
+- **Saldo de Gols** (24,1%): Equipes com um saldo de gols positivo são mais propensas a manter um bom desempenho nas partidas restantes, evidenciando a eficiência tanto no ataque quanto na defesa.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas variáveis, combinadas com outras como gols sofridos e número de empates, mostraram-se essenciais para prever as vitórias de uma equipe até o final do campeonato.
+
+#### 4.4.3.2 Hipótese 3: Probabilidade de vencer partidas até o final do campeonato - Regressão Linear
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Além do Random Forest, também utilizamos o modelo de **Regressão Linear** para prever o número de vitórias até o final do campeonato. A **Regressão Linear** é um modelo simples e interpretável, que tenta ajustar uma linha reta para prever o número de vitórias com base em variáveis como saldo de gols, partidas jogadas, empates e posição na liga.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A simplicidade da **Regressão Linear** permite uma análise direta dos coeficientes, indicando o impacto de cada variável no resultado. No entanto, diferentemente do **Random Forest**, a Regressão Linear só captura relações lineares entre as variáveis, o que pode limitar sua capacidade em capturar interações complexas entre fatores. Ainda assim, ela oferece uma excelente base para comparação, permitindo entender melhor o impacto isolado de cada variável.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os coeficientes mais relevantes da **Regressão Linear** foram:
+
+- **Posição na Liga** (-0.294): Times em posições mais baixas na tabela tendem a ter menos vitórias nas rodadas restantes.
+- **Empates em Casa** (-0.214): Empates em casa diminuem a probabilidade de vitórias.
+- **Saldo de Gols** (-0.059): Saldo de gols positivo está associado a um maior número de vitórias.
+  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As métricas de desempenho para a **Regressão Linear** foram as seguintes:
+
+- **MAE**: 0.402
+- **MSE**: 0.252
+- **RMSE**: 0.502
+- **R² Score**: 0.854
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Embora a **Regressão Linear** tenha apresentado um desempenho razoável, suas métricas foram ligeiramente inferiores às do **Random Forest Regressor**, especialmente no que diz respeito ao **MAE** e ao **R² Score**. Isso sugere que, apesar de fornecer boas previsões, a Regressão Linear não capturou com a mesma eficácia a complexidade dos dados em comparação ao Random Forest.
+
+#### 4.4.3.3 Comparação dos Modelos
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ao comparar os dois modelos, observamos que o **Random Forest Regressor** superou a **Regressão Linear** em todas as métricas de avaliação. O **Random Forest** conseguiu capturar melhor a complexidade das interações entre as variáveis, o que resultou em previsões mais precisas e um maior **R² Score**, indicando uma maior capacidade de explicação da variabilidade nos dados.
+
+| Métrica            | Random Forest        | Regressão Linear     |
+|--------------------|----------------------|----------------------|
+| **MAE**            | 0.365                | 0.402                |
+| **R² Score**       | 0.881                | 0.854                |
+| **MSE**            | 0.206                | 0.252                |
+| **RMSE**           | 0.454                | 0.502                |
+
+#### 4.4.3.4 Conclusão
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com base nos resultados das métricas e nas análises dos coeficientes e importâncias das variáveis, podemos concluir que, até o momento, o **Random Forest Regressor** foi o modelo mais adequado para prever o número de vitórias de uma equipe até o final do campeonato. Ele apresentou um desempenho mais robusto, com menores erros e um **R² Score** mais elevado, o que indica uma melhor capacidade de generalização e precisão nas previsões.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A **Regressão Linear**, apesar de ser um modelo mais simples e interpretável, apresentou métricas ligeiramente inferiores, especialmente ao lidar com a complexidade dos dados e interações entre as variáveis.
 
 ### 4.5. Avaliação
 ```
@@ -1312,15 +1372,15 @@ Remova este bloco ao final
 
 [8] Preocupação dos brasileiros com o planeta afeta consumo e 73% estão mudando para opções sustentáveis. Disponível em: <https://exame.com/esg/preocupacao-dos-brasileiros-com-o-planeta-afeta-consumo-e-73-estao-mudando-para-opcoes-sustentaveis/>. Acesso em: 14 ago. 2024.
 
-[9]PRIME, G. W. How Location Technology Helps Real Madrid Improve Team Performance. Disponível em: <https://www.geospatialworld.net/prime/case-study/location-and-business-intelligence/how-location-technology-helps-real-madrid-improve-team-performance-2/>. Acesso em: 15 ago. 2024.
+[9] PRIME, G. W. How Location Technology Helps Real Madrid Improve Team Performance. Disponível em: <https://www.geospatialworld.net/prime/case-study/location-and-business-intelligence/how-location-technology-helps-real-madrid-improve-team-performance-2/>. Acesso em: 15 ago. 2024.
 
-[10]THE4. Quais são as cinco forças de Porter da International Business Machines Corporation (IBM)? Disponível em: <https://dcf.fm/pt/products/ibm-porters-five-forces-analysis>. Acesso em: 16 ago. 2024.
+[10] THE4. Quais são as cinco forças de Porter da International Business Machines Corporation (IBM)? Disponível em: <https://dcf.fm/pt/products/ibm-porters-five-forces-analysis>. Acesso em: 16 ago. 2024.
 
-[11]ADRIANA DE LUCA. Pandemia impacta produção de microchips e faz preço de eletroeletrônico subir. Disponível em: <https://www.cnnbrasil.com.br/tecnologia/pandemia-impacta-producao-de-microchips-e-faz-preco-de-eletroeletronico-subir/>. Acesso em: 16 ago. 2024.
+[11] ADRIANA DE LUCA. Pandemia impacta produção de microchips e faz preço de eletroeletrônico subir. Disponível em: <https://www.cnnbrasil.com.br/tecnologia/pandemia-impacta-producao-de-microchips-e-faz-preco-de-eletroeletronico-subir/>. Acesso em: 16 ago. 2024.
 
-[12]Receita da IBM cai 5,4% no 2º trimestre; mas serviços de nuvem crescem 30%. Disponível em: https://www.cnnbrasil.com.br/tecnologia/receita-da-ibm-cai-5-4-no-2-trimestre-mas-servicos-de-nuvem-crescem-30/. Acesso em: 15 ago. 2024.
+[12] Receita da IBM cai 5,4% no 2º trimestre; mas serviços de nuvem crescem 30%. Disponível em: https://www.cnnbrasil.com.br/tecnologia/receita-da-ibm-cai-5-4-no-2-trimestre-mas-servicos-de-nuvem-crescem-30/. Acesso em: 15 ago. 2024.
 
-[13]DatacenterDynamics. Receita da Microsoft Cloud supera 31.8 bilhões de dólares no trimestre. Disponível em: https://www.datacenterdynamics.com/br/not%C3%ADcias/receita-da-microsoft-cloud-supera-318-bilhoes-de-dolares-no-trimestre/. Acesso em: 15 ago. 2024.
+[13] DatacenterDynamics. Receita da Microsoft Cloud supera 31.8 bilhões de dólares no trimestre. Disponível em: https://www.datacenterdynamics.com/br/not%C3%ADcias/receita-da-microsoft-cloud-supera-318-bilhoes-de-dolares-no-trimestre/. Acesso em: 15 ago. 2024.
 
 [14] DatacenterDynamics. Receita da Microsoft Cloud supera 31.8 bilhões de dólares no trimestre. Disponível em: https://www.datacenterdynamics.com/br/not%C3%ADcias/receita-da-microsoft-cloud-supera-318-bilhoes-de-dolares-no-trimestre/. Acesso em: 15 ago. 2024.
 
