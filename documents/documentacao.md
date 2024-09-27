@@ -477,27 +477,25 @@
 
 
 ##### FASE 1<BR>
-- **Responsabilidade:** equipe deve garantir que a plataforma ofereça resultados sejam precisos para que o usuário sinta-se confiante em fazer suas apostas com base nos resultados do modelo. 
+- **Oportunidade:** Explorar a frustração de Rafael para destacar a importância de uma ferramenta que ajuda a melhorar a experiência durante os jogos, após entender as frustrações utilizar materiais de marketing que mostram a precisão do modelo, incluindo depoimentos de outros usuários que tiveram sucesso, para mostrar para Rafael que existe um jeito de parar com suas frustrações.
+- **Responsabilidade:** A equipe deve garantir que as previsões apresentadas são precisas e confiáveis desde o primeiro contato. Isso ajuda Rafael a sentir confiança ao usar a plataforma para suas apostas. <BR></br>
+#### FASE 2<BR>
+- **Oportunidade:** Utilizar a curiosidade inicial de Rafael para incentivá-lo a explorar mais profundamente a plataforma, com convites para testar previsões personalizadas. Como mostrar para ele como utilizar a personalização da plataforma. Por exemplo mostrar que ele pode ver a previsão só do time dele favorito ou de seu jogador favorito 
+- **Responsabilidade 1:**  Garantir que o processo de onboarding é claro, intuitivo e suficientemente informativo para converter o interesse de Rafael em confiança na plataforma.
+- **Responsabilidade 2:** Desenvolver materiais de suporte (tutoriais, FAQs, vídeos explicativos) que auxiliem Rafael a entender como navegar e utilizar a plataforma de maneira eficiente.<br></br>
+#### FASE 3<BR>
+- **Oportunidade:** Apresentar exemplos de previsões acertadas para motivar Rafael a utilizar mais a plataforma e seguir as recomendações.
+- **Responsabilidade:**  A equipe deve garantir que a plataforma seja fácil de usar, com um layout claro e sem complicações, para que Rafael não se sinta frustrado ao tentar encontrar informações. <BR>
+#### FASE 4
+- **Oportunidade:** Fornecer sugestões de apostas com base no perfil de Rafael e no histórico de previsões, ajudando-o a tomar decisões mais assertivas durante os jogos.
+- **Responsabilidade:** A equipe deve garantir que as sugestões de apostas sejam personalizadas com base no comportamento e preferências de Rafael, proporcionando uma experiência única e relevante. Por exemplo apenas mostrar previsões dos jogos do São Paulo. <BR>
+#### FASE 5
+- **Oportunidade:** Enviar notificações personalizadas sobre novas previsões, jogos do São Paulo e outras oportunidades de apostas que interessam a Rafael.
+- **Responsabilidade 1:** Desenvolver estratégias para manter Rafael engajado, como enviar atualizações regulares, alertas de novas funcionalidades e oportunidades de apostas personalizadas.
+- **Responsabilidade 2:** Coletar feedback de Rafael para entender melhor suas necessidades e continuar aprimorando a plataforma com base nas suas sugestões.
 
-##### FASE 2 <BR>
-- **Oportunidade:**  Aproveitar o momento de curiosidade de Rafael para fornecer uma experiência de onboarding. 
-- **Responsabilidade:** Assegurar que a plataforma tenha um processo de onboarding eficiente, com um tour guiado ou demonstração que mostre os benefícios e a precisão do modelo de previsão, convertendo a curiosidade de Rafael em confiança no produto.
 
-##### FASE 3 <BR>
-- **Oportunidade:** Mostrar a precisão das previsões passadas, destacando casos de sucesso e comparando previsões anteriores com resultados reais, para que Rafael sinta-se seguro em suas futuras apostas.
-- **Responsabilidade:** Fornecer uma plataforma fácil de entender, fazendo com que ele não se sinta frustado por não estar conseguindo navegando. 
-
-##### FASE 4 <BR>
-- **Oportunidade:** durante os jogos, sugerir apostas com menor risco com base nas previsões e no histórico de resultados, ajudando Rafael a aumentar suas chances de ganhar e a reduzir a frustração de perder.
-- **Responsabilidade:** equipe deve garantir que as sugestões sejam recomendada com base no perfil de cada usuário. 
-
-##### FASE 5 <BR>
-- **Responsabilidade:** Desenvolver estratégias para manter Rafael engajado, como enviar notificações personalizadas de novas oportunidades de apostas ou sobre as previsões dos jogos do São Paulo.
-
-
-&nbsp;&nbsp;&nbsp;&nbsp;A jornada de Rafael Silva revela a importância de uma experiência personalizada e assertiva em plataformas de previsão de jogos de futebol. O ponto central é que Rafael não busca apenas previsões precisas; ele deseja uma solução que mitigue sua ansiedade em momentos críticos, como assistir aos jogos do São Paulo e apostar com os amigos. A plataforma não só precisa entregar previsões confiáveis, mas também oferecer uma interface intuitiva e acessível, que permita a Rafael sentir-se confiante e bem-sucedido em suas apostas.
-
-&nbsp;&nbsp;&nbsp;&nbsp;A transição emocional de frustração para satisfação demonstra que o verdadeiro valor da plataforma está em como ela melhora a experiência geral de Rafael com o futebol, reforçando sua confiança e proporcionando momentos de alegria. Para atingir esse resultado, a plataforma deve continuar aprimorando a precisão das previsões e considerar a personalização das análises, focando nas preferências do usuário, como Rafael, que se interessa particularmente pelos jogos do São Paulo. Assim, a jornada de Rafael não só serve como uma validação do impacto positivo da plataforma, mas também destaca áreas-chave para seu contínuo desenvolvimento e sucesso.
+&nbsp;&nbsp;&nbsp;&nbsp;A transição emocional de frustração para satisfação demonstra que o verdadeiro valor da plataforma está em como ela melhora a experiência geral de Rafael com o futebol, reforçando sua confiança e proporcionando momentos de alegria. Para atingir esse resultado, a plataforma deve continuar aprimorando a precisão das previsões e considerar a personalização das análises, isso poderia ser feito por uma interface que apresente apenas jogos "favoritos" , no caso do Rafael, seria colocados todas as previsões dos jogos do São Paulo. Assim, a jornada de Rafael não só serve como uma validação do impacto positivo da plataforma, mas também destaca áreas-chave para seu contínuo desenvolvimento e sucesso.
 
 
 #### 4.1.8 Política de Privacidade
@@ -1133,7 +1131,7 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 
 ### 4.4. Comparação de Modelos
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Durante o projeto, foram exploradas diferentes hipóteses relacionadas ao desempenho de equipes e jogadores, com o objetivo de prever as probabilidades de eventos dentro de uma partida de futebol. Para cada hipótese, foram desenvolvidos diferentes modelos, avaliando seus hiperparâmetros e métricas com o intuito de comparar o desempenho e selecionar o modelo com a melhor precisão. Assim, as hipóteses e suas respectivas métricas são:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Durante o projeto, foram exploradas diferentes hipóteses relacionadas ao desempenho de equipes e jogadores, com o objetivo de prever as probabilidades de eventos dentro de uma partida de futebol. Para cada hipótese, desenvolvemos diversos modelos, escolhidos com base em autoestudos e palestras, onde foram mencionados modelos adequados para previsões. Avaliamos os hiperparâmetros e as métricas de cada modelo com o intuito de comparar o desempenho e selecionar aquele com a melhor precisão. A seguir, apresentamos as hipóteses testadas e suas respectivas métricas:
 #### Hipótese 1: Probabilidade do time vencer (Matches)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta hipótese, buscou-se prever se uma equipe venceria uma partida com base em características relevantes, como desempenho anterior, estatísticas dos jogadores e condições da partida. Dois modelos foram desenvolvidos para essa hipótese: 
 - **Random Forest Classificação:** Focado em identificar padrões complexos e interações entre as variáveis para prever a probabilidade de vitória de um time.
