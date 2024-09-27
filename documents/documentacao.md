@@ -403,19 +403,19 @@
 
 
 <div align="center">
- <sub>Figura 5 - Persona 1 (Rafael Silva)</sub>
+ <sub>Figura 6 - Persona 1 (Rafael Silva)</sub>
 <img src="../assets/1.png" alt="Persona 1 (Rafael Silva)">
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
 <div align="center">
- <sub>Figura 6 - Persona 2 (Ryan Ramos)</sub>
+ <sub>Figura 7 - Persona 2 (Ryan Ramos)</sub>
 <img src="../assets/2.png" alt="Persona 2 (Ryan Ramos)">
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
 <div align="center">
- <sub>Figura 7 - Persona 3 (Ricardo Lenz)</sub>
+ <sub>Figura 8 - Persona 3 (Ricardo Lenz)</sub>
 <img src="../assets/3.png" alt="Persona 3 (Ricarod Lenz)">
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
@@ -901,7 +901,7 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para realizar essa análise, foi gerado um gráfico que ilustra visualmente as probabilidades de vitória entre os dois times, com base na hipótese. A probabilidade de 65% foi atribuída ao Flamengo, enquanto 35% foi atribuída ao Palmeiras. Esses valores foram sugeridos apenas para testar a hipótese e não resultam de um modelo preditivo.
 
 <div align="center">
-<sub>Figura 18 - Gráfico de Probabilidade de Vitória - Flamengo x Palmeiras</sub>
+<sub>Figura 17 - Gráfico de Probabilidade de Vitória - Flamengo x Palmeiras</sub>
 <br>
 <img src="../assets/graficos/grafico_hipotese_matche.png" alt="Probabilidade de vitória Flamengo x Palmeiras">
 <br>
@@ -919,7 +919,7 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; No entanto, assim como no caso da posse de bola, marcar o primeiro gol não garante automaticamente o sucesso ao final da partida. Fatores como a capacidade de sustentar essa vantagem, a resiliência do adversário, e o planejamento defensivo após a abertura do placar também são essenciais.
 
 <div align="center">
-<sub>Figura XX - Gráfico da Influência de Marcar o Primeiro Gol X Desempenho das Equipes no Brasileirão</sub>
+<sub>Figura 18 - Gráfico da Influência de Marcar o Primeiro Gol X Desempenho das Equipes no Brasileirão</sub>
 <br>
 <img src="../assets/graficos/grafico2_teams.png" alt="A Influência de Marcar o Primeiro Gol X Desempenho das Equipes no Brasileirão">
 <br>
@@ -1060,7 +1060,7 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dentro dos modelos supervisionados, também analisamos algumas opções que não se encaixam bem no nosso projeto. Entre eles, consideramos e descartamos as redes neurais, o k-Nearest Neighbors (k-NN), a regressão linear e a regressão logística. A seguir, explicaremos os motivos pelos quais esses modelos não foram considerados escolhidos para o nosso projeto.
 
 <div align="center">
-<sub>Figura 18 - Algoritmo de Classificação e Regressão</sub>
+<sub>Figura 19 - Algoritmo de Classificação e Regressão</sub>
 <br>
 <img src="../assets/secao_4.3/Aprendizado-supervisionada.png" alt="Algoritmo de Classificação e Regressão">
 <br>
@@ -1112,7 +1112,7 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Por fim, o processo de análise das features mais importantes revelou que variáveis como chutes a gol, posse de bola e cartões são as mais influentes na previsão do resultado de uma partida. Isso proporciona uma visão estratégica de quais aspectos podem ser mais decisivos para a performance de um time, permitindo melhorar o modelo e fornecer previsões mais confiáveis para futuras análises de partidas.
 
 <div align="center">
-<sub>Figura 19 - Gráfico das principais features - Tabela Matches</sub>
+<sub>Figura 20 - Gráfico das principais features - Tabela Matches</sub>
 <br>
 <img src="../assets/secao_4.3/features-matches.png" alt="Gráfico das princiapis features">
 <br>
@@ -1178,7 +1178,7 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A matriz de confusão é apresentada a seguir, mostrando as previsões versus os valores reais. Ela indica quantas vezes o modelo acertou ou errou cada classe:
 
 <div align="center">
-<sub>Figura 20 - Matriz de Confusão - Tabela Matches</sub>
+<sub>Figura 21 - Matriz de Confusão - Tabela Matches</sub>
 <br>
 <img src="../assets/secao_4.4/confusao_match.png" alt="Matriz de Confusão - Tabela Matches">
 <br>
@@ -1200,7 +1200,7 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com esses ajustes, os resultados das métricas foram os seguintes:
 
 <div align="center">
-<sub>Figura 21 - Matriz de Confusão com Hiperparâmetros - Tabela Matches</sub>
+<sub>Figura 22 - Matriz de Confusão com Hiperparâmetros - Tabela Matches</sub>
 <br>
 <img src="../assets/secao_4.4/confusao_hiper_match.png" alt="Matriz de Confusão com Hiperparâmetros - Tabela Matches">
 <br>
@@ -1219,7 +1219,7 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para complementar a avaliação do modelo, a **Curva ROC** e a **AUC** foram analisadas. A Curva ROC (Receiver Operating Characteristic) ilustra a relação entre a taxa de verdadeiros positivos (sensibilidade) e a taxa de falsos positivos para diferentes limiares de classificação, demonstrando o desempenho do modelo na distinção entre as classes. A AUC (Área sob a Curva ROC) quantifica essa capacidade de discriminação do modelo; quanto maior o valor da AUC, melhor o modelo é em distinguir entre as classes.
 
 <div align="center">
-<sub>Figura 22 - Curva ROC - Tabela Matches</sub>
+<sub>Figura 23 - Curva ROC - Tabela Matches</sub>
 <br>
 <img src="../assets/secao_4.4/curva_roc_matches.png" alt="Curva ROC - Tabela Matches">
 <br>
@@ -1239,7 +1239,7 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A imagem mostra alguns resultados das métricas selecionadas:
 
 <div align="center">
-<sub>Figura 23 - Resultados das métricas - Tabela Matches</sub>
+<sub>Figura 24 - Resultados das métricas - Tabela Matches</sub>
 <br>
 <img src="../assets/secao_4.4/metricas.png" alt="Métricas - Tabela Matches">
 <br>
@@ -1261,7 +1261,7 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com os ajustes, os resultados das métricas obtidos acabaram sendo menores:
 
 <div align="center">
-<sub>Figura 24 - Métricas com Hiperparâmetros - Tabela Matches</sub>
+<sub>Figura 25 - Métricas com Hiperparâmetros - Tabela Matches</sub>
 <br>
 <img src="../assets/secao_4.4/metricas_hiper.png" alt="Matriz de Confusão com Hiperparâmetros - Tabela Matches">
 <br>
@@ -1277,7 +1277,7 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Por fim, aplicamos na avaliação do modelo, a **Curva ROC** e a **AUC**. A Curva ROC (Receiver Operating Characteristic) mostra a relação entre a taxa de verdadeiros positivos e a taxa de falsos positivos para diferentes limiares de classificação, demonstrando o desempenho do modelo na distinção entre as classes. A AUC (Área sob a Curva ROC) quantifica essa capacidade de discriminação do modelo; quanto maior o valor da AUC, melhor o modelo é em distinguir entre as classes.
 
 <div align="center">
-<sub>Figura 25 - Curva ROC e AUC - Tabela Matches</sub>
+<sub>Figura 26 - Curva ROC e AUC - Tabela Matches</sub>
 <br>
 <img src="../assets/secao_4.4/roc_auc_rl.png" alt="Curva ROC - Tabela Matches">
 <br>
@@ -1332,15 +1332,38 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A otimização dos hiperparâmetros foi uma parte do processo para melhorar a performance do Random Forest. Inicialmente, o modelo foi treinado com parâmetros padrão, mas, para maximizar o desempenho, diferentes valores de hiperparâmetros foram testados. Entre os principais ajustes estavam o número de árvores (n_estimators), que influencia diretamente a robustez do modelo, e a profundidade máxima das árvores (max_depth), que controla a complexidade das árvores. Também foram ajustados o número mínimo de amostras para dividir um nó (min_samples_split) e o número mínimo de amostras em cada nó folha (min_samples_leaf) para evitar árvores muito específicas e prevenir o overfitting. Para encontrar a melhor combinação de hiperparâmetros, foi utilizada a técnica Grid Search com validação cruzada, que testa várias combinações e identifica a que maximiza as métricas de avaliação, garantindo o equilíbrio entre a complexidade do modelo e sua capacidade de generalização.
 
 #### 4.4.2.2 Hipótese 2: Probabilidade de um jogador marcar um gol (Players) - XGBoost
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Ainda dentro da segunda hipótese, foi desenvolvido outro modelo, no notebook players_predicao_XGBoost.ipynb, utilizando o algoritmo XGBoost. O objetivo, assim como no modelo anterior, foi prever a probabilidade de um jogador marcar um gol em uma partida. O XGBoost é um algoritmo de boosting, no qual várias árvores de decisão são treinadas sequencialmente, sendo que cada nova árvore tenta corrigir os erros cometidos pelas anteriores, melhorando a precisão do modelo. No código, foram eliminadas features redundantes e os dados foram escalados antes do treinamento para garantir que as variáveis estivessem na mesma escala.<br></br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O modelo foi treinado com o conjunto de dados dividido em treino e teste, e os principais hiperparâmetros ajustados foram a regularização L1 (alpha), regularização L2 (lambda), além de subsample (80% dos dados por árvore) e colsample_bytree (50% das features por árvore). O parâmetro max_depth foi definido como 3, a fim de evitar o overfitting, e a métrica de avaliação utilizada foi a log loss, que penaliza previsões com baixa confiança, sendo apropriada para problemas de classificação binária.<br></br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Ainda dentro da segunda hipótese, foi desenvolvido outro modelo, no notebook `players_predicao_XGBoost.ipynb`, utilizando o algoritmo XGBoost. O objetivo, assim como no modelo anterior, foi prever a probabilidade de um jogador marcar um gol em uma partida. O XGBoost é um algoritmo de boosting, no qual várias árvores de decisão são treinadas sequencialmente, sendo que cada nova árvore tenta corrigir os erros cometidos pelas anteriores, melhorando a precisão do modelo. No código, foram eliminadas features redundantes e os dados foram escalados antes do treinamento para garantir que as variáveis estivessem na mesma escala.<br></br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O modelo foi treinado com o conjunto de dados dividido em treino e teste, e os principais hiperparâmetros ajustados foram a regularização L1 (alpha), regularização L2 (lambda), além de subsample (80% dos dados por árvore) e `colsample_bytree` (50% das features por árvore). O parâmetro max_depth foi definido como 3, a fim de evitar o overfitting, e a métrica de avaliação utilizada foi a log loss, que penaliza previsões com baixa confiança, sendo apropriada para problemas de classificação binária.<br></br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os resultados desse modelo indicaram uma acurácia de 41,24% e acurácia balanceada de 50%, o que sugere dificuldades em diferenciar entre jogadores que marcaram e não marcaram gols. A precisão para a classe "1" (marcar gol) foi de 41%, com um recall de 100%, o que significa que todos os jogadores que marcaram foram identificados, mas com muitos falsos positivos. Para a classe "0" (não marcar gol), o recall foi 0%, mostrando que o modelo falhou completamente em identificar esses jogadores. Isso é evidenciado pela matriz de confusão, que apresentou 0 verdadeiros negativos e 73 verdadeiros positivos, indicando que todas as previsões foram feitas para a classe "marcar gol".<br></br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As features mais importantes no modelo foram shot_conversion_rate_overall (30,70%) e goals_per_90_home (18,82%), ambas ligadas ao desempenho ofensivo dos jogadores. Isso sugere que o modelo priorizou previsões de gols, o que pode ter causado um viés na previsão apenas da classe "1".
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As features mais importantes no modelo foram shot_conversion_rate_overall (30,70%) e `goals_per_90_home` (18,82%), ambas ligadas ao desempenho ofensivo dos jogadores. Isso sugere que o modelo priorizou previsões de gols, o que pode ter causado um viés na previsão apenas da classe "1".
 
 
 #### 4.4.2.3 Comparação entre as métricas dos modelos da Hipótese 2
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ao comparar os dois modelos desenvolvidos para prever a probabilidade de um jogador marcar um gol, podemos observar diferenças marcantes em suas métricas de desempenho. **XGBoost** apresentou uma acurácia de 41,24% e uma acurácia balanceada de 50%. O modelo teve um recall de 100% para a classe "1" (jogadores que marcaram gols), identificando corretamente todos os jogadores que marcaram. No entanto, isso resultou em muitos falsos positivos, com uma precisão de apenas 41% para essa classe. Para a classe "0" (não marcar gol), o recall foi de 0%, ou seja, o modelo não conseguiu identificar nenhum jogador que não marcou gols. A matriz de confusão mostrou 73 verdadeiros positivos e 0 verdadeiros negativos, evidenciando o viés do modelo em prever quase exclusivamente a classe "1". Além disso, as distribuições das features tiveram uma importância muito mais concentrada no XGBoost, indicando que o modelo se apoiou fortemente em poucas variáveis.<br></br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Random Forest** apresentou uma boa acurácia de 88,14%, com um desempenho mais equilibrado entre as classes. Para a classe "0", o recall foi de 58%, demonstrando que o modelo identificou corretamente a maioria dos jogadores que não marcaram gols. Para a classe "1", o recall foi de 100%, com uma precisão de 62%. A matriz de confusão mostrou 60 verdadeiros negativos e 73 verdadeiros positivos. Comparado ao XGBoost, o Random Forest distribuiu melhor a importância das features, resultando em um modelo menos dependente de poucas variáveis e mais equilibrado em suas previsões.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Essa tabela resume as principais métricas de desempenho dos dois modelos, permitindo uma comparação direta dos resultados.
+
+<div align="center">
+<sub>Quadro 03 - Quadro com a comparação das Métricas </sub>
+</div>
+<br>
+
+
+| Métrica            | Random Forest        | XGBoost   |
+|--------------------|----------------------|-----------------------|
+| *Acurácia*       | 84,75%               | 41,24%                |
+| *Acurácia Balanceada* | 85,39%               | 50%        |
+| *Precisão (Classe 0)* |  91%               | 0%                   |
+| *Precisão (Classe 1)* | 77%              | 41%                |
+| *Recall (Classe 0)*   | 82%                 | 0%                   |
+| *Recall (Classe 1)*   |  89%                 | 100%                  |
+| *F1-Score (Classe 0)* | 86%                 | 0%                 |
+| *F1-Score (Classe 1)* | 83%                | 58%                   |
+|
+<div align="center">
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
 
 #### 4.4.2.4 Conclusão
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; O Random Forest superou o XGBoost ao prever a probabilidade de um jogador marcar um gol. Com uma acurácia mais alta e uma capacidade melhor de identificar tanto os jogadores que marcaram quanto os que não marcaram, o Random Forest demonstrou um desempenho melhor. Embora o XGBoost tenha concentrado mais importância em um pequeno conjunto de features, isso resultou em previsões tendenciosas. Por outro lado, o Random Forest distribuiu a importância das variáveis de maneira mais uniforme, o que levou a um desempenho mais eficaz e balanceado para esse problema.
