@@ -1296,7 +1296,7 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 
 <div align="center">
 <sub>Quadro 02 - Quadro com a comparação das Métricas </sub>
-</div>
+
 <br>
 
 
@@ -1346,7 +1346,7 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 
 <div align="center">
 <sub>Quadro 03 - Quadro com a comparação das Métricas </sub>
-</div>
+
 <br>
 
 
