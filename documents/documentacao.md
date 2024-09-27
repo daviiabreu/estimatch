@@ -1131,7 +1131,7 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 
 ### 4.4. Comparação de Modelos
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Durante o projeto, foram exploradas diferentes hipóteses relacionadas ao desempenho de equipes e jogadores, com o objetivo de prever as probabilidades de eventos dentro de uma partida de futebol. Para cada hipótese, foram desenvolvidos diferentes modelos, avaliando seus hiperparâmetros e métricas com o intuito de comparar o desempenho e selecionar o modelo com a melhor precisão. Assim, as hipóteses e suas respectivas métricas são:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Durante o projeto, foram exploradas diferentes hipóteses relacionadas ao desempenho de equipes e jogadores, com o objetivo de prever as probabilidades de eventos dentro de uma partida de futebol. Para cada hipótese, desenvolvemos diversos modelos, escolhidos com base em autoestudos e palestras, onde foram mencionados modelos adequados para previsões. Avaliamos os hiperparâmetros e as métricas de cada modelo com o intuito de comparar o desempenho e selecionar aquele com a melhor precisão. A seguir, apresentamos as hipóteses testadas e suas respectivas métricas:
 #### Hipótese 1: Probabilidade do time vencer (Matches)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta hipótese, buscou-se prever se uma equipe venceria uma partida com base em características relevantes, como desempenho anterior, estatísticas dos jogadores e condições da partida. Dois modelos foram desenvolvidos para essa hipótese: 
 - **Random Forest Classificação:** Focado em identificar padrões complexos e interações entre as variáveis para prever a probabilidade de vitória de um time.
