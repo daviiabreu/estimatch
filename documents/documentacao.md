@@ -1298,7 +1298,6 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 
 <div align="center">
 <sub>Quadro 02 - Quadro com a comparação das Métricas </sub>
-
 <br>
 
 
@@ -1321,6 +1320,8 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
+</div>
+
 #### 4.4.1.4 Conclusão
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ao comparar ambos os modelos, o Random Forest destacou-se ao prever vitórias do time da casa (classe "2"), apresentando métricas de recall e precisão mais elevadas do que a Regressão Logística. A habilidade do Random Forest de lidar melhor com a complexidade dos dados e distribuir a importância das variáveis de forma mais uniforme reforça sua robustez como modelo. Apesar de a Regressão Logística ter obtido um bom valor de AUC, ela apresentou dificuldades em generalizar adequadamente para todas as classes, especialmente após o ajuste dos hiperparâmetros. Assim, o Random Forest mostrou-se a opção mais equilibrada e eficaz para prever o resultado das partidas, particularmente no que se refere à identificação de vitórias do time da casa e empates.
 
@@ -1333,9 +1334,32 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Na segunda hipótese ([Notebook Hipótese 2 - Seção 1 ](../notebooks/hipoteses/players_hipoteses.ipynb)), referente à probabilidade de um jogador marcar um gol, foi implementado, no notebook players_predicao.ipynb, um modelo de classificação utilizando o algoritmo Random Forest. O objetivo foi prever a probabilidade de um jogador marcar um gol durante uma partida. Esse método consiste na criação de várias árvores de decisão, cada uma treinada com diferentes subconjuntos do dataset. A previsão final é feita combinando as predições de todas as árvores, garantindo maior robustez ao modelo e reduzindo o risco de overfitting, comum quando o modelo aprende excessivamente com os dados de treino e não generaliza bem em novos dados. Esse modelo foi treinado com dados de desempenho dos jogadores, utilizando como variável alvo a indicação de se o jogador marcou um gol (1) ou não (0).<br></br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A preparação dos dados incluiu a remoção de colunas irrelevantes, como o nome completo dos jogadores e a contagem bruta de gols. Os dados foram divididos em conjuntos de treino (70%) e teste (30%), e foi aplicada a padronização utilizando o StandardScaler para garantir que todas as variáveis estivessem na mesma escala, o que facilita o processamento uniforme das informações pelo modelo. Após o treinamento, o modelo foi utilizado para realizar previsões, exemplificado pela função predict_player_goal(), que recebe o ID de um jogador, verifica suas características e calcula a probabilidade de ele marcar um gol com base no modelo treinado.<br></br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para avaliar a performance do modelo, foram utilizadas várias métricas. A acurácia de 84,75% indicou que, no geral, o modelo apresentou boas previsões. Contudo, como o número de jogadores que não marcam gols é maior que o de jogadores que marcam, a acurácia balanceada de 85,39% foi relevante, pois ajustou a acurácia considerando o desbalanceamento entre as classes, garantindo que o modelo tivesse um bom desempenho tanto na classe dos jogadores que marcam quanto na dos que não marcam gols.<br></br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A precisão de 91% para "não marcar gol" mostrou que o modelo acerta bem nessa classe, enquanto a precisão de 77% para "marcar gol" revelou alguns falsos positivos, possivelmente devido à maior quantidade de exemplos de jogadores que não marcam gols. O recall de 82% para "não marcar gol" e de 89% para "marcar gol" demonstrou que o modelo identificou corretamente a maioria dos jogadores, embora ainda houvesse falsos positivos na classe "marcar gol". O F1-score de 86% para "não marcar" e 83% para "marcar" refletiu um bom equilíbrio entre precisão e recall. A matriz de confusão indicou 19 falsos positivos e 8 falsos negativos, evidenciando um desempenho sólido, mas com margem para melhorias na classe "marcar gol".<br></br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A otimização dos hiperparâmetros foi uma parte do processo para melhorar a performance do Random Forest. Inicialmente, o modelo foi treinado com parâmetros padrão, mas, para maximizar o desempenho, diferentes valores de hiperparâmetros foram testados. Entre os principais ajustes estavam o número de árvores (n_estimators), que influencia diretamente a robustez do modelo, e a profundidade máxima das árvores (max_depth), que controla a complexidade das árvores. Também foram ajustados o número mínimo de amostras para dividir um nó (min_samples_split) e o número mínimo de amostras em cada nó folha (min_samples_leaf) para evitar árvores muito específicas e prevenir o overfitting. Para encontrar a melhor combinação de hiperparâmetros, foi utilizada a técnica Grid Search com validação cruzada, que testa várias combinações e identifica a que maximiza as métricas de avaliação, garantindo o equilíbrio entre a complexidade do modelo e sua capacidade de generalização.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para avaliar a performance do modelo, foram utilizadas várias métricas. A acurácia de 84,42% indicou que, no geral, o modelo apresentou boas previsões. Contudo, como o número de jogadores que não marcam gols é maior que o de jogadores que marcam, a acurácia balanceada de 85,18% foi relevante, pois ajustou a acurácia considerando o desbalanceamento entre as classes, garantindo que o modelo tivesse um bom desempenho tanto na classe dos jogadores que marcam quanto na dos que não marcam gols.<br></br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A precisão de 92% para "não marcar gol" mostrou que o modelo acerta bem nessa classe, enquanto a precisão de 77% para "marcar gol" revelou alguns falsos positivos, possivelmente devido à maior quantidade de exemplos de jogadores que não marcam gols. O recall de 80% para "não marcar gol" e de 90% para "marcar gol" demonstrou que o modelo identificou corretamente a maioria dos jogadores, embora ainda houvesse falsos positivos na classe "marcar gol". O F1-score de 86% para "não marcar" e 83% para "marcar" refletiu um bom equilíbrio entre precisão e recall. A matriz de confusão indicou 19 falsos positivos e 8 falsos negativos, evidenciando um desempenho sólido, mas com margem para melhorias na classe "marcar gol".<br></br>
+<div align="center">
+<sub>Figura 27 - Métricas - Tabela Players</sub>
+<br>
+<img src="../assets/RFplayers.jpeg" alt="Tabela Métricas">
+<br>
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+<br></br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Além disso, a curva ROC do modelo apresentou uma AUC de 0.85, evidenciando boa discriminação entre as classes "marcar" e "não marcar gol". A distância da curva em relação à linha de aleatoriedade (AUC = 0.5) reforça que o modelo tem uma boa capacidade de prever corretamente ambas as classes.
+<br><br>
+<div align="center">
+<sub>Figura 28 - Curva ROC - Tabela Players</sub>
+<br>
+<img src="../assets/ROCRF.jpeg" alt="Tabela Métricas">
+<br>
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para otimizar os hiperparâmetros, utilizamos a técnica de Grid Search com Validação Cruzada, que testa diferentes combinações de valores para encontrar a configuração ideal do modelo com base nas métricas de performance. Os hiperparâmetros testados foram: 
+<br>
+{'n_estimators': [100, 200, 300], 'max_depth': [None, 10, 20, 30], 'min_samples_split': [2, 5, 10], 'min_samples_leaf': [1, 2, 4], 'bootstrap': [True, False]}. A validação cruzada foi realizada com cv=5.
+O modelo apresentou overfitting significativo, indicando que a configuração dos hiperparâmetros ajustou-se demais aos dados de treino, comprometendo sua generalização para novos dados. Isso é evidenciado pela discrepância entre as métricas de treino e teste, o que sugere a necessidade de ajustes adicionais ou a consideração de outras técnicas de regularização para evitar o excesso de ajuste.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A otimização dos hiperparâmetros foi uma parte do processo para melhorar a performance do Random Forest. Inicialmente, o modelo foi treinado com parâmetros padrão, mas, para maximizar o desempenho, diferentes valores de hiperparâmetros foram testados. Entre os principais ajustes estavam o número de árvores (n_estimators) , que influencia diretamente a robustez do modelo, e a profundidade máxima das árvores (max_depth), que controla a complexidade das árvores. Também foram ajustados o número mínimo de amostras para dividir um nó (min_samples_split) e o número mínimo de amostras em cada nó folha (min_samples_leaf) para evitar árvores muito específicas e prevenir o overfitting. <br>
+
 
 #### 4.4.2.2 Hipótese 2: Probabilidade de um jogador marcar um gol (Players) - XGBoost
 
@@ -1349,7 +1373,7 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 
 #### 4.4.2.3 Comparação entre as métricas dos modelos da Hipótese 2
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ao comparar os dois modelos desenvolvidos para prever a probabilidade de um jogador marcar um gol, podemos observar diferenças marcantes em suas métricas de desempenho. **XGBoost** apresentou uma acurácia de 41,24% e uma acurácia balanceada de 50%. O modelo teve um recall de 100% para a classe "1" (jogadores que marcaram gols), identificando corretamente todos os jogadores que marcaram. No entanto, isso resultou em muitos falsos positivos, com uma precisão de apenas 41% para essa classe. Para a classe "0" (não marcar gol), o recall foi de 0%, ou seja, o modelo não conseguiu identificar nenhum jogador que não marcou gols. A matriz de confusão mostrou 73 verdadeiros positivos e 0 verdadeiros negativos, evidenciando o viés do modelo em prever quase exclusivamente a classe "1". Além disso, as distribuições das features tiveram uma importância muito mais concentrada no XGBoost, indicando que o modelo se apoiou fortemente em poucas variáveis.<br></br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Random Forest** apresentou uma boa acurácia de 88,14%, com um desempenho mais equilibrado entre as classes. Para a classe "0", o recall foi de 58%, demonstrando que o modelo identificou corretamente a maioria dos jogadores que não marcaram gols. Para a classe "1", o recall foi de 100%, com uma precisão de 62%. A matriz de confusão mostrou 60 verdadeiros negativos e 73 verdadeiros positivos. Comparado ao XGBoost, o Random Forest distribuiu melhor a importância das features, resultando em um modelo menos dependente de poucas variáveis e mais equilibrado em suas previsões.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Random Forest** apresentou uma boa acurácia de 84,42%, com um desempenho mais equilibrado entre as classes. Para a classe "0", o recall foi de 80%, demonstrando que o modelo identificou corretamente a maioria dos jogadores que não marcaram gols. Para a classe "1", o recall foi de 90%, com uma precisão de 62%. A matriz de confusão mostrou 60 verdadeiros negativos e 73 verdadeiros positivos. Comparado ao XGBoost, o Random Forest distribuiu melhor a importância das features, resultando em um modelo menos dependente de poucas variáveis e mais equilibrado em suas previsões.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Essa tabela resume as principais métricas de desempenho dos dois modelos, permitindo uma comparação direta dos resultados.
 
@@ -1361,17 +1385,19 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 
 | Métrica            | Random Forest        | XGBoost   |
 |--------------------|----------------------|-----------------------|
-| *Acurácia*       | 84,75%               | 41,24%                |
-| *Acurácia Balanceada* | 85,39%               | 50%        |
-| *Precisão (Classe 0)* |  91%               | 0%                   |
+| *Acurácia*       | 84,42%               | 41,24%                |
+| *Acurácia Balanceada* | 85,18%               | 50%        |
+| *Precisão (Classe 0)* |  92%               | 0%                   |
 | *Precisão (Classe 1)* | 77%              | 41%                |
-| *Recall (Classe 0)*   | 82%                 | 0%                   |
-| *Recall (Classe 1)*   |  89%                 | 100%                  |
+| *Recall (Classe 0)*   | 80%                 | 0%                   |
+| *Recall (Classe 1)*   |  90%                 | 100%                  |
 | *F1-Score (Classe 0)* | 86%                 | 0%                 |
 | *F1-Score (Classe 1)* | 83%                | 58%                   |
 |
 <div align="center">
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
 </div>
 
 #### 4.4.2.4 Conclusão
@@ -1438,12 +1464,23 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ao comparar os dois modelos, observamos que o **Random Forest Regressor** superou a **Regressão Linear** em todas as métricas de avaliação. O **Random Forest** conseguiu capturar melhor a complexidade das interações entre as variáveis, o que resultou em previsões mais precisas e um maior **R² Score**, indicando uma maior capacidade de explicação da variabilidade nos dados.
 
+<div align="center">
+<sub>Quadro 03 - Quadro com a comparação das Métricas </sub>
+
+<br>
+
 | Métrica            | Random Forest        | Regressão Linear     |
 |--------------------|----------------------|----------------------|
 | **MAE**            | 0.365                | 0.402                |
 | **R² Score**       | 0.881                | 0.854                |
 | **MSE**            | 0.206                | 0.252                |
 | **RMSE**           | 0.454                | 0.502                |
+
+<div align="center">
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+</div>
 
 #### 4.4.3.4 Conclusão
 
