@@ -477,27 +477,25 @@
 
 
 ##### FASE 1<BR>
-- **Responsabilidade:** equipe deve garantir que a plataforma ofereça resultados sejam precisos para que o usuário sinta-se confiante em fazer suas apostas com base nos resultados do modelo. 
+- **Oportunidade:** Explorar a frustração de Rafael para destacar a importância de uma ferramenta que ajuda a melhorar a experiência durante os jogos, após entender as frustrações utilizar materiais de marketing que mostram a precisão do modelo, incluindo depoimentos de outros usuários que tiveram sucesso, para mostrar para Rafael que existe um jeito de parar com suas frustrações.
+- **Responsabilidade:** A equipe deve garantir que as previsões apresentadas são precisas e confiáveis desde o primeiro contato. Isso ajuda Rafael a sentir confiança ao usar a plataforma para suas apostas. <BR></br>
+#### FASE 2<BR>
+- **Oportunidade:** Utilizar a curiosidade inicial de Rafael para incentivá-lo a explorar mais profundamente a plataforma, com convites para testar previsões personalizadas. Como mostrar para ele como utilizar a personalização da plataforma. Por exemplo mostrar que ele pode ver a previsão só do time dele favorito ou de seu jogador favorito 
+- **Responsabilidade 1:**  Garantir que o processo de onboarding é claro, intuitivo e suficientemente informativo para converter o interesse de Rafael em confiança na plataforma.
+- **Responsabilidade 2:** Desenvolver materiais de suporte (tutoriais, FAQs, vídeos explicativos) que auxiliem Rafael a entender como navegar e utilizar a plataforma de maneira eficiente.<br></br>
+#### FASE 3<BR>
+- **Oportunidade:** Apresentar exemplos de previsões acertadas para motivar Rafael a utilizar mais a plataforma e seguir as recomendações.
+- **Responsabilidade:**  A equipe deve garantir que a plataforma seja fácil de usar, com um layout claro e sem complicações, para que Rafael não se sinta frustrado ao tentar encontrar informações. <BR>
+#### FASE 4
+- **Oportunidade:** Fornecer sugestões de apostas com base no perfil de Rafael e no histórico de previsões, ajudando-o a tomar decisões mais assertivas durante os jogos.
+- **Responsabilidade:** A equipe deve garantir que as sugestões de apostas sejam personalizadas com base no comportamento e preferências de Rafael, proporcionando uma experiência única e relevante. Por exemplo apenas mostrar previsões dos jogos do São Paulo. <BR>
+#### FASE 5
+- **Oportunidade:** Enviar notificações personalizadas sobre novas previsões, jogos do São Paulo e outras oportunidades de apostas que interessam a Rafael.
+- **Responsabilidade 1:** Desenvolver estratégias para manter Rafael engajado, como enviar atualizações regulares, alertas de novas funcionalidades e oportunidades de apostas personalizadas.
+- **Responsabilidade 2:** Coletar feedback de Rafael para entender melhor suas necessidades e continuar aprimorando a plataforma com base nas suas sugestões.
 
-##### FASE 2 <BR>
-- **Oportunidade:**  Aproveitar o momento de curiosidade de Rafael para fornecer uma experiência de onboarding. 
-- **Responsabilidade:** Assegurar que a plataforma tenha um processo de onboarding eficiente, com um tour guiado ou demonstração que mostre os benefícios e a precisão do modelo de previsão, convertendo a curiosidade de Rafael em confiança no produto.
 
-##### FASE 3 <BR>
-- **Oportunidade:** Mostrar a precisão das previsões passadas, destacando casos de sucesso e comparando previsões anteriores com resultados reais, para que Rafael sinta-se seguro em suas futuras apostas.
-- **Responsabilidade:** Fornecer uma plataforma fácil de entender, fazendo com que ele não se sinta frustado por não estar conseguindo navegando. 
-
-##### FASE 4 <BR>
-- **Oportunidade:** durante os jogos, sugerir apostas com menor risco com base nas previsões e no histórico de resultados, ajudando Rafael a aumentar suas chances de ganhar e a reduzir a frustração de perder.
-- **Responsabilidade:** equipe deve garantir que as sugestões sejam recomendada com base no perfil de cada usuário. 
-
-##### FASE 5 <BR>
-- **Responsabilidade:** Desenvolver estratégias para manter Rafael engajado, como enviar notificações personalizadas de novas oportunidades de apostas ou sobre as previsões dos jogos do São Paulo.
-
-
-&nbsp;&nbsp;&nbsp;&nbsp;A jornada de Rafael Silva revela a importância de uma experiência personalizada e assertiva em plataformas de previsão de jogos de futebol. O ponto central é que Rafael não busca apenas previsões precisas; ele deseja uma solução que mitigue sua ansiedade em momentos críticos, como assistir aos jogos do São Paulo e apostar com os amigos. A plataforma não só precisa entregar previsões confiáveis, mas também oferecer uma interface intuitiva e acessível, que permita a Rafael sentir-se confiante e bem-sucedido em suas apostas.
-
-&nbsp;&nbsp;&nbsp;&nbsp;A transição emocional de frustração para satisfação demonstra que o verdadeiro valor da plataforma está em como ela melhora a experiência geral de Rafael com o futebol, reforçando sua confiança e proporcionando momentos de alegria. Para atingir esse resultado, a plataforma deve continuar aprimorando a precisão das previsões e considerar a personalização das análises, focando nas preferências do usuário, como Rafael, que se interessa particularmente pelos jogos do São Paulo. Assim, a jornada de Rafael não só serve como uma validação do impacto positivo da plataforma, mas também destaca áreas-chave para seu contínuo desenvolvimento e sucesso.
+&nbsp;&nbsp;&nbsp;&nbsp;A transição emocional de frustração para satisfação demonstra que o verdadeiro valor da plataforma está em como ela melhora a experiência geral de Rafael com o futebol, reforçando sua confiança e proporcionando momentos de alegria. Para atingir esse resultado, a plataforma deve continuar aprimorando a precisão das previsões e considerar a personalização das análises, isso poderia ser feito por uma interface que apresente apenas jogos "favoritos" , no caso do Rafael, seria colocados todas as previsões dos jogos do São Paulo. Assim, a jornada de Rafael não só serve como uma validação do impacto positivo da plataforma, mas também destaca áreas-chave para seu contínuo desenvolvimento e sucesso.
 
 
 #### 4.1.8 Política de Privacidade
@@ -1133,7 +1131,7 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 
 ### 4.4. Comparação de Modelos
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Durante o projeto, foram exploradas diferentes hipóteses relacionadas ao desempenho de equipes e jogadores, com o objetivo de prever as probabilidades de eventos dentro de uma partida de futebol. Para cada hipótese, foram desenvolvidos diferentes modelos, avaliando seus hiperparâmetros e métricas com o intuito de comparar o desempenho e selecionar o modelo com a melhor precisão. Assim, as hipóteses e suas respectivas métricas são:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Durante o projeto, foram exploradas diferentes hipóteses relacionadas ao desempenho de equipes e jogadores, com o objetivo de prever as probabilidades de eventos dentro de uma partida de futebol. Para cada hipótese, desenvolvemos diversos modelos, escolhidos com base em autoestudos e palestras, onde foram mencionados modelos adequados para previsões. Avaliamos os hiperparâmetros e as métricas de cada modelo com o intuito de comparar o desempenho e selecionar aquele com a melhor precisão. A seguir, apresentamos as hipóteses testadas e suas respectivas métricas:
 #### Hipótese 1: Probabilidade do time vencer (Matches)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta hipótese, buscou-se prever se uma equipe venceria uma partida com base em características relevantes, como desempenho anterior, estatísticas dos jogadores e condições da partida. Dois modelos foram desenvolvidos para essa hipótese: 
 - **Random Forest Classificação:** Focado em identificar padrões complexos e interações entre as variáveis para prever a probabilidade de vitória de um time.
@@ -1153,7 +1151,9 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 
 #### 4.4.1.1 Hipótese 1: Probabilidade do time vencer (Matches) - Random Forest Classificação
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O **Random Forest** é um algoritmo de aprendizado supervisionado que utiliza múltiplas árvores de decisão para melhorar a precisão das previsões. Ele é amplamente utilizado para tarefas de classificação e regressão devido à sua capacidade de lidar com dados complexos, variáveis categóricas e numéricas, e reduzir o risco de overfitting. Esse algoritmo é particularmente eficaz quando há muitos atributos disponíveis e uma relação não linear complexa entre as variáveis independentes e a variável-alvo. A hipótese central ao utilizar o Random Forest para prever resultados de partidas é que, ao analisar características como posse de bola, finalizações e desempenho passado, podemos calcular a probabilidade de qual time vencerá a partida, permitindo que tomemos decisões informadas.
+**Nota:** Para acessar o modelos preditivo deste notebook, clique no link [Notebook Modelo Matches](../notebooks/modelo/matches_predicao_random_forest.ipynb)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O **Random Forest** é um algoritmo de aprendizado supervisionado que utiliza múltiplas árvores de decisão para melhorar a precisão das previsões. Ele é amplamente utilizado para tarefas de classificação e regressão devido à sua capacidade de lidar com dados complexos, variáveis categóricas e numéricas, e reduzir o risco de overfitting. Esse algoritmo é particularmente eficaz quando há muitos atributos disponíveis e uma relação não linear complexa entre as variáveis independentes e a variável-alvo. A hipótese central ao utilizar o Random Forest para prever resultados de partidas ([Notebook Hipótese 1 - Seção 1 ](../notebooks/hipoteses/matches_hipoteses.ipynb)) é que, ao analisar características como posse de bola, finalizações e desempenho passado, podemos calcular a probabilidade de qual time vencerá a partida, permitindo que tomemos decisões informadas.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Random Forest funciona criando várias árvores de decisão independentes durante o treinamento, aplicando o método de "bootstrap aggregation" (bagging), onde cada árvore é construída a partir de uma amostra aleatória dos dados de treinamento com reposição. Cada árvore é treinada usando um subconjunto aleatório de atributos, o que aumenta a diversidade das árvores e melhora a capacidade do modelo de generalizar para novos dados. A previsão final é obtida pela média (em regressão) ou pela votação majoritária (em classificação) das previsões das árvores individuais, que combina múltiplas árvores para lidar melhor com os dados ruidosos e reduzir a variância. Nesse contexto, a votação majoritária das árvores permite que o modelo forneça uma probabilidade mais precisa de vitória de um dos times, oferecendo insights valiosos para analistas e treinadores.
 
@@ -1228,7 +1228,9 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No gráfico da Curva ROC apresentado acima, observa-se que o modelo alcançou uma **AUC de 0.97**, o que indica uma excelente capacidade de discriminação entre as classes. Esse valor próximo a 1 sugere que o modelo é altamente eficaz em prever corretamente as classes positivas e negativas, minimizando os erros. A linha diagonal vermelha representa a linha de aleatoriedade (AUC = 0.5), servindo como uma referência; quanto mais distante a curva ROC do modelo estiver dessa linha, melhor é o desempenho do modelo. Essa alta AUC reforça a eficácia do modelo Random Forest ao discriminar corretamente entre as diferentes classes (ex.: vitórias do time da casa, empates e vitórias do visitante) com base nas variáveis analisadas. 
 
-#### 4.4.1.2 Hipótese 2: Probabilidade do time vencer (Matches) - Regressão Logística
+#### 4.4.1.2 Hipótese 1: Probabilidade do time vencer (Matches) - Regressão Logística
+
+**Nota:** Para acessar o modelos preditivo deste notebook, clique no link [Notebook Modelo Matches](../notebooks/modelo/matches_predicaoRL.ipynb)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A Regressão Logística é um modelo estatístico utilizado para modelar a relação entre uma variável dependente binária (com dois resultados possíveis, como "sim" ou "não", "vitória" ou "derrota") e um ou mais preditores independentes, que podem ser contínuos ou categóricos. Diferente da regressão linear, que prevê valores contínuos, a regressão logística estima a probabilidade de ocorrência de um evento.
 
@@ -1325,13 +1327,20 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 ### 4.4.2 Modelos para Hipótese 2
 
 #### 4.4.2.1 Hipótese 2: Probabilidade de um jogador marcar um gol (Players) - Random Forest
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Na segunda hipótese, referente à probabilidade de um jogador marcar um gol, foi implementado, no notebook players_predicao.ipynb, um modelo de classificação utilizando o algoritmo Random Forest. O objetivo foi prever a probabilidade de um jogador marcar um gol durante uma partida. Esse método consiste na criação de várias árvores de decisão, cada uma treinada com diferentes subconjuntos do dataset. A previsão final é feita combinando as predições de todas as árvores, garantindo maior robustez ao modelo e reduzindo o risco de overfitting, comum quando o modelo aprende excessivamente com os dados de treino e não generaliza bem em novos dados. Esse modelo foi treinado com dados de desempenho dos jogadores, utilizando como variável alvo a indicação de se o jogador marcou um gol (1) ou não (0).<br></br>
+
+**Nota:** Para acessar o modelos preditivo deste notebook, clique no link [Notebook Modelo Players](../notebooks/modelo/players_predicao.ipynb)
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Na segunda hipótese ([Notebook Hipótese 2 - Seção 1 ](../notebooks/hipoteses/players_hipoteses.ipynb)), referente à probabilidade de um jogador marcar um gol, foi implementado, no notebook players_predicao.ipynb, um modelo de classificação utilizando o algoritmo Random Forest. O objetivo foi prever a probabilidade de um jogador marcar um gol durante uma partida. Esse método consiste na criação de várias árvores de decisão, cada uma treinada com diferentes subconjuntos do dataset. A previsão final é feita combinando as predições de todas as árvores, garantindo maior robustez ao modelo e reduzindo o risco de overfitting, comum quando o modelo aprende excessivamente com os dados de treino e não generaliza bem em novos dados. Esse modelo foi treinado com dados de desempenho dos jogadores, utilizando como variável alvo a indicação de se o jogador marcou um gol (1) ou não (0).<br></br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A preparação dos dados incluiu a remoção de colunas irrelevantes, como o nome completo dos jogadores e a contagem bruta de gols. Os dados foram divididos em conjuntos de treino (70%) e teste (30%), e foi aplicada a padronização utilizando o StandardScaler para garantir que todas as variáveis estivessem na mesma escala, o que facilita o processamento uniforme das informações pelo modelo. Após o treinamento, o modelo foi utilizado para realizar previsões, exemplificado pela função predict_player_goal(), que recebe o ID de um jogador, verifica suas características e calcula a probabilidade de ele marcar um gol com base no modelo treinado.<br></br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para avaliar a performance do modelo, foram utilizadas várias métricas. A acurácia de 84,75% indicou que, no geral, o modelo apresentou boas previsões. Contudo, como o número de jogadores que não marcam gols é maior que o de jogadores que marcam, a acurácia balanceada de 85,39% foi relevante, pois ajustou a acurácia considerando o desbalanceamento entre as classes, garantindo que o modelo tivesse um bom desempenho tanto na classe dos jogadores que marcam quanto na dos que não marcam gols.<br></br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A precisão de 91% para "não marcar gol" mostrou que o modelo acerta bem nessa classe, enquanto a precisão de 77% para "marcar gol" revelou alguns falsos positivos, possivelmente devido à maior quantidade de exemplos de jogadores que não marcam gols. O recall de 82% para "não marcar gol" e de 89% para "marcar gol" demonstrou que o modelo identificou corretamente a maioria dos jogadores, embora ainda houvesse falsos positivos na classe "marcar gol". O F1-score de 86% para "não marcar" e 83% para "marcar" refletiu um bom equilíbrio entre precisão e recall. A matriz de confusão indicou 19 falsos positivos e 8 falsos negativos, evidenciando um desempenho sólido, mas com margem para melhorias na classe "marcar gol".<br></br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A otimização dos hiperparâmetros foi uma parte do processo para melhorar a performance do Random Forest. Inicialmente, o modelo foi treinado com parâmetros padrão, mas, para maximizar o desempenho, diferentes valores de hiperparâmetros foram testados. Entre os principais ajustes estavam o número de árvores (n_estimators), que influencia diretamente a robustez do modelo, e a profundidade máxima das árvores (max_depth), que controla a complexidade das árvores. Também foram ajustados o número mínimo de amostras para dividir um nó (min_samples_split) e o número mínimo de amostras em cada nó folha (min_samples_leaf) para evitar árvores muito específicas e prevenir o overfitting. Para encontrar a melhor combinação de hiperparâmetros, foi utilizada a técnica Grid Search com validação cruzada, que testa várias combinações e identifica a que maximiza as métricas de avaliação, garantindo o equilíbrio entre a complexidade do modelo e sua capacidade de generalização.
 
 #### 4.4.2.2 Hipótese 2: Probabilidade de um jogador marcar um gol (Players) - XGBoost
+
+**Nota:** Para acessar o modelos preditivo deste notebook, clique no link [Notebook Modelo Players](../notebooks/modelo/playersXG_predicao.ipynb)
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Ainda dentro da segunda hipótese, foi desenvolvido outro modelo, no notebook players_predicao_XGBoost.ipynb, utilizando o algoritmo XGBoost. O objetivo, assim como no modelo anterior, foi prever a probabilidade de um jogador marcar um gol em uma partida. O XGBoost é um algoritmo de boosting, no qual várias árvores de decisão são treinadas sequencialmente, sendo que cada nova árvore tenta corrigir os erros cometidos pelas anteriores, melhorando a precisão do modelo. No código, foram eliminadas features redundantes e os dados foram escalados antes do treinamento para garantir que as variáveis estivessem na mesma escala.<br></br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O modelo foi treinado com o conjunto de dados dividido em treino e teste, e os principais hiperparâmetros ajustados foram a regularização L1 (alpha), regularização L2 (lambda), além de subsample (80% dos dados por árvore) e colsample_bytree (50% das features por árvore). O parâmetro max_depth foi definido como 3, a fim de evitar o overfitting, e a métrica de avaliação utilizada foi a log loss, que penaliza previsões com baixa confiança, sendo apropriada para problemas de classificação binária.<br></br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os resultados desse modelo indicaram uma acurácia de 41,24% e acurácia balanceada de 50%, o que sugere dificuldades em diferenciar entre jogadores que marcaram e não marcaram gols. A precisão para a classe "1" (marcar gol) foi de 41%, com um recall de 100%, o que significa que todos os jogadores que marcaram foram identificados, mas com muitos falsos positivos. Para a classe "0" (não marcar gol), o recall foi 0%, mostrando que o modelo falhou completamente em identificar esses jogadores. Isso é evidenciado pela matriz de confusão, que apresentou 0 verdadeiros negativos e 73 verdadeiros positivos, indicando que todas as previsões foram feitas para a classe "marcar gol".<br></br>
@@ -1347,7 +1356,7 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 
 ### 4.4.3 Modelos para Hipótese 3 
 
-[Notebook Modelo](../notebooks/modelo/teams_predicao.ipynb)
+**Nota:** Para acessar os modelos preditivos deste notebook, clique no link [Notebook Modelos Teams](../notebooks/modelo/teams_predicao.ipynb)
 
 #### 4.4.3.1 Hipótese 3: Probabilidade de vencer partidas até o final do campeonato - Random Forest Regressor
 
