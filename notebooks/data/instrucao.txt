@@ -1,1 +1,0 @@
-Pasta onde deve ser colocado o arquivo "xxx.csv", correspondente aos dados enviados pela IBM para desenvolvimento do projeto.

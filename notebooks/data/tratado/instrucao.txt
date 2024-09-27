@@ -1,1 +1,0 @@
-O arquivo referente aos dados tratados será gerado nessa pasta, não pode ser apagada.

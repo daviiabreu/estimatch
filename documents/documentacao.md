@@ -1544,18 +1544,12 @@ Remova este bloco ao final
 
 ## <a name="attachments"></a>Anexos
 
-[Notebook - Exploração e tratamento de dados - Players](../notebooks/exploracao_processamento/players_tratado.ipynb)
+[Notebook - Exploração - Players](../notebooks/exploracao/players_explorado.ipynb)
 
-[Google Colab - Exploração e tratamento de dados - Players](https://colab.research.google.com/drive/1H8RvpsqzuV-DaM834PhFa52tS1ILClON#scrollTo=Tj1XvxoQU_Rl)
+[Notebook - Exploração - Teams 1](../notebooks/exploracao/teams1_explorado.ipynb)
 
-[Notebook - Exploração e tratamento de dados - Teams 1](../notebooks/exploracao_processamento/teams1_tratado.ipynb)
+[Notebook - Exploração - Teams 2](../notebooks/exploracao/teams2_explorado.ipynb)
 
-[Google Colab - Exploração e tratamento de dados - Teams 1](https://colab.research.google.com/drive/1BNMRCBQhZqE0D729FmFSycZzfFBdL0bK)
+[Notebook - Exploração - Matches](../notebooks/exploracao/matches_explorado.ipynb)
 
-[Notebook - Exploração e tratamento de dados - Teams 2](../notebooks/exploracao_processamento/teams2_tratado.ipynb)
 
-[Google Colab - Exploração e tratamento de dados - Teams 2](https://colab.research.google.com/drive/1T3_3JLKATjtMoA4DwoVfv_oxKaq5YDWO)
-
-[Exploração e tratamento de dados - Matches](../notebooks/exploracao_processamento/matches_tratado.ipynb)
-
-[Google Colab - Exploração e tratamento de dados - Matches](https://colab.research.google.com/drive/1cLXQ6BQwl4bRoyCAgS47wn8U-Tukb1t7#scrollTo=al14FkqhuuTm)
