@@ -1151,7 +1151,7 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 
 #### 4.4.1.1 Hipótese 1: Probabilidade do time vencer (Matches) - Random Forest Classificação
 
-**Nota:** Para acessar o modelos preditivo deste notebook, clique no link [Notebook Modelo Matches](../notebooks/modelo/matches_predicao_random_forest.ipynb)
+**Nota:** Para acessar o modelo preditivo deste notebook, clique no link [Notebook Modelo Matches](../notebooks/modelo/matches_predicao_random_forest.ipynb)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O **Random Forest** é um algoritmo de aprendizado supervisionado que utiliza múltiplas árvores de decisão para melhorar a precisão das previsões. Ele é amplamente utilizado para tarefas de classificação e regressão devido à sua capacidade de lidar com dados complexos, variáveis categóricas e numéricas, e reduzir o risco de overfitting. Esse algoritmo é particularmente eficaz quando há muitos atributos disponíveis e uma relação não linear complexa entre as variáveis independentes e a variável-alvo. A hipótese central ao utilizar o Random Forest para prever resultados de partidas ([Notebook Hipótese 1 - Seção 1 ](../notebooks/hipoteses/matches_hipoteses.ipynb)) é que, ao analisar características como posse de bola, finalizações e desempenho passado, podemos calcular a probabilidade de qual time vencerá a partida, permitindo que tomemos decisões informadas.
 
@@ -1226,7 +1226,31 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No gráfico da Curva ROC apresentado acima, observa-se que o modelo alcançou uma **AUC de 0.97**, o que indica uma excelente capacidade de discriminação entre as classes. Esse valor próximo a 1 sugere que o modelo é altamente eficaz em prever corretamente as classes positivas e negativas, minimizando os erros. A linha diagonal vermelha representa a linha de aleatoriedade (AUC = 0.5), servindo como uma referência; quanto mais distante a curva ROC do modelo estiver dessa linha, melhor é o desempenho do modelo. Essa alta AUC reforça a eficácia do modelo Random Forest ao discriminar corretamente entre as diferentes classes (ex.: vitórias do time da casa, empates e vitórias do visitante) com base nas variáveis analisadas. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No gráfico da Curva ROC apresentado acima, observa-se que o modelo alcançou uma **AUC de 0.892**. Isso indica um excelente desempenho do modelo, sendo capaz de diferenciar entre as classes de maneira bastante eficaz. A curva próxima ao canto superior esquerdo do gráfico confirma que o modelo possui uma alta taxa de verdadeiros positivos e uma baixa taxa de falsos positivos, validando a eficácia das previsões realizadas pelo Random Forest.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para aumentar a interpretabilidade das previsões do modelo, foi aplicada a técnica de **LIME (Local Interpretable Model-agnostic Explanations)**. Esse metódo de explicabilidade permite entender como as características específicas influenciam as previsões do modelo para instâncias individuais. Com LIME, foi possível identificar quais atributos mais contribuíram para a classificação de partidas específicas.
+
+**Resultados do LIME**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os principais atributos identificados pelo LIME que impactaram a previsão de vitória do time da casa incluem:
+
+1. **Posse de bola**: A posse de bola mostrou ser um dos principais determinantes das previsões, indicando que equipes que mantêm maior controle da bola têm mais chances de vencer.
+2. **Finalizações**: O número de finalizações bem-sucedidas também teve um peso significativo, refletindo a eficácia da equipe em converter oportunidades em gols.
+3. **Desempenho passado**: Resultados de partidas anteriores e desempenho geral da equipe impactaram as previsões, confirmando a importância do histórico de desempenho.
+4. **Fatores externos**: Outros fatores, como local da partida (casa ou fora) e condições climáticas, influenciaram a probabilidade de vitória.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A visualização gerada pelo LIME para uma partida específica ilustra claramente como cada um desses atributos contribuiu para a previsão do resultado, oferecendo insights valiosos para os treinadores.
+
+<div align="center">
+<sub>Figura 24 - Visualização LIME para Previsões - Tabela Matches</sub>
+<br>
+<img src="../assets/secao_4.4/explicabilidade_lime.png" alt="Visualização LIME - Tabela Matches">
+<br>
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os resultados obtidos através do LIME demonstram a eficácia do modelo, ao mesmo tempo em que oferecem uma previsão certeira.
+
 
 #### 4.4.1.2 Hipótese 1: Probabilidade do time vencer (Matches) - Regressão Logística
 
@@ -1241,7 +1265,7 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A imagem mostra alguns resultados das métricas selecionadas:
 
 <div align="center">
-<sub>Figura 24 - Resultados das métricas - Tabela Matches</sub>
+<sub>Figura 25 - Resultados das métricas - Tabela Matches</sub>
 <br>
 <img src="../assets/secao_4.4/metricas.png" alt="Métricas - Tabela Matches">
 <br>
@@ -1263,7 +1287,7 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com os ajustes, os resultados das métricas obtidos acabaram sendo menores:
 
 <div align="center">
-<sub>Figura 25 - Métricas com Hiperparâmetros - Tabela Matches</sub>
+<sub>Figura 26 - Métricas com Hiperparâmetros - Tabela Matches</sub>
 <br>
 <img src="../assets/secao_4.4/metricas_hiper.png" alt="Matriz de Confusão com Hiperparâmetros - Tabela Matches">
 <br>
@@ -1279,7 +1303,7 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Por fim, aplicamos na avaliação do modelo, a **Curva ROC** e a **AUC**. A Curva ROC (Receiver Operating Characteristic) mostra a relação entre a taxa de verdadeiros positivos e a taxa de falsos positivos para diferentes limiares de classificação, demonstrando o desempenho do modelo na distinção entre as classes. A AUC (Área sob a Curva ROC) quantifica essa capacidade de discriminação do modelo; quanto maior o valor da AUC, melhor o modelo é em distinguir entre as classes.
 
 <div align="center">
-<sub>Figura 26 - Curva ROC e AUC - Tabela Matches</sub>
+<sub>Figura 27 - Curva ROC e AUC - Tabela Matches</sub>
 <br>
 <img src="../assets/secao_4.4/roc_auc_rl.png" alt="Curva ROC - Tabela Matches">
 <br>
@@ -1341,8 +1365,9 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A preparação dos dados incluiu a remoção de colunas irrelevantes, como o nome completo dos jogadores e a contagem bruta de gols. Os dados foram divididos em conjuntos de treino (70%) e teste (30%), e foi aplicada a padronização utilizando o StandardScaler para garantir que todas as variáveis estivessem na mesma escala, o que facilita o processamento uniforme das informações pelo modelo. Após o treinamento, o modelo foi utilizado para realizar previsões, exemplificado pela função `predict_player_goal()`, que recebe o ID de um jogador, verifica suas características e calcula a probabilidade de ele marcar um gol com base no modelo treinado.<br></br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para avaliar a performance do modelo, foram utilizadas várias métricas. A acurácia de 84,42% indicou que, no geral, o modelo apresentou boas previsões. Contudo, como o número de jogadores que não marcam gols é maior que o de jogadores que marcam, a acurácia balanceada de 85,18% foi relevante, pois ajustou a acurácia considerando o desbalanceamento entre as classes, garantindo que o modelo tivesse um bom desempenho tanto na classe dos jogadores que marcam quanto na dos que não marcam gols.<br></br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A precisão de 92% para "não marcar gol" mostrou que o modelo acerta bem nessa classe, enquanto a precisão de 77% para "marcar gol" revelou alguns falsos positivos, possivelmente devido à maior quantidade de exemplos de jogadores que não marcam gols. O recall de 80% para "não marcar gol" e de 90% para "marcar gol" demonstrou que o modelo identificou corretamente a maioria dos jogadores, embora ainda houvesse falsos positivos na classe "marcar gol". O F1-score de 86% para "não marcar" e 83% para "marcar" refletiu um bom equilíbrio entre precisão e recall. A matriz de confusão indicou 19 falsos positivos e 8 falsos negativos, evidenciando um desempenho sólido, mas com margem para melhorias na classe "marcar gol".<br></br>
+
 <div align="center">
-<sub>Figura 27 - Métricas Random Forest- Tabela Players</sub>
+<sub>Figura 28 - Métricas Random Forest- Tabela Players</sub>
 <br>
 <img src="../assets/RFplayers.jpeg" alt="Tabela Métricas">
 <br>
@@ -1352,7 +1377,7 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Além disso, a curva ROC do modelo apresentou uma AUC de 0.85, evidenciando boa discriminação entre as classes "marcar" e "não marcar gol". A distância da curva em relação à linha de aleatoriedade (AUC = 0.5) reforça que o modelo tem uma boa capacidade de prever corretamente ambas as classes.
 <br><br>
 <div align="center">
-<sub>Figura 28 - Curva ROC - Tabela Players</sub>
+<sub>Figura 29 - Curva ROC - Tabela Players</sub>
 <br>
 <img src="../assets/ROCRF.jpeg" alt="Tabela Métricas">
 <br>
@@ -1376,7 +1401,7 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As features mais importantes no modelo foram shot_conversion_rate_overall (30,70%) e `goals_per_90_home` (18,82%), ambas ligadas ao desempenho ofensivo dos jogadores. Isso sugere que o modelo priorizou previsões de gols, o que pode ter causado um viés na previsão apenas da classe "1".
 
 <div align="center">
-<sub>Figura 29 - Métricas XGBoost- Tabela Players</sub>
+<sub>Figura 30 - Métricas XGBoost- Tabela Players</sub>
 <br>
 <img src="../assets/XGMetrica.jpeg" alt="Tabela Métricas">
 <br>
@@ -1476,7 +1501,7 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com essa otimização, observamos uma melhora significativa nas métricas de desempenho do **Random Forest Regressor**, conforme detalhado a seguir:
 
 <div align="center">
-<sub>Quadro 03 - Quadro com a comparação das Métricas </sub>
+<sub>Quadro 04 - Quadro com a comparação das Métricas </sub>
 </div>
 
 <br>
@@ -1532,7 +1557,7 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ao comparar os dois modelos, observamos que o **Random Forest Regressor** superou a **Regressão Linear** em todas as métricas de avaliação. O **Random Forest** conseguiu capturar melhor a complexidade das interações entre as variáveis, o que resultou em previsões mais precisas e um maior **R² Score**, indicando uma maior capacidade de explicação da variabilidade nos dados.
 
 <div align="center">
-<sub>Quadro 03 - Quadro com a comparação das Métricas </sub>
+<sub>Quadro 05 - Quadro com a comparação das Métricas </sub>
 
 </div>
 
