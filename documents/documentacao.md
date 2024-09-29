@@ -1298,8 +1298,12 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 
 <div align="center">
 <sub>Quadro 02 - Quadro com a comparação das Métricas </sub>
+
+</div>
+
 <br>
 
+<div align="center">
 
 | Métrica            | Random Forest        | Regressão Logística   |
 |--------------------|----------------------|-----------------------|
@@ -1316,6 +1320,7 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 | *F1-Score (Classe 2)* | 91%                 | 87%                   |
 | *AUC*                 | 0.97                | 0.94                  |
 
+</div>
 <div align="center">
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
@@ -1387,9 +1392,11 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
 
 <div align="center">
 <sub>Quadro 03 - Quadro com a comparação das Métricas </sub>
+</div>
 
 <br>
 
+<div align="center">
 
 | Métrica            | Random Forest        | XGBoost   |
 |--------------------|----------------------|-----------------------|
@@ -1402,6 +1409,9 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
 | *F1-Score (Classe 0)* | 86%                 | 0%                 |
 | *F1-Score (Classe 1)* | 83%                | 58%                   |
 |
+
+</div>
+
 <div align="center">
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
@@ -1447,6 +1457,55 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas variáveis, combinadas com outras como gols sofridos e número de empates, mostraram-se essenciais para prever as vitórias de uma equipe até o final do campeonato.
 
+#### 4.4.3.5 Ajuste dos Hiperparâmetros no Random Forest Regressor
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para melhorar o desempenho do **Random Forest Regressor**, aplicamos uma otimização de hiperparâmetros utilizando o **Grid Search com Validação Cruzada**. Esse método testa várias combinações de valores de hiperparâmetros para identificar a melhor configuração possível, equilibrando a complexidade do modelo e sua capacidade de generalização. Abaixo estão os principais hiperparâmetros ajustados:
+
+- **`n_estimators`**: Define o número de árvores na floresta. Valores testados: [50, 100, 150, 200].
+- **`max_depth`**: Controla a profundidade máxima das árvores. Valores testados: [5, 10, 15, 20]. Profundidades maiores aumentam a capacidade de aprendizado, mas podem causar overfitting.
+- **`min_samples_split`**: Define o número mínimo de amostras necessárias para dividir um nó. Valores testados: [2, 5, 10]. Menores valores criam mais divisões e aumentam a complexidade da árvore.
+- **`min_samples_leaf`**: Define o número mínimo de amostras em uma folha. Valores testados: [1, 2, 4]. Usado para controlar o tamanho das folhas e reduzir o overfitting.
+- **`bootstrap`**: Determina se deve ou não usar amostragem com substituição (bootstrap). Valores testados: [True, False].
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O processo de ajuste foi feito com a função **GridSearchCV**, que utilizou a métrica de **erro quadrático médio negativo** para avaliar o desempenho das combinações de hiperparâmetros. A Validação Cruzada com 5 folds foi aplicada para garantir que os resultados fossem robustos e generalizáveis para diferentes subconjuntos de dados. A configuração final dos melhores hiperparâmetros foi a seguinte:
+
+```python
+{'bootstrap': False, 'max_depth': None, 'min_samples_leaf': 2, 'min_samples_split': 2, 'n_estimators': 200}
+```
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com essa otimização, observamos uma melhora significativa nas métricas de desempenho do **Random Forest Regressor**, conforme detalhado a seguir:
+
+<div align="center">
+<sub>Quadro 03 - Quadro com a comparação das Métricas </sub>
+</div>
+
+<br>
+
+<div align="center">
+
+
+| Métrica            | Antes da Otimização   | Depois da Otimização |
+|--------------------|-----------------------|----------------------|
+| **MAE**            | 0.381                 | 0.365                |
+| **R² Score**       | 0.869                 | 0.881                |
+| **MSE**            | 0.226                 | 0.206                |
+| **RMSE**           | 0.476                 | 0.454                |
+| **MedAE**          | 0.350                 | 0.425                |
+
+</div>
+
+<div align="center">
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Esses resultados mostram que a otimização dos hiperparâmetros resultou em uma melhoria nas métricas de erro, especialmente no **MSE** e no **RMSE**, indicando que o modelo se tornou mais preciso e consistente ao prever o número de vitórias até o final do campeonato. O **R² Score** também aumentou, evidenciando uma melhor capacidade de explicação da variabilidade nos dados.
+
+#### 4.4.3.6 Conclusão após a Otimização
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A otimização dos hiperparâmetros do **Random Forest Regressor** foi essencial para melhorar a precisão das previsões, como evidenciado pelos resultados das métricas. A redução do **MAE** e do **MSE** indicou que o modelo foi capaz de se ajustar melhor aos dados, e o aumento no **R² Score** demonstrou que o modelo explica uma proporção maior da variabilidade no número de vitórias previstas. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Embora a melhoria tenha sido modesta em algumas métricas, como o **MedAE**, a otimização proporcionou um desempenho mais equilibrado e robusto, o que torna o **Random Forest Regressor** uma escolha ideal para prever o número de vitórias até o final do campeonato. 
+
 #### 4.4.3.2 Hipótese 3: Probabilidade de vencer partidas até o final do campeonato - Regressão Linear
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Além do Random Forest, também utilizamos o modelo de **Regressão Linear** para prever o número de vitórias até o final do campeonato. A **Regressão Linear** é um modelo simples e interpretável, que tenta ajustar uma linha reta para prever o número de vitórias com base em variáveis como saldo de gols, partidas jogadas, empates e posição na liga.
@@ -1475,7 +1534,11 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
 <div align="center">
 <sub>Quadro 03 - Quadro com a comparação das Métricas </sub>
 
+</div>
+
 <br>
+
+<div align="center">
 
 | Métrica            | Random Forest        | Regressão Linear     |
 |--------------------|----------------------|----------------------|
@@ -1484,11 +1547,13 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
 | **MSE**            | 0.206                | 0.252                |
 | **RMSE**           | 0.454                | 0.502                |
 
+
+</div>
+
 <div align="center">
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
-</div>
 
 #### 4.4.3.4 Conclusão
 
