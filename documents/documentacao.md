@@ -1354,9 +1354,9 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para otimizar os hiperparâmetros, utilizamos a técnica de **Grid Search com Validação Cruzada**, que testa diferentes combinações de valores para encontrar a configuração ideal do modelo com base nas métricas de performance. Os hiperparâmetros testados foram: 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para otimizar os hiperparâmetros, utilizamos a técnica de **Grid Search com Validação Cruzada**, que testa diferentes combinações de valores para encontrar a configuração ideal do modelo com base nas métricas de performance. Os hiperparâmetros selecionados foram: 
 <br>
-`{'n_estimators': [100, 200, 300], 'max_depth': [None, 10, 20, 30], 'min_samples_split': [2, 5, 10], 'min_samples_leaf': [1, 2, 4], 'bootstrap': [True, False]}`. A validação cruzada foi realizada com cv=5.
+`{'n_estimators': [100, 'max_depth': [None], 'min_samples_split': [2], 'min_samples_leaf': [1], 'bootstrap': [True]}`. A validação cruzada foi realizada com cv=5.
 O modelo apresentou overfitting significativo, indicando que a configuração dos hiperparâmetros ajustou-se demais aos dados de treino, comprometendo sua generalização para novos dados. Isso é evidenciado pela discrepância entre as métricas de treino e teste, o que sugere a necessidade de ajustes adicionais ou a consideração de outras técnicas de regularização para evitar o excesso de ajuste.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A otimização dos hiperparâmetros foi uma parte do processo para melhorar a performance do Random Forest. Inicialmente, o modelo foi treinado com parâmetros padrão, mas, para maximizar o desempenho, diferentes valores de hiperparâmetros foram testados. Entre os principais ajustes estavam o número de árvores (`n_estimators`) , que influencia diretamente a robustez do modelo, e a profundidade máxima das árvores (`max_depth`), que controla a complexidade das árvores. Também foram ajustados o número mínimo de amostras para dividir um nó (`min_samples_split`) e o número mínimo de amostras em cada nó folha (`min_samples_leaf`) para evitar árvores muito específicas e prevenir o overfitting. <br>
 
