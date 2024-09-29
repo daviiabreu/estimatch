@@ -69,28 +69,42 @@ Dentre os arquivos presentes na raiz do projeto, definem-se:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A estrutura é definida da seguinte forma:
 
 ```
+└── assets
+│   ├── graficos
+│   ├── imagens_integrantes
+│   ├── negocios
+│   ├── personas
+│   ├── secao_4.3
+│   └── secao_4.4
+└── documents
+│   └── extras
 └── notebooks
-│   ├── Exemplo
-│   
+│   ├── data
+│   ├── exploracao
+│   ├── hipoteses
+│   ├── modelo
+│   └── pre_processamento
 └── src
 │   ├── backend
 │   └── frontend
-└── documentos
-│   └── extras
-└── assets
-│   └── imagens_integrantes
+
+
 ```
 
 Nas subpastas presentes no projeto, observa-se:
 
-- <b>Exemplo</b>: Usado como exemplo.
+- <b>exploracao</b>: Jupyter Notebooks relativos a exploração dos dados.
+
+- <b>hipoteses</b>: Jupyter Notebooks utilizados no teste de hipóteses para desenvolvimento do projeto.
+
+- <b>modelos</b>: modelos desenvolvidos em Jupyter Notebooks e utilizados como comparativos para definição do modelo final.
+
+- <b>pre_processamento</b>: Jupyter Notebooks relativos ao tratamento dos dados.
 
 - <b>backend</b>: todos os arquivos referentes à estrutura do *backend* da aplicação web construída para utilização da solução desenvolvida.
 
 - <b>frontend</b>: todos os arquivos referentes à estrutura do *frontend* da aplicação web construída para utilização da solução desenvolvida.
   
-- <b>imagens_integrantes</b>: recursos visuais (imagens e ícones) utilizados no *frontend*.
-
 
 
 ## 💻 Execução dos projetos
@@ -101,15 +115,16 @@ Descreva aqui os requisitos e os passos necessários para execução dos noteboo
 
 ## 🗃 Histórico de lançamentos
 
-* 1.0.0 - 11/10/2024
+* 0.5.0 - 11/10/2024
     * [sprint 5] Lançamento da primeira versão do modelo preditivo com documentação.
-* 0.6.0 - 27/09/2024
+* 0.4.0 - 27/09/2024
+    * [sprint 4] Primeiro dashboard
     * [sprint 4] Comparação de modelos preditivos
-* 0.3.1 - 13/09/2024
+* 0.3.0 - 13/09/2024
     * [sprint 3] Preparação de dados e modelo preditivo preliminar
-* 0.2.7 - 30/08/2024
+* 0.2.0 - 30/08/2024
     * [sprint 2] Análise exploratória e levantamento de hipóteses
-* 0.1.3 - 16/08/2024
+* 0.1.0 - 16/08/2024
     * [sprint 1] Documentação de entendimento do negócio
     * [sprint 1] Desenvolvimento das personas
 
