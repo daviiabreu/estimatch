@@ -404,19 +404,19 @@
 
 <div align="center">
  <sub>Figura 6 - Persona 1 (Rafael Silva)</sub>
-<img src="../assets/1.png" alt="Persona 1 (Rafael Silva)">
+<img src="../assets/personas/1.png" alt="Persona 1 (Rafael Silva)">
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
 <div align="center">
  <sub>Figura 7 - Persona 2 (Ryan Ramos)</sub>
-<img src="../assets/2.png" alt="Persona 2 (Ryan Ramos)">
+<img src="../assets/personas/2.png" alt="Persona 2 (Ryan Ramos)">
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
 <div align="center">
  <sub>Figura 8 - Persona 3 (Ricardo Lenz)</sub>
-<img src="../assets/3.png" alt="Persona 3 (Ricarod Lenz)">
+<img src="../assets/personas/3.png" alt="Persona 3 (Ricarod Lenz)">
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
@@ -466,7 +466,7 @@
 <div align="center">
   <sub>Figura 10 - Jornada do Usuário</sub>
   <p align="center">
-<img src="../assets/jornada-do-usuario-melhorado.png" alt="Descrição da Solução">
+<img src="../assets/personas/jornada-do-usuario-melhorado.png" alt="Descrição da Solução">
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
@@ -1369,7 +1369,7 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 <div align="center">
 <sub>Figura 28 - Métricas Random Forest- Tabela Players</sub>
 <br>
-<img src="../assets/RFplayers.jpeg" alt="Tabela Métricas">
+<img src="../assets/secao_4.4/RFplayers.jpeg" alt="Tabela Métricas">
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
@@ -1379,7 +1379,7 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 <div align="center">
 <sub>Figura 29 - Curva ROC - Tabela Players</sub>
 <br>
-<img src="../assets/ROCRF.jpeg" alt="Tabela Métricas">
+<img src="../assets/secao_4.4/ROCRF.jpeg" alt="Tabela Métricas">
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
@@ -1403,7 +1403,7 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
 <div align="center">
 <sub>Figura 30 - Métricas XGBoost- Tabela Players</sub>
 <br>
-<img src="../assets/XGMetrica.jpeg" alt="Tabela Métricas">
+<img src="../assets/secao_4.4/XGMetrica.jpeg" alt="Tabela Métricas">
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
