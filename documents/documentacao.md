@@ -466,7 +466,7 @@
 <div align="center">
   <sub>Figura 10 - Jornada do Usuário</sub>
   <p align="center">
-<img src="../assets/jornada.jpg" alt="Descrição da Solução">
+<img src="../assets/jornada-do-usuario-melhorado.png" alt="Descrição da Solução">
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
