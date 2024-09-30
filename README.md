@@ -93,6 +93,8 @@ Dentre os arquivos presentes na raiz do projeto, definem-se:
 
 Nas subpastas presentes no projeto, observa-se:
 
+- <b>data</b>: todos os arquivos csv não tratados são adicionados aqui.
+
 - <b>exploracao</b>: Jupyter Notebooks relativos a exploração dos dados.
 
 - <b>hipoteses</b>: Jupyter Notebooks utilizados no teste de hipóteses para desenvolvimento do projeto.
@@ -106,12 +108,67 @@ Nas subpastas presentes no projeto, observa-se:
 - <b>frontend</b>: todos os arquivos referentes à estrutura do *frontend* da aplicação web construída para utilização da solução desenvolvida.
   
 
+## 💻 Execução dos Projetos
 
-## 💻 Execução dos projetos
+Para executar os notebooks deste projeto, há duas opções: localmente, usando o VS Code, ou online, através do Google Colab. Siga as instruções abaixo para cada ambiente:
 
-Descreva aqui os requisitos e os passos necessários para execução dos notebooks localmente (VS Code com instalação de Python) e no ambiente Google Colab
+### Execução Local (VS Code)
 
-> Não deixe de informar para o caso do Colab que, se o utilizador não salvar uma cópia do notebook no seu Google Drive próprio, não será possível salvar as alterações realizadas no arquivo.
+#### Requisitos:
+  - [Python 3.8+](https://www.python.org/downloads/)
+  - [Jupyter Notebook](https://jupyter.org/install)
+  - [Visual Studio Code](https://code.visualstudio.com/)
+
+#### Passos:
+1. Clone o repositório:
+   ```bash
+   git clone https://github.com/Inteli-College/2024-2A-T14-IN03-G05.git
+   ```
+
+2. Navegue até a pasta do projeto:
+    ```bash
+    cd seu-repositorio
+    ```
+3. (Opcional) Crie e ative um ambiente virtual para isolar as dependências do projeto:
+    ```bash
+    python -m venv venv
+    source venv/bin/activate  # No Windows use: venv\Scripts\activate
+    ```
+4. Instale as dependências listadas no arquivo requirements.txt:
+    ```bash
+    pip install -r requirements.txt
+    ```
+5. Abra o VS Code na pasta do projeto:
+    ```bash
+    code .
+    ```
+6. Navegue até a pasta notebooks e abra o notebook desejado.
+
+7. Execute as células do notebook usando o VS Code.
+
+### Execução no Google Colab
+
+1. Acesse [Google Colab](https://colab.research.google.com/).
+
+2. Clique em **File > Open notebook**.
+
+3. Na aba "GitHub", cole a URL do notebook específico do nosso repositório.
+
+4. O notebook será aberto no ambiente Colab.
+
+5. Execute as células normalmente.
+
+6. **Importante**: Ao usar o Google Colab, salve uma cópia do notebook no seu Google Drive pessoal clicando em **File > Save a copy in Drive**. Isso permite que você salve suas alterações e continue seu trabalho posteriormente.
+
+### Observações Importantes
+
+- Certifique-se de que todos os arquivos de dados necessários estejam disponíveis no ambiente de execução escolhido.
+- Os dados utilizados no projeto devem estar no formato CSV e ser colocados na pasta data.
+- Apenas pessoas autorizadas pela IBM têm acesso a esses dados.
+
+
+
+> **Nota:** No Colab, se o notebook não for salvo no seu Google Drive, as alterações feitas serão perdidas ao fechar o arquivo.
 
 ## 🗃 Histórico de lançamentos
 
