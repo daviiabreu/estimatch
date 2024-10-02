@@ -7,3 +7,4 @@
 *.tsv
 *.db
 *.sql
+__pycache__/

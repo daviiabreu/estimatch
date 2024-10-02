@@ -1,4 +1,3 @@
-
 import streamlit as st
 import pandas as pd
 import numpy as np
@@ -158,20 +157,6 @@ def show_dashboard():
     # Aplicar tema escuro/claro de acordo com as preferências
     st.markdown("""
         <style>
-        .stApp {
-            background-color: #1E1E1E;  /* Tema escuro */
-            color: white;
-        }
-        .stApp.light {
-            background-color: #ffffff;  /* Tema claro */
-            color: black;
-        }
-        .stSelectbox [data-baseweb="select"] {
-            background-color: #2C2C2C; /* Para o tema escuro */
-        }
-        .stApp.light .stSelectbox [data-baseweb="select"] {
-            background-color: #f0f0f0;  /* Para o tema claro */
-        }
         .stButton>button {
             background-color: #4CAF50;
             color: white;
