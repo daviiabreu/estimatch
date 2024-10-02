@@ -66,6 +66,8 @@ Dentre os arquivos presentes na raiz do projeto, definem-se:
 
 - <b>src</b>: todos os arquivos referentes à aplicação web construída para utilização da solução desenvolvida.
 
+- <br>gitignore</br>: arquivo que lista todos os arquivos e diretórios que não devem ser rastreados pelo Git, evitando o versionamento de dados sensíveis ou arquivos gerados automaticamente, como csv.
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A estrutura é definida da seguinte forma:
 
 ```
@@ -87,8 +89,8 @@ Dentre os arquivos presentes na raiz do projeto, definem-se:
 └── src
 │   ├── backend
 │   └── frontend
-
-
+│
+└── .gitignore
 ```
 
 Nas subpastas presentes no projeto, observa-se:
