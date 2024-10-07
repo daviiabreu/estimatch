@@ -1598,12 +1598,33 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
 #### 4.5.1 Hipótese 1: Probabilidade do Time Vencer - Matches
 
 **Nota:** 
-- Para acessar o modelos preditivo deste notebook, clique no link [Notebook Modelo Matches](../notebooks/modelo/matches_predicao_random_forest.ipynb)
+- Para acessar o modelo preditivo deste notebook, clique no link [Notebook Modelo Matches](../notebooks/modelo/matches_predicao_random_forest.ipynb)
 - Para acessar a hipótese, clique no link [Notebook Hipótese Matches](../notebooks/hipoteses/matches_hipoteses.ipynb)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para esta hipótese, os modelos **Random Forest Classificação** e **Regressão Logística** foram comparados. O modelo final escolhido foi o **Random Forest Classificação**, que apresentou melhor desempenho ao fazer as predições considerando às variáveis de times e partidas. A justificativa para essa escolha está na capacidade do modelo de lidar com dados complexos, oferecer previsões certeiras e lidar bem com overfitting. A **Regressão Logística** apresentou bons resultados, como uma `AUC` de 0,94. No entanto, devido à sua menor capacidade de lidar com interações complexas entre as variáveis, optou-se pelo **Random Forest**, que se mostrou mais eficiente na previsão das vitórias do time da casa, conforme discutido na Seção [4.4.1.3](#4413-comparação-entre-as-métricas-dos-modelos-da-hipótese-1).
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para esta hipótese, os modelos **Random Forest Classificação** e **Regressão Logística** foram comparados. O modelo final escolhido foi o **Random Forest Classificação**, que apresentou melhor desempenho ao fazer as predições considerando as variáveis dos times e partidas. A justificativa para essa escolha está na capacidade do modelo de lidar com dados complexos, oferecer previsões mais precisas e lidar bem com overfitting. A **Regressão Logística** apresentou bons resultados, como uma `AUC` de 0,94. No entanto, devido à sua menor capacidade de lidar com interações complexas entre as variáveis, optou-se pelo **Random Forest**, que se mostrou mais eficiente na previsão das vitórias do time da casa, conforme discutido na Seção [4.4.1.3](#4413-comparação-entre-as-métricas-dos-modelos-da-hipótese-1).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essa escolha do modelo se alinha diretamente às necessidades de nossas personas, especialmente **Rafael Silva**, um fã de futebol que busca um modelo preditivo que forneça previsões de jogos e estatísticas detalhadas. Com essa solução, Rafael poderá tomar decisões mais informadas em suas apostas, melhorando sua experiência como torcedor. O uso do modelo Random Forest Classificação, atende à demanda de Rafael por previsões mais confiáveis no contexto esportivo.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essa escolha do modelo se alinha diretamente às necessidades de nossas personas, especialmente **Rafael Silva**, um fã de futebol que busca previsões mais confiáveis e detalhadas sobre o desempenho dos times, enriquecendo sua experiência durante os jogos e permitindo apostas mais informadas.
+
+##### Desempenho Geral do Modelo:
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O modelo **Random Forest** foi selecionado com base na sua capacidade de lidar bem com variáveis contínuas e categóricas, além de fornecer uma visão clara de quais variáveis têm mais impacto nas previsões.
+
+- **Acurácia**: O modelo atingiu uma acurácia de 84.42%, indicando que ele faz previsões corretas em cerca de 84% dos casos.
+- **Acurácia Balanceada**: A acurácia balanceada de 85.18% sugere que o modelo tem uma boa performance, mesmo em cenários onde as classes podem estar desbalanceadas.
+- **Precisão e Recall**: Para a classe "Vitória do time da casa", a precisão foi de 0.77, e o recall foi de 0.90, sugerindo que, quando o modelo prevê uma vitória, ele está correto na maioria das vezes. Para a classe "Derrota ou empate", a precisão foi de 0.92, e o recall foi de 0.80.
+- **F1-Score**: O F1-Score de 0.83 para vitórias e 0.86 para derrotas/empates indica um bom equilíbrio entre precisão e recall.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A análise da matriz de confusão revelou que o modelo foi eficaz em distinguir entre vitórias e derrotas/empates, permitindo ajustes finos nas previsões. Observou-se que o modelo tem uma tendência ligeiramente maior a errar em casos de derrotas/empates, mas sua precisão geral é sólida.
+
+##### Importância das Variáveis:
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A análise das variáveis mais relevantes utilizadas pelo modelo mostra de forma clara quais fatores têm maior impacto nas previsões. Entre as variáveis mais influentes estão:
+
+- **Posse de bola**: A posse de bola média do time ao longo da partida foi a variável mais importante, impactando diretamente a previsão de vitória.
+- **Chutes a gol**: A quantidade de chutes a gol por jogo também foi significativa, indicando que equipes com mais chutes têm maior probabilidade de vencer.
+- **Partidas em casa**: A variável que indica se a partida ocorreu em casa ou fora também desempenhou um papel relevante, com times jogando em casa tendo maior chance de vencer.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essa análise permite que a importância das variáveis seja facilmente compreendida por diferentes tipos de usuários, como fãs de futebol e analistas de desempenho, que podem entender o porquê de certas previsões. Além disso, as variáveis podem ser visualizadas em gráficos que ilustram a hierarquia de influência nas previsões.
 
 
 ##### 4.5.1.1 Plano de Contingência
@@ -1644,7 +1665,7 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
 
 - **Desempenho superior em recall**: O modelo apresentou um recall de 94% para a classe "2" (vitória do time da casa), superando a **Regressão Logística** que atingiu 92%. Isso confirma que o **Random Forest** é mais confiável na previsão de vitórias do time da casa.
   
-- **Generalização robusta**: O modelo **Random Forest** demonstrou maior capacidade de generalização, com uma **AUC de 0,97**, superando a **Regressão Logística** em termos de equilíbrio entre as classes, conforme mostrado na tabela de métricas comparativas da Seção [4.4.1.3](#4413-comparação-entre-as-métricas-dos-modelos-da-hipótese-1).
+- **Generalização**: O modelo **Random Forest** demonstrou maior capacidade de generalização, com uma **AUC de 0,97**, superando a **Regressão Logística** em termos de equilíbrio entre as classes, conforme mostrado na tabela de métricas comparativas da Seção [4.4.1.3](#4413-comparação-entre-as-métricas-dos-modelos-da-hipótese-1).
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com base nesses dados e na comparação dos modelos, concluiu-se que a escolha do Random Forest é a solução mais eficiente para o projeto **ESTIMATCH**, especialmente no cenário de previsão de vitórias dos times.
 
