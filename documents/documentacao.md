@@ -1615,7 +1615,7 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
 
 #### 4.4.3.4 Conclusão
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com base nos resultados das métricas e nas análises dos coeficientes e importâncias das variáveis, podemos concluir que, até o momento, o **Random Forest Regressor** foi o modelo mais adequado para prever o número de vitórias de uma equipe até o final do campeonato. Ele apresentou um desempenho mais robusto, com menores erros e um **R² Score** mais elevado, o que indica uma melhor capacidade de generalização e precisão nas previsões.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com base nos resultados das métricas e nas análises dos coeficientes e importâncias das variáveis, podemos concluir que, até o momento, o **Random Forest Regressor** foi o modelo mais adequado para prever o número de vitórias de uma equipe até o final do campeonato. Ele apresentou um desempenho mais  , com menores erros e um **R² Score** mais elevado, o que indica uma melhor capacidade de generalização e precisão nas previsões.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A **Regressão Linear**, apesar de ser um modelo mais simples e interpretável, apresentou métricas ligeiramente inferiores, especialmente ao lidar com a complexidade dos dados e interações entre as variáveis.
 
@@ -1749,6 +1749,90 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
 
 
 ##### 4.5.4.4 Visualização de dados
+
+### 4.5.3 Hipótese 3: Probabilidade de vencer partidas até o final do campeonato - Random Forest
+
+**Nota:** 
+- Para acessar o modelos preditivo deste notebook, clique no link [Notebook Modelo Matches](../notebooks/modelo/teams_predicao.ipynb)
+- Para acessar a hipótese, clique no link [Notebook Hipótese Matches](../notebooks/hipoteses/teams_hipoteses.ipynb)
+
+
+#### 4.5.3.1 Descrição da Solução e Justificativa
+
+A solução final escolhida para prever o número de vitórias até o final do campeonato foi o modelo **Random Forest Regressor**. A escolha deste modelo se baseia em fatores técnicos, bem como nas necessidades de negócios e nos perfis das personas identificadas. Abaixo, detalho os principais pontos que justificam a escolha do modelo:
+
+1. **Desempenho Superior nas Métricas de Avaliação**:
+   - O **Random Forest Regressor** apresentou um **MAE** (Erro Médio Absoluto) de 0.365, um **R² Score** de 0.881 e um **RMSE** (Raiz do Erro Quadrático Médio) de 0.454, todos valores melhores do que os obtidos pela Regressão Linear. Estes resultados indicam que o modelo é mais preciso na previsão do número de vitórias, capturando melhor as variações nos dados.
+   - O R² Score de 0.881 sugere que o modelo consegue explicar 88,1% da variabilidade dos dados. Isso é particularmente importante no contexto de predição de vitórias, onde as variáveis analisadas podem ter comportamentos não-lineares que o Random Forest captura com mais eficácia.
+
+2. **Capacidade de Capturar Relações Complexas**:
+   - O Random Forest é uma técnica de ensemble que utiliza múltiplas árvores de decisão. Cada árvore contribui com previsões individuais que, ao serem combinadas, resultam em uma previsão robusta e menos suscetível a erros por overfitting. Esse modelo é capaz de identificar interações complexas entre as variáveis, capturando padrões e tendências que poderiam ser negligenciados por modelos lineares simples.
+   - No caso do campeonato, onde variáveis como `league_position`, `goal_difference`, e `points_per_game` têm relações interdependentes, o Random Forest consegue alavancar essas interações para melhorar a precisão das previsões.
+
+3. **Alinhamento com as Necessidades das Personas**:
+   - O modelo atende aos requisitos de diferentes personas, como **Rafael Silva**, um fã de futebol que deseja previsões confiáveis para tomar decisões sobre apostas e entender o desempenho dos times. A precisão do modelo aumenta a confiança de Rafael em seus resultados.
+   - Para **Lucas Oliveira**, um analista de desempenho, o Random Forest com suporte de explicabilidade SHAP permite que ele entenda como cada variável está contribuindo para as previsões, facilitando a identificação de áreas onde os times precisam melhorar.
+   - Além disso, para **Carla Martins**, uma gestora de um clube de futebol, o modelo pode ajudar a prever o desempenho futuro e a ajustar a estratégia do clube, maximizando as chances de vitória com base nos dados preditos.
+
+#### 4.5.3.2 Plano de Contingência
+
+Para lidar com potenciais limitações ou falhas do modelo, é fundamental ter um plano de contingência que possibilite a adaptação do sistema às variações dos dados e às condições do campeonato. Abaixo, apresento as estratégias de contingência que podem ser adotadas:
+
+- **Implementação de Monitoramento Contínuo**: É possível configurar um sistema de monitoramento contínuo das métricas de desempenho, como precisão, recall e erro médio absoluto. Se houver uma diminuição significativa na performance, podemos investigar a necessidade de atualizar o conjunto de dados ou incluir novas variáveis que capturem melhor as mudanças nas condições dos times e do campeonato.
+
+- **Ajuste e Reajuste de Hiperparâmetros**: Podemos realizar uma reavaliação periódica dos hiperparâmetros do modelo, como o número de estimadores, profundidade das árvores e critérios de divisão. Se for detectado um padrão de erros nas previsões, o ajuste desses parâmetros poderá ser uma solução para melhorar a adaptabilidade do modelo a novos cenários.
+
+- **Utilização de Modelos Alternativos**: Em casos em que o Random Forest Regressor não apresentar desempenho satisfatório, a adoção de um modelo alternativo, como a Regressão Linear, pode ser uma alternativa. Esta abordagem oferece simplicidade e facilidade de interpretação, além de exigir menos ajustes para novas implementações, sendo útil para fornecer previsões de maneira rápida e eficaz em cenários de emergência.
+
+- **Incorporação de Feedback do Usuário**: Podemos também estabelecer um canal de comunicação para coletar feedback contínuo dos usuários sobre a acurácia das previsões e os fatores críticos para eles. Isso permitiria não só ajustar o modelo com mais precisão às expectativas e necessidades dos usuários, como também orientar futuras atualizações e melhorias na estrutura do modelo.
+
+Este plano de contingência busca fornecer flexibilidade e rapidez na resposta a problemas de previsibilidade, assegurando que o modelo continue relevante e confiável para atender às demandas do projeto.
+
+#### 4.5.3.3 Explicabilidade do Modelo
+
+A explicabilidade é um aspecto essencial, dado o uso do modelo por perfis de usuários que buscam entender os motivos por trás das previsões. Utilizamos **SHAP** para fornecer uma análise detalhada de como cada variável impacta as previsões, tanto globalmente quanto em nível individual.
+
+- **Análise Global com SHAP**: O SHAP permitiu identificar que `league_position`, `goal_difference`, e `points_per_game` são as variáveis que mais influenciam o número de vitórias. Isso ajuda a entender como o modelo faz suas predições. Por exemplo, o `goal_difference` indica uma tendência clara: times com um saldo de gols positivo têm maior probabilidade de vitórias futuras.
+  
+- **Análise Local de Previsões Específicas**: Com o SHAP, analisamos previsões individuais, explicando como cada variável contribuiu para o resultado. Isso é útil, por exemplo, para entender o impacto de variáveis como `points_per_game` em times que estão entre os primeiros colocados. Esse tipo de análise permite que os gestores tomem decisões com base nos fatores mais influentes para cada equipe, aumentando a personalização da análise.
+
+#### 4.5.4 Verificação das Hipóteses
+
+Nossa principal hipótese, de que o **Random Forest Regressor** seria mais eficaz na previsão do número de vitórias, foi **confirmada** com base nas seguintes observações:
+
+- **Melhor Desempenho em Métricas**: Com um MAE menor e um R² Score maior que a Regressão Linear, o Random Forest demonstrou ser mais confiável, confirmando que o modelo é adequado para capturar a complexidade dos dados de desempenho dos times.
+  
+- **Capacidade de Generalização**: O modelo apresentou alta capacidade de generalização, como evidenciado pelo R² Score elevado e pela performance em cenários de teste, sugerindo que ele pode ser confiavelmente utilizado para prever o número de vitórias ao longo da temporada.
+
+#### 4.5.5 Uso do Grid Search na Otimização do Modelo
+
+Para assegurar que o modelo Random Forest Regressor estivesse otimizado, utilizamos **Grid Search** com validação cruzada para encontrar a melhor combinação de hiperparâmetros. O Grid Search permitiu a exploração sistemática de diferentes configurações, visando maximizar o desempenho do modelo.
+
+- **Parâmetros Otimizados**:
+  - `n_estimators`: Testamos valores de 50 a 200 para determinar o número ideal de árvores.
+  - `max_depth`: Analisamos profundidades de 5, 10, 15 e 20, buscando o equilíbrio entre complexidade e risco de overfitting.
+  - `min_samples_split` e `min_samples_leaf`: Ajustados para verificar a quantidade mínima de amostras para dividir um nó e para as folhas, respectivamente.
+  - `bootstrap`: Avaliamos as opções True e False para decidir se seria mais vantajoso usar amostragem com substituição.
+
+- **Processo de Validação Cruzada**:
+  - Utilizamos validação cruzada com 5 folds, garantindo que o modelo fosse treinado e testado em diferentes subconjuntos dos dados. Isso ajudou a reduzir o risco de overfitting e garantiu uma capacidade robusta de generalização.
+
+- **Resultados do Grid Search**:
+  - O melhor desempenho foi obtido com `n_estimators = 200`, `max_depth = 5`, `min_samples_split = 2`, `min_samples_leaf = 1`, e `bootstrap = False`. Esses parâmetros resultaram em um modelo com maior precisão, robustez e uma melhor capacidade de explicação das variações nos dados.
+
+O uso do Grid Search garantiu que o modelo estivesse ajustado para capturar as complexidades dos dados, oferecendo previsões mais precisas e alinhadas com as necessidades de usuários e analistas.
+
+#### 4.5.6 Visualização de Dados e Implementação Prática
+
+Para maximizar o valor das previsões e tornar os dados acessíveis, foi desenvolvido um **dashboard interativo** usando **Streamlit**, com funcionalidades essenciais:
+
+- **Seleção de Times e Previsão de Vitórias**: O dashboard permite aos usuários selecionar dois times e visualizar a previsão de vitórias de forma interativa. Após a escolha dos times, o modelo calcula e exibe as probabilidades de vitória, baseadas nos dados históricos e nas variáveis-chave identificadas pelo Random Forest.
+
+- **Visualização de Importância das Variáveis**: O dashboard apresenta gráficos de importância das variáveis, que ajudam os usuários a entender quais fatores são mais influentes. A apresentação das variáveis `league_position`, `goal_difference`, e `points_per_game` permite aos gestores identificar facilmente as áreas de foco.
+
+- **Análise de Impacto Detalhada**: Para os analistas, o dashboard inclui gráficos de dependência e gráficos de força com os valores de SHAP, permitindo que eles vejam como variáveis específicas influenciam as previsões para cada time. Isso facilita a identificação de padrões e oferece suporte para decisões informadas.
+
+O dashboard torna o produto final acessível e fácil de usar, atendendo às necessidades dos diferentes perfis de usuário. Essa implementação final adiciona valor ao projeto, promovendo uma experiência de usuário rica e intuitiva.
 
 ## <a name="c5"></a>5. Conclusões e Recomendações
 ```
