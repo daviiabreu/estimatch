@@ -1587,22 +1587,13 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A **Regressão Linear**, apesar de ser um modelo mais simples e interpretável, apresentou métricas ligeiramente inferiores, especialmente ao lidar com a complexidade dos dados e interações entre as variáveis.
 
 ### 4.5. Avaliação
-```
-- Descreva a solução final de modelo preditivo e justifique a escolha. 
-  Alinhe sua justificativa com a Seção 4.1, resgatando o entendimento 
-  do negócio e das personas, explicando de que formas seu modelo atende 
-  os requisitos e definições. 
-- Descreva também um plano de contingência para os casos em que o 
-  modelo falhar em suas predições.
-- Além disso, discuta sobre a explicabilidade do modelo (se aplicável) 
-  e realize a verificação de aceitação ou refutação das hipóteses.
-- Se aplicável, utilize equações, tabelas e gráficos de visualização 
-  de dados para melhor ilustrar seus argumentos. 
 
-Remova este bloco ao final
-```
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Após o desenvolvimento e comparação dos modelos preditivos discutidos na seção [4.4](#44-comparação-de-modelos), o grupo **StrikersAI** selecionou quatro soluções finais para o projeto **ESTIMATCH**, que consolida o MVP (*Minimum Viable Product* / Produto Minimamente Viável). Essas soluções foram escolhidas com base nas hipóteses levantadas durante o projeto, as quais podem ser visualizadas na seção [4.2.3](#423-hipóteses). 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Após o desenvolvimento e comparação dos modelos preditivos discutidos na seção [4.4](#44-comparação-de-modelos), o grupo **StrikersAI** selecionou quatro soluções finais para o projeto **ESTIMATCH**. Essas soluções foram escolhidas com base nas hipóteses levantadas durante o projeto que podem ser visualizadas na seção [4.2.3](#423-hipóteses), alinhadas aos objetivos e às personas descritas na seção [4.1](#41-compreensão-do-problema). A seguir, cada solução é detalhada de acordo com sua hipótese, juntamente com a justificativa da escolha do modelo correspondente:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O processo de seleção foi alinhado aos objetivos do projeto e às personas descritas na seção [4.1.6](#416-personas). As personas, que incluem fãs de futebol, analistas de desempenho e empresários, foram criadas com base em pesquisas de mercado e entrevistas com especialistas. Elas nos ajudaram a compreender profundamente as necessidades e expectativas dos usuários, permitindo que fosse desenvolvido soluções que realmente agregam valor. O entendimento de negócios da IBM foi um passo importante no desenvolvimento do projeto, que permitiu que a euipe focasse no que era essencial, tanto para a IBM quanto para o cliente.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A seguir, cada solução é detalhada de acordo com sua hipótese, juntamente com a justificativa da escolha do modelo correspondente:
+
 
 #### 4.5.1 Hipótese 1: Probabilidade do Time Vencer - Matches
 
@@ -1611,6 +1602,9 @@ Remova este bloco ao final
 - Para acessar a hipótese, clique no link [Notebook Hipótese Matches](../notebooks/hipoteses/matches_hipoteses.ipynb)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para esta hipótese, os modelos **Random Forest Classificação** e **Regressão Logística** foram comparados. O modelo final escolhido foi o **Random Forest Classificação**, que apresentou melhor desempenho ao fazer as predições considerando às variáveis de times e partidas. A justificativa para essa escolha está na capacidade do modelo de lidar com dados complexos, oferecer previsões certeiras e lidar bem com overfitting. A **Regressão Logística** apresentou bons resultados, como uma `AUC` de 0,94. No entanto, devido à sua menor capacidade de lidar com interações complexas entre as variáveis, optou-se pelo **Random Forest**, que se mostrou mais eficiente na previsão das vitórias do time da casa, conforme discutido na Seção [4.4.1.3](#4413-comparação-entre-as-métricas-dos-modelos-da-hipótese-1).
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essa escolha do modelo se alinha diretamente às necessidades de nossas personas, especialmente **Rafael Silva**, um fã de futebol que busca um modelo preditivo que forneça previsões de jogos e estatísticas detalhadas. Com essa solução, Rafael poderá tomar decisões mais informadas em suas apostas, melhorando sua experiência como torcedor. O uso do modelo Random Forest Classificação, atende à demanda de Rafael por previsões mais confiáveis no contexto esportivo.
+
 
 ##### 4.5.1.1 Plano de Contingência
 
@@ -1635,7 +1629,7 @@ Remova este bloco ao final
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A visualização gerada pelo LIME oferece uma perspectiva clara de como cada característica contribui para a previsão, que permite que a equipe técnica da IBM tome decisões com base em uma compreensão mais profunda de desempenho.
 
 <div align="center">
-<sub>Figura 24 - Visualização LIME para Previsões - Tabela Matches</sub>
+<sub>Figura 31 - Visualização LIME para Previsões - Tabela Matches</sub>
 <br>
 <img src="../assets/secao_4.4/explicabilidade_lime.png" alt="Visualização LIME - Tabela Matches">
 <br>
@@ -1652,25 +1646,31 @@ Remova este bloco ao final
   
 - **Generalização robusta**: O modelo **Random Forest** demonstrou maior capacidade de generalização, com uma **AUC de 0,97**, superando a **Regressão Logística** em termos de equilíbrio entre as classes, conforme mostrado na tabela de métricas comparativas da Seção [4.4.1.3](#4413-comparação-entre-as-métricas-dos-modelos-da-hipótese-1).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com base nesses dados e na comparação dos modelos, concluiu-se que a escolha do Random Forest é a solução mais eficiente para o projeto ESTIMATCH, especialmente no cenário de previsão de vitórias dos times.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com base nesses dados e na comparação dos modelos, concluiu-se que a escolha do Random Forest é a solução mais eficiente para o projeto **ESTIMATCH**, especialmente no cenário de previsão de vitórias dos times.
 
-
-##### 4.5.1.4 Visualização de dados
 ##### 4.5.1.4 Visualização de Dados
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para facilitar a interpretação e a utilização dos modelos preditivos desenvolvidos, será criado um dashboard interativo utilizando **Streamlit**. Este dashboard permitirá aos usuários inserir os nomes de dois times e obter a probabilidade de vitória de cada um, com base nas análises realizadas ao longo do projeto **ESTIMATCH**.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para facilitar a interpretação e a utilização dos modelos preditivos desenvolvidos, foi criado um dashboard interativo utilizando **Streamlit**. O dashboard permite aos usuários inserir os nomes de dois times e obter a probabilidade de vitória de cada um, com base nas análises realizadas ao longo do projeto **ESTIMATCH**.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O dashboard apresentará uma interface amigável e intuitiva, onde os usuários poderão:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O dashboard apresenta uma interface simples e intuitiva, onde os usuários poderão:
 
-- **Selecionar os times**: Uma funcionalidade de busca permitirá que os usuários escolham os times que desejam comparar, garantindo uma experiência de uso fluida.
+- **Selecionar os times**: Uma funcionalidade de busca permite que os usuários escolham os times que desejam comparar, garantindo uma experiência de uso fluida.
   
-- **Visualizar as probabilidades**: Após a seleção dos times, o modelo preditivo será acionado para calcular as probabilidades de vitória, apresentando os resultados de forma clara e concisa.
+- **Visualizar as probabilidades**: Após a seleção dos times, o modelo preditivo será acionado para calcular as probabilidades de vitória, apresentando os resultados de forma clara.
   
-- **Explorar os dados**: Além das probabilidades, o dashboard incluirá gráficos e visualizações que destacam os fatores mais relevantes que influenciam as previsões, como a importância das variáveis analisadas pelo modelo **Random Forest**.
+- **Explorar os dados**: Além das probabilidades, o dashboard inclue gráficos e visualizações que destacam os fatores mais relevantes que influenciam as previsões, como a importância das variáveis analisadas pelo modelo **Random Forest**.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Esse sistema permitirá que os usuários, sejam eles torcedores ou profissionais do setor esportivo, tomem decisões informadas com base nas previsões e nas análises detalhadas fornecidas pelo modelo. A visualização clara dos dados e resultados é fundamental para aumentar a confiança nas predições do modelo, promovendo uma melhor compreensão do cenário de partidas de futebol.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com esse sistema é possível que os usuários, sejam eles torcedores ou profissionais do setor esportivo, tomem decisões informadas com base nas previsões e nas análises detalhadas fornecidas pelo modelo. A visualização clara dos dados e resultados é fundamental para aumentar a confiança nas predições do modelo, promovendo uma melhor compreensão do cenário de partidas de futebol.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A implementação do dashboard com Streamlit não apenas agrega valor ao projeto, mas também democratiza o acesso às análises preditivas, permitindo que qualquer pessoa interessada possa utilizar as informações de forma prática e eficiente.
+<div align="center">
+<sub>Figura 32 - Dashboard - Matches</sub>
+<br>
+<img src="../assets/secao_4.5/dashboard_matches.png" alt="Dashboard - Matches">
+<br>
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A implementação desse dashboard não apenas agrega valor ao projeto, mas também facilita o acesso às análises preditivas, permitindo que qualquer pessoa interessada possa utilizar as informações de forma prática e eficiente.
 
 
 #### 4.5.2 Hipótese 2: Probabilidade de um Jogador Marcar um Gol - Players
