@@ -1718,7 +1718,19 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
 ##### 4.5.4.4 Visualização de dados
 
 ## <a name="c5"></a>5. Conclusões e Recomendações
-```
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Concluindo, o projeto alcançou seu objetivo de fornecer uma ferramenta preditiva eficiente ao contexto de futebol, demonstrando o potencial da análise de dados para melhorar a tomada de decisões e a experiência dos espectadores. Esses resultados oferecem não apenas uma vantagem estratégica para o parceiro, mas também para analistas e equipes técnicas, além de abrir portas para inovações futuras no âmbito esportivo.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta seção, são apresentados os resultados do projeto e suas implicações para o futebol. O uso de modelos preditivos para analisar partidas do Brasileirão gerou resultados expressivos, destacando a precisão e confiabilidade na previsão de resultados e desempenho individual de jogadores. Além de avaliar o desempenho dos modelos, como o Random Forest, que se destacou em diversas métricas, o ESTIMATCH também explorou o impacto de técnicas de otimização e explicabilidade, ampliando a aplicabilidade do modelo em contextos reais.
+
+### 5.1  Resultados
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O projeto ESTIMATCH obteve resultados promissores ao aplicar modelos preditivos para prever o desempenho em partidas de futebol do Brasileirão (Série A). Entre os modelos utilizados, o modelo Random Forest se destacou por sua eficácia nas previsões do resultado e gols dos jogadores, atingindo acurácias de 80,82% e 84,42% e um R² de 0,881 na análise de vitórias das equipes até o final do campeonato, demonstrando uma precisão interessante. A utilização de técnicas como o Grid Search para otimização de hiperparâmetros e a ferramenta LIME para explicabilidade contribuiu para a melhora das métricas e interpretabilidade dos resultados.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Esses resultados têm implicações significativas para o negócio, dando um exemplo de confiança e valor para os clientes do parceiro. Para os fãs de futebol, o modelo fornece previsões confiáveis que podem melhorar sua experiência ao acompanhar as partidas. E, para os analistas de desempenho, a previsão detalhada do individual dos jogadores e times oferece uma vantagem importante, permitindo o ajuste das táticas e estratégias de acordo com as tendências encontradas. Assim, o projeto reforça a capacidade da análise preditiva no futebol, além de ampliar as oportunidades de inovação no setor esportivo, oferecendo uma ferramenta prática para diversos clientes.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Um insight inesperado durante o projeto, foram os elevados números de empates nas predições, mesmo de diferentes modelos utilizados. Podendo ser interpretado como um equilíbrio entre os times durante as partidas ou até um histórico de dados com muitos empates. Além disso, no predição de qual probabilidade um jogador tem de marcar, tivemos resultados elevados de defensores. Tendo como exemplo, o jogador Gustavo Gomez do Palmeiras, tinha uma probabilidade de 83% de marcar um gol, algo que não ocorreu, porém é interessante possuir essa variedade, para demonstrar que nem sempre só atacantes podem fazer gols, mesmo estando mais propensos. Para o parceiro e futuros clientes, esses insights oferecem um entendimento mais profundo sobre o equilíbrio nas partidas. Com base nisso, analistas podem considerar novas abordagens para ajustar as previsões futuras.
+
 Escreva, de forma resumida, sobre os principais resultados do seu 
 projeto e faça recomendações formais ao seu parceiro de negócios em 
 relação ao uso desse modelo. Você pode aproveitar este espaço para 
@@ -1728,8 +1740,6 @@ Não se esqueça também das pessoas que serão potencialmente afetadas
 pelas decisões do modelo preditivo e elabore recomendações que ajudem 
 seu parceiro a tratá-las de maneira estratégica e ética. 
 
-Remova este bloco ao final
-```
 
 ## <a name="c6"></a>6. Referências
 [1] Data Science Process Alliance. CRISP-DM: A Standard Methodology to Ensure a Successful Data Mining Project. Disponível em: <https://www.datascience-pm.com/crisp-dm-2/>. Acesso em: 3 set. 2024.
