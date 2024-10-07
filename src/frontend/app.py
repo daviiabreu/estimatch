@@ -5,10 +5,10 @@ import placar
 import players
 
 # Configuração da página deve ser a primeira chamada do Streamlit
-st.set_page_config(page_title="Minha Aplicação", layout="wide")
+st.set_page_config(page_title="StrikersAI Dashboard", layout="wide")
 
 # Título da aplicação
-st.markdown("<h1 style='text-align: center;'>Minha Aplicação</h1>", unsafe_allow_html=True)
+st.markdown("<h1 style='text-align: center;'>StrikersAI Dashboard</h1>", unsafe_allow_html=True)
 
 # Navegação com st.selectbox na barra lateral
 selected_tab = st.sidebar.selectbox("Selecione o dashboard", ["", "Match", "Teams", "Placar", "Players"])
