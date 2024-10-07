@@ -739,9 +739,9 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 
 <div align="center">
 <sub>Figura 11 - Correlação de estatísticas dos jogadores</sub>
-<br>
+
 <img src="../assets/graficos/graf1.png" alt="Heatmap">
-<br>
+
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
@@ -762,11 +762,12 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 
 <div align="center">
 <sub>Figura 12 - Histograma de gols do time da casa</sub>
-<br>
+
 <img src="../assets/graficos/grafico_matche1.png" alt="Histograma de Gols do Time da Casa">
-<br>
+
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O histograma acima mostra a distribuição dos gols marcados pelo time da casa ao longo das partidas. O gráfico revela a frequência com que diferentes quantidades de gols são marcadas, proporcionando dados sobre padrões de desempenho ofensivo. A distribuição pode indicar se há uma tendência predominante, como um número comum de gols marcados em um grande número de partidas, ou se os resultados são mais variados.
 
 <div align="center">
@@ -807,6 +808,7 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Nota:** Devido ao grande número de tabelas, irá ser usado como exemplo apenas uma, a table players. <br>
 
 ##### Missing Values e Dados Nulos
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os dados tratados foram analisados e envolvem dois tipos de casos, missing values (valores ausentes) e dados nulos. Essas inconsistências são definidas como: Os Missing Values, como o próprio nome diz, esse tipo de dados envolve a falta de material; Os Dados Nulos abrangem os dados nos quais são preenchidos pelo valor zero (nulo). A existência de colunas inteiras compostas por informações dessa cunha era uma vertente real, onde poderiam distorcer os resultados e comprometer a acurácia dos modelos, portanto exclusão dessas colunas foi necessária para garantir a análise correta dos dados. <br>
 
 ##### Dados Redundantes
@@ -814,15 +816,19 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dados redundantes em uma tabela são informações duplicadas ou repetitivas que não acrescentam valor ao conjunto de dados e podem gerar um grande volume de dados inaproveitáveis, dificultar análises precisas e diminuir a eficiência dos modelos de machine learning. Nesse sentido, a maioria dos dados redundantes que enfrentamos envolvem features que derivam de outras, isto é, dados onde a partir de outros dois dados podemos aplicar uma fórmula e obte-lo, nesse caso temos três tipos de features que decidimos excluir:
 
 ##### per_game
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As features que são agrupadas com o título “per_game”, incluem as colunas onde participam de uma fórmula que seria o dado de um jogador dividido pela quantidade de jogos que ele jogou. Podemos tomar como exemplo, a feature goals_per_game, que é formada pelo goals_total_overall (gols totais de um jogador) dividido pelas appearances_overall (aparições em partidas de um jogador).
 
 ##### per_90_overall
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os dados onde envolvem as informações de um jogador multiplicado por 90 e dividido pela quantidade em minutos que ele jogou, fazem parte da feature per_90_overall, ou seja, eventos que acontecem em 90 minutos de jogo. Pode-se ilustrar com a feature goals_per_90_overall, que é formada pela coluna goals_total_overall multiplicada por 90 e dividida pela coluna minutes_played_overall.
 
 ##### percentile
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essa feature é baseada em uma informação qualquer de um jogador e é relacionada com a média desses dados e comparada com outros jogadores. Podemos ilustrar com pass_completion_rate_percentile_overall, essa feature é formada pela divisão entre os passes completos pelo (passes_completed_total_overall) total de passes dados (passes_total_overall), e assim feita uma média de todos esses dados e comparado estatísticamente com ela. Se um jogador tem 80 de pass_completion_rate_percentile_overall quer dizer que ele tem a taxa de passes completos maior que 80% dos jogadores.
 
 ##### Somados
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesse caso, há features que são a soma de outras colunas, como no caso das categorias home e away, que representam jogos fora e dentro de casa, isso resulta em dados que são “gerais” serem redundantes, pois são a soma dessas duas. Para um melhor esclarecimento, podemos tomar como exemplo a feature shots_total_overall, que em sua definição são os chutes totais dados por um jogador. Essa coluna se classifica como um dado redundante pois é a soma dos chutes no gol (shots_on_target_total_overall) e fora do gol (shots_off_target_total_overall).
 
 ##### Outliers
@@ -1132,17 +1138,39 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 ### 4.4. Comparação de Modelos
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Durante o projeto, foram exploradas diferentes hipóteses relacionadas ao desempenho de equipes e jogadores, com o objetivo de prever as probabilidades de eventos dentro de uma partida de futebol. Para cada hipótese, desenvolvemos diversos modelos, escolhidos com base em autoestudos e palestras, que ajudaram a identificar os algoritmos mais adequados para realizar previsões em jogos de futebol. Avaliamos os hiperparâmetros e as métricas de cada modelo com o intuito de comparar o desempenho e selecionar aquele com a melhor precisão. A seguir, apresentamos as hipóteses testadas e suas respectivas métricas:
+
 #### Hipótese 1: Probabilidade do time vencer (Matches)
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta hipótese, buscou-se prever se uma equipe venceria uma partida com base em características relevantes, como desempenho anterior, estatísticas dos jogadores e condições da partida. Dois modelos foram desenvolvidos para essa hipótese: 
+
 - **Random Forest Classificação:** Focado em identificar padrões complexos e interações entre as variáveis para prever a probabilidade de vitória de um time.
+
 - **Regressão Logística:** Um modelo estatístico que calcula a probabilidade de um time vencer utilizando uma função logística, ideal para variáveis binárias (vitória ou derrota).
+
 #### Hipótese 2: Probabilidade de um jogador marcar um gol (Players)
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; A segunda hipótese visou prever se um jogador teria probabilidade de marcar um gol durante a partida. Para essa hipótese, foram explorados dois modelos:
+
 - **XGBoost:** Um algoritmo de boosting que otimiza a performance ajustando os pesos de erros cometidos em iterações anteriores, ideal para problemas de classificação como este.
+
 - **Random Forest Classificação:** Algoritmo utilizado para detectar interações não lineares entre as variáveis e prever a probabilidade de um jogador marcar um gol.
+
 #### Hipótese 3: Probabilidade de uma equipe vencer partidas até o final do campeonato
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Nesta hipótese, o objetivo foi prever a quantidade de partidas que cada equipe venceria de acordo com as partidas restantes do campeonato, considerando o desempenho acumulado das equipes até o momento da predição, além de outras variáveis relevantes, como saldo de gols e confrontos diretos.
+
 - **Random Forest Regressor:** Esse modelo foi utilizado para identificar padrões ao longo do campeonato e prever a quantidade partidas que a equipe venceria em relalção às partidas restantes, analisando os fatores que mais influenciam o desempenho em cada partida.
+
+- **Regressão Logística:** Algoritmo utilizado para prever a quantidade de partidas que uma equipe deve vencer das suas partidas restantes, considerando variáveis como saldo de gols, desempenho ofensivo e defensivo, e confrontos diretos.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Em seguida, serão detalhados com mais profundidade os modelos desenvolvidos para cada hipótese, explicando seu funcionamento, as métricas utilizadas, os hiperparâmetros ajustados e otimizações realizadas, além de uma comparação entre os modelos e a justificativa para a escolha de um modelo específico.
+
+#### Hipótese 3: Probabilidade de uma equipe vencer partidas até o final do campeonato
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Nesta hipótese, o objetivo foi prever a quantidade de partidas que cada equipe venceria de acordo com as partidas restantes do campeonato, considerando o desempenho acumulado das equipes até o momento da predição, além de outras variáveis relevantes, como saldo de gols e confrontos diretos.
+
+- **Random Forest Regressor:** Esse modelo foi utilizado para identificar padrões ao longo do campeonato e prever a quantidade partidas que a equipe venceria em relalção às partidas restantes, analisando os fatores que mais influenciam o desempenho em cada partida.
+
 - **Regressão Logística:** Algoritmo utilizado para prever a quantidade de partidas que uma equipe deve vencer das suas partidas restantes, considerando variáveis como saldo de gols, desempenho ofensivo e defensivo, e confrontos diretos.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Em seguida, serão detalhados com mais profundidade os modelos desenvolvidos para cada hipótese, explicando seu funcionamento, as métricas utilizadas, os hiperparâmetros ajustados e otimizações realizadas, além de uma comparação entre os modelos e a justificativa para a escolha de um modelo específico.
@@ -1160,19 +1188,24 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para avaliar o desempenho do modelo, foram utilizadas as seguintes métricas:
 
 - **Acurácia**: 0.8082. Mede a proporção de previsões corretas em relação ao total. Essa métrica indica o quão frequentemente o modelo acerta.
+
 - **Acurácia Balanceada**: 0.7600. Mede a média da acurácia obtida em cada classe, corrigindo o impacto de classes desbalanceadas. É útil quando há desbalanceamento entre as classes.
+
 - **Precisão (Precision)**: Avalia a proporção de verdadeiros positivos em relação aos positivos previstos. Resultados:
   - Classe 0 (ex.: time visitante vence): 0.50
   - Classe 1 (ex.: empate): 0.91
   - Classe 2 (ex.: time da casa vence): 0.89
+
 - **Recall (Sensibilidade)**: Mede a capacidade do modelo de identificar corretamente os verdadeiros positivos. Resultados:
   - Classe 0: 0.57
   - Classe 1: 0.77
   - Classe 2: 0.94
+
 - **F1-Score**: Combina precisão e recall em uma métrica única, balanceando ambas. Resultados:
   - Classe 0: 0.53
   - Classe 1: 0.83
   - Classe 2: 0.91
+
 - **AUC-ROC (Área sob a Curva ROC)**: Avalia a capacidade do modelo em distinguir entre as classes, medindo a sensibilidade contra a especificidade e como prever corretamente qual time tem mais chance de vencer.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A matriz de confusão é apresentada a seguir, mostrando as previsões versus os valores reais. Ela indica quantas vezes o modelo acertou ou errou cada classe:
@@ -1582,7 +1615,7 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
 
 #### 4.4.3.4 Conclusão
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com base nos resultados das métricas e nas análises dos coeficientes e importâncias das variáveis, podemos concluir que, até o momento, o **Random Forest Regressor** foi o modelo mais adequado para prever o número de vitórias de uma equipe até o final do campeonato. Ele apresentou um desempenho mais robusto, com menores erros e um **R² Score** mais elevado, o que indica uma melhor capacidade de generalização e precisão nas previsões.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com base nos resultados das métricas e nas análises dos coeficientes e importâncias das variáveis, podemos concluir que, até o momento, o **Random Forest Regressor** foi o modelo mais adequado para prever o número de vitórias de uma equipe até o final do campeonato. Ele apresentou um desempenho mais  , com menores erros e um **R² Score** mais elevado, o que indica uma melhor capacidade de generalização e precisão nas previsões.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A **Regressão Linear**, apesar de ser um modelo mais simples e interpretável, apresentou métricas ligeiramente inferiores, especialmente ao lidar com a complexidade dos dados e interações entre as variáveis.
 
@@ -1737,6 +1770,90 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
 
 
 ##### 4.5.4.4 Visualização de dados
+
+### 4.5.3 Hipótese 3: Probabilidade de vencer partidas até o final do campeonato - Random Forest
+
+**Nota:** 
+- Para acessar o modelos preditivo deste notebook, clique no link [Notebook Modelo Matches](../notebooks/modelo/teams_predicao.ipynb)
+- Para acessar a hipótese, clique no link [Notebook Hipótese Matches](../notebooks/hipoteses/teams_hipoteses.ipynb)
+
+
+#### 4.5.3.1 Descrição da Solução e Justificativa
+
+A solução final escolhida para prever o número de vitórias até o final do campeonato foi o modelo **Random Forest Regressor**. A escolha deste modelo se baseia em fatores técnicos, bem como nas necessidades de negócios e nos perfis das personas identificadas. Abaixo, detalho os principais pontos que justificam a escolha do modelo:
+
+1. **Desempenho Superior nas Métricas de Avaliação**:
+   - O **Random Forest Regressor** apresentou um **MAE** (Erro Médio Absoluto) de 0.365, um **R² Score** de 0.881 e um **RMSE** (Raiz do Erro Quadrático Médio) de 0.454, todos valores melhores do que os obtidos pela Regressão Linear. Estes resultados indicam que o modelo é mais preciso na previsão do número de vitórias, capturando melhor as variações nos dados.
+   - O R² Score de 0.881 sugere que o modelo consegue explicar 88,1% da variabilidade dos dados. Isso é particularmente importante no contexto de predição de vitórias, onde as variáveis analisadas podem ter comportamentos não-lineares que o Random Forest captura com mais eficácia.
+
+2. **Capacidade de Capturar Relações Complexas**:
+   - O Random Forest é uma técnica de ensemble que utiliza múltiplas árvores de decisão. Cada árvore contribui com previsões individuais que, ao serem combinadas, resultam em uma previsão robusta e menos suscetível a erros por overfitting. Esse modelo é capaz de identificar interações complexas entre as variáveis, capturando padrões e tendências que poderiam ser negligenciados por modelos lineares simples.
+   - No caso do campeonato, onde variáveis como `league_position`, `goal_difference`, e `points_per_game` têm relações interdependentes, o Random Forest consegue alavancar essas interações para melhorar a precisão das previsões.
+
+3. **Alinhamento com as Necessidades das Personas**:
+   - O modelo atende aos requisitos de diferentes personas, como **Rafael Silva**, um fã de futebol que deseja previsões confiáveis para tomar decisões sobre apostas e entender o desempenho dos times. A precisão do modelo aumenta a confiança de Rafael em seus resultados.
+   - Para **Lucas Oliveira**, um analista de desempenho, o Random Forest com suporte de explicabilidade SHAP permite que ele entenda como cada variável está contribuindo para as previsões, facilitando a identificação de áreas onde os times precisam melhorar.
+   - Além disso, para **Carla Martins**, uma gestora de um clube de futebol, o modelo pode ajudar a prever o desempenho futuro e a ajustar a estratégia do clube, maximizando as chances de vitória com base nos dados preditos.
+
+#### 4.5.3.2 Plano de Contingência
+
+Para lidar com potenciais limitações ou falhas do modelo, é fundamental ter um plano de contingência que possibilite a adaptação do sistema às variações dos dados e às condições do campeonato. Abaixo, apresento as estratégias de contingência que podem ser adotadas:
+
+- **Implementação de Monitoramento Contínuo**: É possível configurar um sistema de monitoramento contínuo das métricas de desempenho, como precisão, recall e erro médio absoluto. Se houver uma diminuição significativa na performance, podemos investigar a necessidade de atualizar o conjunto de dados ou incluir novas variáveis que capturem melhor as mudanças nas condições dos times e do campeonato.
+
+- **Ajuste e Reajuste de Hiperparâmetros**: Podemos realizar uma reavaliação periódica dos hiperparâmetros do modelo, como o número de estimadores, profundidade das árvores e critérios de divisão. Se for detectado um padrão de erros nas previsões, o ajuste desses parâmetros poderá ser uma solução para melhorar a adaptabilidade do modelo a novos cenários.
+
+- **Utilização de Modelos Alternativos**: Em casos em que o Random Forest Regressor não apresentar desempenho satisfatório, a adoção de um modelo alternativo, como a Regressão Linear, pode ser uma alternativa. Esta abordagem oferece simplicidade e facilidade de interpretação, além de exigir menos ajustes para novas implementações, sendo útil para fornecer previsões de maneira rápida e eficaz em cenários de emergência.
+
+- **Incorporação de Feedback do Usuário**: Podemos também estabelecer um canal de comunicação para coletar feedback contínuo dos usuários sobre a acurácia das previsões e os fatores críticos para eles. Isso permitiria não só ajustar o modelo com mais precisão às expectativas e necessidades dos usuários, como também orientar futuras atualizações e melhorias na estrutura do modelo.
+
+Este plano de contingência busca fornecer flexibilidade e rapidez na resposta a problemas de previsibilidade, assegurando que o modelo continue relevante e confiável para atender às demandas do projeto.
+
+#### 4.5.3.3 Explicabilidade do Modelo
+
+A explicabilidade é um aspecto essencial, dado o uso do modelo por perfis de usuários que buscam entender os motivos por trás das previsões. Utilizamos **SHAP** para fornecer uma análise detalhada de como cada variável impacta as previsões, tanto globalmente quanto em nível individual.
+
+- **Análise Global com SHAP**: O SHAP permitiu identificar que `league_position`, `goal_difference`, e `points_per_game` são as variáveis que mais influenciam o número de vitórias. Isso ajuda a entender como o modelo faz suas predições. Por exemplo, o `goal_difference` indica uma tendência clara: times com um saldo de gols positivo têm maior probabilidade de vitórias futuras.
+  
+- **Análise Local de Previsões Específicas**: Com o SHAP, analisamos previsões individuais, explicando como cada variável contribuiu para o resultado. Isso é útil, por exemplo, para entender o impacto de variáveis como `points_per_game` em times que estão entre os primeiros colocados. Esse tipo de análise permite que os gestores tomem decisões com base nos fatores mais influentes para cada equipe, aumentando a personalização da análise.
+
+#### 4.5.4 Verificação das Hipóteses
+
+Nossa principal hipótese, de que o **Random Forest Regressor** seria mais eficaz na previsão do número de vitórias, foi **confirmada** com base nas seguintes observações:
+
+- **Melhor Desempenho em Métricas**: Com um MAE menor e um R² Score maior que a Regressão Linear, o Random Forest demonstrou ser mais confiável, confirmando que o modelo é adequado para capturar a complexidade dos dados de desempenho dos times.
+  
+- **Capacidade de Generalização**: O modelo apresentou alta capacidade de generalização, como evidenciado pelo R² Score elevado e pela performance em cenários de teste, sugerindo que ele pode ser confiavelmente utilizado para prever o número de vitórias ao longo da temporada.
+
+#### 4.5.5 Uso do Grid Search na Otimização do Modelo
+
+Para assegurar que o modelo Random Forest Regressor estivesse otimizado, utilizamos **Grid Search** com validação cruzada para encontrar a melhor combinação de hiperparâmetros. O Grid Search permitiu a exploração sistemática de diferentes configurações, visando maximizar o desempenho do modelo.
+
+- **Parâmetros Otimizados**:
+  - `n_estimators`: Testamos valores de 50 a 200 para determinar o número ideal de árvores.
+  - `max_depth`: Analisamos profundidades de 5, 10, 15 e 20, buscando o equilíbrio entre complexidade e risco de overfitting.
+  - `min_samples_split` e `min_samples_leaf`: Ajustados para verificar a quantidade mínima de amostras para dividir um nó e para as folhas, respectivamente.
+  - `bootstrap`: Avaliamos as opções True e False para decidir se seria mais vantajoso usar amostragem com substituição.
+
+- **Processo de Validação Cruzada**:
+  - Utilizamos validação cruzada com 5 folds, garantindo que o modelo fosse treinado e testado em diferentes subconjuntos dos dados. Isso ajudou a reduzir o risco de overfitting e garantiu uma capacidade robusta de generalização.
+
+- **Resultados do Grid Search**:
+  - O melhor desempenho foi obtido com `n_estimators = 200`, `max_depth = 5`, `min_samples_split = 2`, `min_samples_leaf = 1`, e `bootstrap = False`. Esses parâmetros resultaram em um modelo com maior precisão, robustez e uma melhor capacidade de explicação das variações nos dados.
+
+O uso do Grid Search garantiu que o modelo estivesse ajustado para capturar as complexidades dos dados, oferecendo previsões mais precisas e alinhadas com as necessidades de usuários e analistas.
+
+#### 4.5.6 Visualização de Dados e Implementação Prática
+
+Para maximizar o valor das previsões e tornar os dados acessíveis, foi desenvolvido um **dashboard interativo** usando **Streamlit**, com funcionalidades essenciais:
+
+- **Seleção de Times e Previsão de Vitórias**: O dashboard permite aos usuários selecionar dois times e visualizar a previsão de vitórias de forma interativa. Após a escolha dos times, o modelo calcula e exibe as probabilidades de vitória, baseadas nos dados históricos e nas variáveis-chave identificadas pelo Random Forest.
+
+- **Visualização de Importância das Variáveis**: O dashboard apresenta gráficos de importância das variáveis, que ajudam os usuários a entender quais fatores são mais influentes. A apresentação das variáveis `league_position`, `goal_difference`, e `points_per_game` permite aos gestores identificar facilmente as áreas de foco.
+
+- **Análise de Impacto Detalhada**: Para os analistas, o dashboard inclui gráficos de dependência e gráficos de força com os valores de SHAP, permitindo que eles vejam como variáveis específicas influenciam as previsões para cada time. Isso facilita a identificação de padrões e oferece suporte para decisões informadas.
+
+O dashboard torna o produto final acessível e fácil de usar, atendendo às necessidades dos diferentes perfis de usuário. Essa implementação final adiciona valor ao projeto, promovendo uma experiência de usuário rica e intuitiva.
 
 ## <a name="c5"></a>5. Conclusões e Recomendações
 
