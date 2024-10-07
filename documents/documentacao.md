@@ -1602,6 +1602,121 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
 Remova este bloco ao final
 ```
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Após o desenvolvimento e comparação dos modelos preditivos discutidos na seção [4.4](#44-comparação-de-modelos), o grupo **StrikersAI** selecionou quatro soluções finais para o projeto **ESTIMATCH**. Essas soluções foram escolhidas com base nas hipóteses levantadas durante o projeto que podem ser visualizadas na seção [4.2.3](#423-hipóteses), alinhadas aos objetivos e às personas descritas na seção [4.1](#41-compreensão-do-problema). A seguir, cada solução é detalhada de acordo com sua hipótese, juntamente com a justificativa da escolha do modelo correspondente:
+
+#### 4.5.1 Hipótese 1: Probabilidade do Time Vencer - Matches
+
+**Nota:** 
+- Para acessar o modelos preditivo deste notebook, clique no link [Notebook Modelo Matches](../notebooks/modelo/matches_predicao_random_forest.ipynb)
+- Para acessar a hipótese, clique no link [Notebook Hipótese Matches](../notebooks/hipoteses/matches_hipoteses.ipynb)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para esta hipótese, os modelos **Random Forest Classificação** e **Regressão Logística** foram comparados. O modelo final escolhido foi o **Random Forest Classificação**, que apresentou melhor desempenho ao fazer as predições considerando às variáveis de times e partidas. A justificativa para essa escolha está na capacidade do modelo de lidar com dados complexos, oferecer previsões certeiras e lidar bem com overfitting. A **Regressão Logística** apresentou bons resultados, como uma `AUC` de 0,94. No entanto, devido à sua menor capacidade de lidar com interações complexas entre as variáveis, optou-se pelo **Random Forest**, que se mostrou mais eficiente na previsão das vitórias do time da casa, conforme discutido na Seção [4.4.1.3](#4413-comparação-entre-as-métricas-dos-modelos-da-hipótese-1).
+
+##### 4.5.1.1 Plano de Contingência
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com o modelo já finalizado, é importante considerar medidas para lidar com situações onde o produto final possa falhar. Dessa forma para garantir que o modelo atenda aos requisitos do projeto mesmo em situações de falha, foi elaborado um plano de contingência com os seguintes pontos:
+
+- **Monitoramento contínuo dos dados**: O desempenho do modelo será monitorado regularmente. Se for detectada uma queda significativa na precisão ou recall, os dados serão revisados e o modelo re-treinado com novos dados ou ajustado com técnicas de balanceamento de classes.
+  
+- **Ajuste de hiperparâmetros**: Caso o modelo continue a apresentar falhas nas previsões, será realizada uma nova rodada de tuning de hiperparâmetros, testando diferentes combinações como a profundidade das árvores e o número de estimadores, para otimizar o desempenho.
+  
+- **Modelo alternativo**: Se o **Random Forest** continuar falhando, o modelo de **Regressão Logística**, que apresentou bons resultados em termos de AUC (0,94), poderá ser utilizado como backup. Embora seu desempenho seja inferior ao do **Random Forest** em alguns aspectos, ele oferece maior simplicidade e explicabilidade em determinados contextos.
+
+- **Respostas aos Feedbacks**: Atualizar o modelo a cada feedback que a equipe responsável der, visando o aprimoramento das predições.
+
+##### 4.5.1.2 Explicabilidade do Modelo
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uma das preocupações com o **Random Forest** é sua complexidade, já que ele é um modelo de **ensemble**, uma técnica que combina vários modelos. Para trazer mais clareza às previsões e ajudar a entender melhor os fatores que influenciam os resultados, aplicamos a técnica **LIME (Local Interpretable Model-agnostic Explanations)**. O LIME permite analisar e explicar como cada variável afeta as previsões em casos específicos, oferecendo uma visão mais clara e fácil de interpretar.
+
+- **Importância das Variáveis**: A análise das explicações geradas pelo LIME revelou que variáveis como **contagem de gols** (tanto para o time da casa quanto para o visitante), **finalizações fora do alvo**, e **gols esperados (xG)** foram as que mais influenciaram as previsões do modelo. Essas variáveis tiveram impacto direto nas decisões tomadas pelo modelo, especialmente nas previsões de vitória do visitante.
+
+- **Impacto**: Para um exemplo específica, o LIME indicou que a **contagem de gols do visitante** e as **finalizações erradas do time da casa** foram os maiores determinantes para prever a vitória do time visitante. Dessa forma, os stakeholders da IBM podem verificar essas explicações para entender melhor como as estatísticas individuais de uma partida afetam o resultado previsto pelo modelo.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A visualização gerada pelo LIME oferece uma perspectiva clara de como cada característica contribui para a previsão, que permite que a equipe técnica da IBM tome decisões com base em uma compreensão mais profunda de desempenho.
+
+<div align="center">
+<sub>Figura 24 - Visualização LIME para Previsões - Tabela Matches</sub>
+<br>
+<img src="../assets/secao_4.4/explicabilidade_lime.png" alt="Visualização LIME - Tabela Matches">
+<br>
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A explicabilidade proporcionada pelo LIME demonstra a eficácia do modelo **Random Forest**, ao oferecer uma visão detalhada e interpretável sobre os fatores que mais influenciam o resultado de uma partida de futebol.
+
+##### 4.5.1.3 Verificação de Hipóteses
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A hipótese de que o **Random Forest Classificação** seria o modelo mais adequado para prever a probabilidade de um time vencer foi confirmada com base nos resultados obtidos nas abaixo:
+
+- **Desempenho superior em recall**: O modelo apresentou um recall de 94% para a classe "2" (vitória do time da casa), superando a **Regressão Logística** que atingiu 92%. Isso confirma que o **Random Forest** é mais confiável na previsão de vitórias do time da casa.
+  
+- **Generalização robusta**: O modelo **Random Forest** demonstrou maior capacidade de generalização, com uma **AUC de 0,97**, superando a **Regressão Logística** em termos de equilíbrio entre as classes, conforme mostrado na tabela de métricas comparativas da Seção [4.4.1.3](#4413-comparação-entre-as-métricas-dos-modelos-da-hipótese-1).
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com base nesses dados e na comparação dos modelos, concluiu-se que a escolha do Random Forest é a solução mais eficiente para o projeto ESTIMATCH, especialmente no cenário de previsão de vitórias dos times.
+
+
+##### 4.5.1.4 Visualização de dados
+##### 4.5.1.4 Visualização de Dados
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para facilitar a interpretação e a utilização dos modelos preditivos desenvolvidos, será criado um dashboard interativo utilizando **Streamlit**. Este dashboard permitirá aos usuários inserir os nomes de dois times e obter a probabilidade de vitória de cada um, com base nas análises realizadas ao longo do projeto **ESTIMATCH**.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O dashboard apresentará uma interface amigável e intuitiva, onde os usuários poderão:
+
+- **Selecionar os times**: Uma funcionalidade de busca permitirá que os usuários escolham os times que desejam comparar, garantindo uma experiência de uso fluida.
+  
+- **Visualizar as probabilidades**: Após a seleção dos times, o modelo preditivo será acionado para calcular as probabilidades de vitória, apresentando os resultados de forma clara e concisa.
+  
+- **Explorar os dados**: Além das probabilidades, o dashboard incluirá gráficos e visualizações que destacam os fatores mais relevantes que influenciam as previsões, como a importância das variáveis analisadas pelo modelo **Random Forest**.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Esse sistema permitirá que os usuários, sejam eles torcedores ou profissionais do setor esportivo, tomem decisões informadas com base nas previsões e nas análises detalhadas fornecidas pelo modelo. A visualização clara dos dados e resultados é fundamental para aumentar a confiança nas predições do modelo, promovendo uma melhor compreensão do cenário de partidas de futebol.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A implementação do dashboard com Streamlit não apenas agrega valor ao projeto, mas também democratiza o acesso às análises preditivas, permitindo que qualquer pessoa interessada possa utilizar as informações de forma prática e eficiente.
+
+
+#### 4.5.2 Hipótese 2: Probabilidade de um Jogador Marcar um Gol - Players
+
+
+##### 4.5.2.1 Plano de Contingência
+
+
+##### 4.5.2.2 Explicabilidade dos Modelos
+
+
+##### 4.5.2.3 Verificação de Hipóteses
+
+
+##### 4.5.2.4 Visualização de dados
+
+
+#### 4.5.3 Hipótese 3: Probabilidade de vencer partidas até o final do campeonato - Regressão Linear
+
+
+##### 4.5.3.1 Plano de Contingência
+
+
+##### 4.5.3.2 Explicabilidade dos Modelos
+
+
+##### 4.5.3.3 Verificação de Hipóteses
+
+
+##### 4.5.3.4 Visualização de dados
+
+
+#### 4.5.4 Hipótese 4: Parte da Lika
+
+
+##### 4.5.4.1 Plano de Contingência
+
+
+##### 4.5.4.2 Explicabilidade dos Modelos
+
+
+##### 4.5.4.3 Verificação de Hipóteses
+
+
+##### 4.5.4.4 Visualização de dados
+
 ## <a name="c5"></a>5. Conclusões e Recomendações
 ```
 Escreva, de forma resumida, sobre os principais resultados do seu 
