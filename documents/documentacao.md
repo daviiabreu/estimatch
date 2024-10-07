@@ -739,9 +739,9 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 
 <div align="center">
 <sub>Figura 11 - Correlação de estatísticas dos jogadores</sub>
-<br>
+
 <img src="../assets/graficos/graf1.png" alt="Heatmap">
-<br>
+
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
@@ -762,11 +762,12 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 
 <div align="center">
 <sub>Figura 12 - Histograma de gols do time da casa</sub>
-<br>
+
 <img src="../assets/graficos/grafico_matche1.png" alt="Histograma de Gols do Time da Casa">
-<br>
+
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O histograma acima mostra a distribuição dos gols marcados pelo time da casa ao longo das partidas. O gráfico revela a frequência com que diferentes quantidades de gols são marcadas, proporcionando dados sobre padrões de desempenho ofensivo. A distribuição pode indicar se há uma tendência predominante, como um número comum de gols marcados em um grande número de partidas, ou se os resultados são mais variados.
 
 <div align="center">
@@ -807,6 +808,7 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Nota:** Devido ao grande número de tabelas, irá ser usado como exemplo apenas uma, a table players. <br>
 
 ##### Missing Values e Dados Nulos
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os dados tratados foram analisados e envolvem dois tipos de casos, missing values (valores ausentes) e dados nulos. Essas inconsistências são definidas como: Os Missing Values, como o próprio nome diz, esse tipo de dados envolve a falta de material; Os Dados Nulos abrangem os dados nos quais são preenchidos pelo valor zero (nulo). A existência de colunas inteiras compostas por informações dessa cunha era uma vertente real, onde poderiam distorcer os resultados e comprometer a acurácia dos modelos, portanto exclusão dessas colunas foi necessária para garantir a análise correta dos dados. <br>
 
 ##### Dados Redundantes
@@ -814,15 +816,19 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dados redundantes em uma tabela são informações duplicadas ou repetitivas que não acrescentam valor ao conjunto de dados e podem gerar um grande volume de dados inaproveitáveis, dificultar análises precisas e diminuir a eficiência dos modelos de machine learning. Nesse sentido, a maioria dos dados redundantes que enfrentamos envolvem features que derivam de outras, isto é, dados onde a partir de outros dois dados podemos aplicar uma fórmula e obte-lo, nesse caso temos três tipos de features que decidimos excluir:
 
 ##### per_game
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As features que são agrupadas com o título “per_game”, incluem as colunas onde participam de uma fórmula que seria o dado de um jogador dividido pela quantidade de jogos que ele jogou. Podemos tomar como exemplo, a feature goals_per_game, que é formada pelo goals_total_overall (gols totais de um jogador) dividido pelas appearances_overall (aparições em partidas de um jogador).
 
 ##### per_90_overall
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os dados onde envolvem as informações de um jogador multiplicado por 90 e dividido pela quantidade em minutos que ele jogou, fazem parte da feature per_90_overall, ou seja, eventos que acontecem em 90 minutos de jogo. Pode-se ilustrar com a feature goals_per_90_overall, que é formada pela coluna goals_total_overall multiplicada por 90 e dividida pela coluna minutes_played_overall.
 
 ##### percentile
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essa feature é baseada em uma informação qualquer de um jogador e é relacionada com a média desses dados e comparada com outros jogadores. Podemos ilustrar com pass_completion_rate_percentile_overall, essa feature é formada pela divisão entre os passes completos pelo (passes_completed_total_overall) total de passes dados (passes_total_overall), e assim feita uma média de todos esses dados e comparado estatísticamente com ela. Se um jogador tem 80 de pass_completion_rate_percentile_overall quer dizer que ele tem a taxa de passes completos maior que 80% dos jogadores.
 
 ##### Somados
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesse caso, há features que são a soma de outras colunas, como no caso das categorias home e away, que representam jogos fora e dentro de casa, isso resulta em dados que são “gerais” serem redundantes, pois são a soma dessas duas. Para um melhor esclarecimento, podemos tomar como exemplo a feature shots_total_overall, que em sua definição são os chutes totais dados por um jogador. Essa coluna se classifica como um dado redundante pois é a soma dos chutes no gol (shots_on_target_total_overall) e fora do gol (shots_off_target_total_overall).
 
 ##### Outliers
@@ -1132,17 +1138,39 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 ### 4.4. Comparação de Modelos
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Durante o projeto, foram exploradas diferentes hipóteses relacionadas ao desempenho de equipes e jogadores, com o objetivo de prever as probabilidades de eventos dentro de uma partida de futebol. Para cada hipótese, desenvolvemos diversos modelos, escolhidos com base em autoestudos e palestras, que ajudaram a identificar os algoritmos mais adequados para realizar previsões em jogos de futebol. Avaliamos os hiperparâmetros e as métricas de cada modelo com o intuito de comparar o desempenho e selecionar aquele com a melhor precisão. A seguir, apresentamos as hipóteses testadas e suas respectivas métricas:
+
 #### Hipótese 1: Probabilidade do time vencer (Matches)
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta hipótese, buscou-se prever se uma equipe venceria uma partida com base em características relevantes, como desempenho anterior, estatísticas dos jogadores e condições da partida. Dois modelos foram desenvolvidos para essa hipótese: 
+
 - **Random Forest Classificação:** Focado em identificar padrões complexos e interações entre as variáveis para prever a probabilidade de vitória de um time.
+
 - **Regressão Logística:** Um modelo estatístico que calcula a probabilidade de um time vencer utilizando uma função logística, ideal para variáveis binárias (vitória ou derrota).
+
 #### Hipótese 2: Probabilidade de um jogador marcar um gol (Players)
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; A segunda hipótese visou prever se um jogador teria probabilidade de marcar um gol durante a partida. Para essa hipótese, foram explorados dois modelos:
+
 - **XGBoost:** Um algoritmo de boosting que otimiza a performance ajustando os pesos de erros cometidos em iterações anteriores, ideal para problemas de classificação como este.
+
 - **Random Forest Classificação:** Algoritmo utilizado para detectar interações não lineares entre as variáveis e prever a probabilidade de um jogador marcar um gol.
+
 #### Hipótese 3: Probabilidade de uma equipe vencer partidas até o final do campeonato
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Nesta hipótese, o objetivo foi prever a quantidade de partidas que cada equipe venceria de acordo com as partidas restantes do campeonato, considerando o desempenho acumulado das equipes até o momento da predição, além de outras variáveis relevantes, como saldo de gols e confrontos diretos.
+
 - **Random Forest Regressor:** Esse modelo foi utilizado para identificar padrões ao longo do campeonato e prever a quantidade partidas que a equipe venceria em relalção às partidas restantes, analisando os fatores que mais influenciam o desempenho em cada partida.
+
+- **Regressão Logística:** Algoritmo utilizado para prever a quantidade de partidas que uma equipe deve vencer das suas partidas restantes, considerando variáveis como saldo de gols, desempenho ofensivo e defensivo, e confrontos diretos.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Em seguida, serão detalhados com mais profundidade os modelos desenvolvidos para cada hipótese, explicando seu funcionamento, as métricas utilizadas, os hiperparâmetros ajustados e otimizações realizadas, além de uma comparação entre os modelos e a justificativa para a escolha de um modelo específico.
+
+#### Hipótese 3: Probabilidade de uma equipe vencer partidas até o final do campeonato
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Nesta hipótese, o objetivo foi prever a quantidade de partidas que cada equipe venceria de acordo com as partidas restantes do campeonato, considerando o desempenho acumulado das equipes até o momento da predição, além de outras variáveis relevantes, como saldo de gols e confrontos diretos.
+
+- **Random Forest Regressor:** Esse modelo foi utilizado para identificar padrões ao longo do campeonato e prever a quantidade partidas que a equipe venceria em relalção às partidas restantes, analisando os fatores que mais influenciam o desempenho em cada partida.
+
 - **Regressão Logística:** Algoritmo utilizado para prever a quantidade de partidas que uma equipe deve vencer das suas partidas restantes, considerando variáveis como saldo de gols, desempenho ofensivo e defensivo, e confrontos diretos.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Em seguida, serão detalhados com mais profundidade os modelos desenvolvidos para cada hipótese, explicando seu funcionamento, as métricas utilizadas, os hiperparâmetros ajustados e otimizações realizadas, além de uma comparação entre os modelos e a justificativa para a escolha de um modelo específico.
@@ -1160,19 +1188,24 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para avaliar o desempenho do modelo, foram utilizadas as seguintes métricas:
 
 - **Acurácia**: 0.8082. Mede a proporção de previsões corretas em relação ao total. Essa métrica indica o quão frequentemente o modelo acerta.
+
 - **Acurácia Balanceada**: 0.7600. Mede a média da acurácia obtida em cada classe, corrigindo o impacto de classes desbalanceadas. É útil quando há desbalanceamento entre as classes.
+
 - **Precisão (Precision)**: Avalia a proporção de verdadeiros positivos em relação aos positivos previstos. Resultados:
   - Classe 0 (ex.: time visitante vence): 0.50
   - Classe 1 (ex.: empate): 0.91
   - Classe 2 (ex.: time da casa vence): 0.89
+
 - **Recall (Sensibilidade)**: Mede a capacidade do modelo de identificar corretamente os verdadeiros positivos. Resultados:
   - Classe 0: 0.57
   - Classe 1: 0.77
   - Classe 2: 0.94
+
 - **F1-Score**: Combina precisão e recall em uma métrica única, balanceando ambas. Resultados:
   - Classe 0: 0.53
   - Classe 1: 0.83
   - Classe 2: 0.91
+
 - **AUC-ROC (Área sob a Curva ROC)**: Avalia a capacidade do modelo em distinguir entre as classes, medindo a sensibilidade contra a especificidade e como prever corretamente qual time tem mais chance de vencer.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A matriz de confusão é apresentada a seguir, mostrando as previsões versus os valores reais. Ela indica quantas vezes o modelo acertou ou errou cada classe:
