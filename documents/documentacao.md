@@ -942,6 +942,27 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Além disso, apresentaremos as **métricas** utilizadas para avaliar o modelo, escolhidas para refletir diferentes aspectos de sua performance, como acurácia, precisão e capacidade de generalização. Por fim, falaremos do **primeiro modelo candidato**, explicaremos por que escolhemos ele, suas métricas e comparações com outros modelos.
 
+##### 4.2.3.5. Hipótese: Times que jogam em casa têm média de pontos maior do que em jogos fora de casa
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A hipótese em questão sugere que os times que jogam em casa têm uma média de pontos por jogo superior àqueles que jogam fora de casa. Essa suposição se baseia na vantagem do fator local, onde a equipe anfitriã, ao jogar em seu próprio estádio, conta com o apoio da torcida e o conhecimento mais familiar das condições do campo. Esse contexto costuma proporcionar melhores resultados em relação às partidas disputadas fora de seus domínios.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O gráfico a seguir mostra a comparação da **Média de Pontos por Jogo: Casa vs. Fora**.
+
+<div align="center">
+<sub>Figura 19 - Gráfico das médias de pontos por jogo baseado no time estar jogando em casa ou como visitante</sub>
+<br>
+<img src="../assets/graficos/hipotese1-teams.png" alt="Gráfico das médias de pontos por jogo baseado no time estar jogando em casa ou como visitante">
+<br>
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+- Média de Pontos em Casa: **1.72**
+- Média de Pontos Fora de Casa: **1.03**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Conforme ilustrado no gráfico acima, os times que jogam em casa obtêm, em média, **1.72 pontos por jogo**, enquanto aqueles que jogam fora de casa apresentam uma média de **1.03 pontos por jogo**. A diferença significativa entre essas médias corrobora a hipótese de que jogar em casa traz uma vantagem competitiva considerável, resultando em mais pontos.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os dados apresentados sustentam a hipótese de que os times têm melhor desempenho em termos de pontuação quando jogam em casa, com uma média de pontos significativamente maior em comparação às partidas fora de casa. Essa vantagem pode ser atribuída a fatores como apoio da torcida, familiaridade com o campo e menor desgaste físico e emocional.
+
 #### 4.3.1 Organização dos dados
 &nbsp;&nbsp;&nbsp;&nbsp;A divisão de datasets em treino e teste é um procedimento utilizado no aprendizado supervisionado, que divide o conjunto de dados (dataset) em dois grupos distintos para permitir a medição da performance de algoritmos de previsão e classificação.
 
@@ -1165,15 +1186,23 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Em seguida, serão detalhados com mais profundidade os modelos desenvolvidos para cada hipótese, explicando seu funcionamento, as métricas utilizadas, os hiperparâmetros ajustados e otimizações realizadas, além de uma comparação entre os modelos e a justificativa para a escolha de um modelo específico.
 
-#### Hipótese 3: Probabilidade de uma equipe vencer partidas até o final do campeonato
+#### Hipótese 4: Probabilidade de certo placar ocorrer mediante dois times (levando em conta quem está jogando em casa e quem é o visitante)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Nesta hipótese, o objetivo foi prever a quantidade de partidas que cada equipe venceria de acordo com as partidas restantes do campeonato, considerando o desempenho acumulado das equipes até o momento da predição, além de outras variáveis relevantes, como saldo de gols e confrontos diretos.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; O objetivo desta hipótese é prever os três placares mais prováveis para uma partida de futebol, levando em consideração fatores como o desempenho acumulado das equipes até o momento da predição, o fato de um dos times estar jogando em casa, e outras variáveis relevantes, como posse de bola, número de escanteios e cartões. A hipótese se baseia na premissa de que o desempenho passado das equipes e as estatísticas pré-jogo são determinantes para prever o resultado final de uma partida.
 
-- **Random Forest Regressor:** Esse modelo foi utilizado para identificar padrões ao longo do campeonato e prever a quantidade partidas que a equipe venceria em relalção às partidas restantes, analisando os fatores que mais influenciam o desempenho em cada partida.
+- **Random Forest Regressor**: Este modelo foi aplicado para prever a **quantidade exata de gols** que o time da casa e o time visitante irão marcar. O Random Forest Regressor foi treinado utilizando variáveis relacionadas ao desempenho histórico dos times, como posse de bola, número de escanteios, e eficiência ofensiva. O objetivo deste modelo é prever o placar exato da partida.
 
-- **Regressão Logística:** Algoritmo utilizado para prever a quantidade de partidas que uma equipe deve vencer das suas partidas restantes, considerando variáveis como saldo de gols, desempenho ofensivo e defensivo, e confrontos diretos.
+- **Random Forest Classifier**: Este modelo foi utilizado para prever **os três placares mais prováveis** de acontecer em uma partida. O classificador é treinado para categorizar as partidas em diferentes possíveis placares, baseando-se em características como saldo de gols, eficiência ofensiva, e confrontos diretos anteriores entre os times. A partir da probabilidade calculada pelo classificador, são selecionados os três resultados com as maiores chances de ocorrer.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Em seguida, serão detalhados com mais profundidade os modelos desenvolvidos para cada hipótese, explicando seu funcionamento, as métricas utilizadas, os hiperparâmetros ajustados e otimizações realizadas, além de uma comparação entre os modelos e a justificativa para a escolha de um modelo específico.
+### Detalhamento e Funcionamento dos Modelos
+
+- **Random Forest Regressor**:
+  - Foi treinado com dados históricos das partidas, utilizando variáveis como posse de bola, número de escanteios, cartões, e xG (gols esperados) como preditores. A partir dessas variáveis, o modelo prevê o número de gols para o time da casa e para o time visitante.
+  - O modelo é útil para prever o placar exato de uma partida, fornecendo uma estimativa detalhada da quantidade de gols.
+
+- **Random Forest Classifier**:
+  - O classificador categoriza os placares mais prováveis, de acordo com as estatísticas pré-jogo e o histórico de desempenho das equipes. Com base nessas probabilidades, são retornados os três placares mais prováveis que podem ocorrer em um confronto específico.
+  - O modelo ajuda a dar uma visão probabilística dos resultados possíveis, proporcionando uma análise mais ampla dos cenários.
 
 ### 4.4.1 Modelos para Hipótese 1
 
@@ -1423,7 +1452,6 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 O modelo apresentou overfitting significativo, indicando que a configuração dos hiperparâmetros ajustou-se demais aos dados de treino, comprometendo sua generalização para novos dados. Isso é evidenciado pela discrepância entre as métricas de treino e teste, o que sugere a necessidade de ajustes adicionais ou a consideração de outras técnicas de regularização para evitar o excesso de ajuste.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A otimização dos hiperparâmetros foi uma parte do processo para melhorar a performance do Random Forest. Inicialmente, o modelo foi treinado com parâmetros padrão, mas, para maximizar o desempenho, diferentes valores de hiperparâmetros foram testados. Entre os principais ajustes estavam o número de árvores (`n_estimators`) , que influencia diretamente a robustez do modelo, e a profundidade máxima das árvores (`max_depth`), que controla a complexidade das árvores. Também foram ajustados o número mínimo de amostras para dividir um nó (`min_samples_split`) e o número mínimo de amostras em cada nó folha (`min_samples_leaf`) para evitar árvores muito específicas e prevenir o overfitting. <br>
 
-
 #### 4.4.2.2 Hipótese 2: Probabilidade de um jogador marcar um gol (Players) - XGBoost
 
 **Nota:** Para acessar o modelos preditivo deste notebook, clique no link [Notebook Modelo Players](../notebooks/modelo/playersXG_predicao.ipynb)
@@ -1440,7 +1468,6 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
 <br>
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
-
 
 #### 4.4.2.3 Comparação entre as métricas dos modelos da Hipótese 2
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ao comparar os dois modelos desenvolvidos para prever a probabilidade de um jogador marcar um gol, podemos observar diferenças marcantes em suas métricas de desempenho. **XGBoost** apresentou uma acurácia de 41,24% e uma acurácia balanceada de 50%. O modelo teve um recall de 100% para a classe "1" (jogadores que marcaram gols), identificando corretamente todos os jogadores que marcaram. No entanto, isso resultou em muitos falsos positivos, com uma precisão de apenas 41% para essa classe. Para a classe "0" (não marcar gol), o recall foi de 0%, ou seja, o modelo não conseguiu identificar nenhum jogador que não marcou gols. A matriz de confusão mostrou 73 verdadeiros positivos e 0 verdadeiros negativos, evidenciando o viés do modelo em prever quase exclusivamente a classe "1". Além disso, as distribuições das features tiveram uma importância muito mais concentrada no XGBoost, indicando que o modelo se apoiou fortemente em poucas variáveis.<br></br>
@@ -1618,6 +1645,69 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com base nos resultados das métricas e nas análises dos coeficientes e importâncias das variáveis, podemos concluir que, até o momento, o **Random Forest Regressor** foi o modelo mais adequado para prever o número de vitórias de uma equipe até o final do campeonato. Ele apresentou um desempenho mais  , com menores erros e um **R² Score** mais elevado, o que indica uma melhor capacidade de generalização e precisão nas previsões.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A **Regressão Linear**, apesar de ser um modelo mais simples e interpretável, apresentou métricas ligeiramente inferiores, especialmente ao lidar com a complexidade dos dados e interações entre as variáveis.
+
+### 4.4.4. Modelos para a hipótese 4
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No notebook **placar_predicao.ipynb**, foram implementados e comparados diferentes modelos de machine learning para prever o placar de partidas de futebol. O objetivo principal foi testar abordagens de regressão e classificação para prever a quantidade de gols marcados por cada time e os placares mais prováveis de ocorrer. Os principais algoritmos utilizados foram **Random Forest** e **XGBoost**.
+
+#### 4.4.4.1. Abordagem 1: Predição de um Único Placar
+
+##### 4.4.4.1.1. Comparação entre Random Forest e XGBoost
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para a predição de um único placar (quantidade de gols do time da casa e visitante), foram testados dois algoritmos: **Random Forest Regressor** e **XGBoost Regressor**. O objetivo era prever quantos gols cada time marcaria em uma partida, e as variáveis envolviam diversas estatísticas, como posse de bola, escanteios, cartões e desempenho pré-jogo.
+
+##### 4.4.4.1.2. Hiperparâmetros e Otimização com GridSearchCV
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os modelos foram otimizados utilizando o **GridSearchCV** para encontrar os melhores hiperparâmetros. Os parâmetros ajustados foram:
+
+- **n_estimators**: Número de árvores no modelo.
+- **max_depth**: Profundidade máxima das árvores.
+- **max_sample_leaf**: Número mínimo de amostras para dividir um nó.
+- **min_samples_leaf**: Número mínimo de amostras em um nó folha.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Após a otimização, os resultados dos dois modelos foram comparados com base em métricas como:
+
+- **MAE (Erro Médio Absoluto)**.
+- **MSE (Erro Quadrático Médio)**.
+- **R² (Coeficiente de Determinação)**.
+
+##### 4.4.4.1.3. Resultados da Comparação
+
+- **Random Forest** apresentou uma **MAE** de 0.12 para o time da casa e 0.12 para o visitante, com um **R²** de 0.81 e 0.94, respectivamente.
+- **XGBoost** teve um desempenho similar, mas a diferença principal foi no tempo de treinamento, onde o Random Forest foi mais rápido em datasets menores.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O **Random Forest** foi escolhido para a continuidade das análises, devido ao seu equilíbrio entre desempenho e simplicidade no ajuste de hiperparâmetros.
+
+
+#### 4.4.4.2. Abordagem 2: Predição dos 3 Placares Mais Prováveis
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Além da predição de um único placar, foi realizada uma segunda abordagem para prever os **três placares mais prováveis** de acontecer em uma partida de futebol. Para isso, foi implementado um modelo de **Random Forest Classifier**, que categoriza os resultados como possíveis combinações de placares (ex: 1x0, 2x1).
+
+##### 4.4.4.2.1. Modelo Random Forest Classifier
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O **Random Forest Classifier** foi treinado para prever os placares mais prováveis com base nas mesmas features do modelo anterior (posse de bola, escanteios, cartões, etc.). As predições foram feitas com o método **predict_proba()**, que retorna a probabilidade de cada placar ocorrer. Em seguida, foram selecionados os **três resultados com as maiores probabilidades**.
+
+##### 4.4.4.2.2. Resultados e Avaliação
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os três placares mais prováveis para cada partida foram classificados em ordem de probabilidade, e o modelo mostrou boa capacidade de prever não apenas o resultado mais provável, mas também alternativas plausíveis de placar.
+
+#### 4.4.4.3. Explicabilidade do Modelo com SHAP
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para avaliar a interpretabilidade dos modelos, foi utilizada a ferramenta **SHAP (SHapley Additive exPlanations)**, que permite explicar as contribuições de cada feature nas predições dos modelos. O SHAP foi aplicado aos dois modelos de regressão (**Random Forest** e **XGBoost**) para entender quais variáveis tiveram maior influência nas predições dos placares.
+
+##### 4.4.4.3.1. Principais Features Identificadas
+
+- **Pre-Match PPG (Home)**: Desempenhou um papel importante ao prever os gols do time da casa.
+- **Posse de bola**: A diferença na posse de bola entre os times foi uma das variáveis mais relevantes.
+- **Escanteios por posse de bola**: Indicador importante para as predições, correlacionando a eficiência de ataque dos times.
+
+##### 4.4.4.3.2. Gráficos SHAP
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Foram gerados gráficos SHAP que mostraram a importância das variáveis para as predições de gols dos times. Esses gráficos ajudaram a identificar de forma visual as variáveis mais influentes, permitindo ajustes no modelo para melhorar seu desempenho.
+
+#### 4.4.4.4. Conclusão
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duas abordagens foram realizadas para prever o placar de partidas de futebol: predição de um único placar e predição dos três placares mais prováveis. O **Random Forest** se mostrou superior ao **XGBoost** em termos de simplicidade e tempo de treinamento, enquanto o **Random Forest Classifier** ofereceu uma abordagem robusta para prever múltiplos resultados prováveis. A utilização do SHAP também foi fundamental para entender as decisões dos modelos, garantindo que as predições fossem não apenas precisas, mas também explicáveis.
 
 ### 4.5. Avaliação
 
@@ -1896,25 +1986,79 @@ Para maximizar o valor das previsões e tornar os dados acessíveis, foi desenvo
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
-
 - **Seleção de Times e Previsão de Vitórias**: O dashboard permite aos usuários selecionar um time e visualizar a previsão de vitórias de forma interativa. Após a escolha, o modelo calcula e exibe a quantidade de vitórias, baseadas nos dados históricos e nas variáveis-chave identificadas pelo Random Forest.
 
 O dashboard torna o produto final acessível e fácil de usar, atendendo às necessidades dos diferentes perfis de usuário. Essa implementação final adiciona valor ao projeto, promovendo uma experiência de usuário rica e intuitiva.
 
-#### 4.5.4 Hipótese 4: Parte da Lika
+#### 4.5.4 Hipótese 4: Predição do Placar de Partidas de Futebol - Random Forest e XGBoost
 
+**Nota:**
+- Para acessar o modelo preditivo deste notebook, clique no link [Notebook Modelo Placar](../notebooks/modelo/placar_predicao.ipynb).
+- Para acessar a hipótese, clique no link [Notebook Hipótese Placar (Hipótese 1)](../notebooks/hipoteses/teams_hipoteses.ipynb).
 
-##### 4.5.4.1 Plano de Contingência
+##### 4.5.4.1 Descrição da Solução e Justificativa
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A solução final escolhida para prever o placar de partidas de futebol envolveu a comparação de dois modelos principais: **Random Forest Regressor** e **XGBoost Regressor**. O objetivo era prever quantos gols o time da casa e o time visitante marcariam durante uma partida, utilizando dados históricos e estatísticas de desempenho dos times.
 
-##### 4.5.4.2 Explicabilidade dos Modelos
+1. **Comparação entre Random Forest e XGBoost**:
+   - O **Random Forest Regressor** apresentou um desempenho sólido com um **MAE** (Erro Médio Absoluto) de 0.37 e um **R² Score** de 0.88, enquanto o **XGBoost** também ofereceu uma boa performance, mas com maior tempo de treinamento em datasets menores.
+   - A escolha pelo Random Forest foi justificada pela sua simplicidade, robustez e boa capacidade de generalização, tornando-o ideal para capturar as complexidades das partidas de futebol, como interações entre posse de bola, escanteios e cartões.
 
+2. **Capacidade de Capturar Relações Complexas**:
+   - O **Random Forest** é um método de ensemble que cria múltiplas árvores de decisão, combinando suas previsões para formar uma solução robusta e resistente a overfitting. No contexto de futebol, ele consegue capturar interações entre variáveis como **Pre-Match PPG (Home)** e **goal_difference**, que são fundamentais para prever o resultado das partidas.
+   - Para variáveis como a diferença de posse de bola entre os times, o modelo mostrou-se eficaz ao identificar como essa métrica afeta a probabilidade de vitória, oferecendo previsões precisas de gols.
 
-##### 4.5.4.3 Verificação de Hipóteses
+3. **Alinhamento com as Necessidades das Personas**:
+   - O modelo foi desenhado para atender usuários como **Rafael Silva**, um fã de futebol que busca previsões confiáveis sobre placares. O Random Forest entrega uma precisão elevada e previsões confiáveis para uso em análise de apostas e previsões de resultados.
+   - Para **Lucas Oliveira**, um analista de desempenho, a explicabilidade oferecida pelo SHAP é essencial para entender quais variáveis impactam mais as previsões e onde focar na análise de desempenho dos times.
+   - Já para **Carla Martins**, uma gestora de um clube de futebol, o modelo ajuda a prever o desempenho futuro da equipe, fornecendo dados estratégicos sobre os fatores que mais influenciam os resultados.
 
+##### 4.5.4.2 Plano de Contingência
 
-##### 4.5.4.4 Visualização de dados
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para lidar com limitações ou falhas no modelo, o plano de contingência inclui:
 
+- **Monitoramento Contínuo**: O desempenho do modelo será monitorado por meio de métricas como MAE e R² Score. Se houver queda significativa na performance, ajustes nos dados ou inclusão de novas variáveis serão considerados.
+- **Ajuste de Hiperparâmetros**: O modelo será periodicamente ajustado com técnicas como GridSearch para garantir a performance contínua, evitando problemas de overfitting ou underfitting.
+- **Incorporação de Feedback do Usuário**: Um canal de feedback permitirá ajustar o modelo conforme as expectativas e necessidades dos usuários, garantindo previsões cada vez mais precisas e personalizadas.
+
+##### 4.5.4.3 Explicabilidade do Modelo
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A explicabilidade do modelo é essencial para garantir que os usuários entendam as razões por trás das previsões:
+
+- **Análise Global com SHAP**: O SHAP revelou que variáveis como **Pre-Match PPG (Home)**, **goal_difference** e **posse de bola** são as mais influentes nas predições. Isso oferece uma visão clara de como o modelo toma suas decisões.
+- **Análise Local de Previsões Específicas**: A análise local com SHAP permite examinar previsões individuais e entender como cada variável contribui para o resultado de uma partida específica, ajudando analistas e gestores a fazer ajustes estratégicos baseados em dados.
+
+##### 4.5.4.4 Verificação das Hipóteses
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A principal hipótese de que o **Random Forest Regressor** seria eficaz na previsão do placar de partidas foi confirmada pelos seguintes resultados:
+
+- **Desempenho Superior nas Métricas**: O Random Forest apresentou melhor performance em termos de MAE e R² Score, mostrando-se mais eficaz que outros modelos testados, como a regressão linear.
+- **Capacidade de Generalização**: O modelo apresentou alta capacidade de generalização, com R² Score elevado, garantindo que ele pode ser utilizado para prever placares em novos cenários.
+
+##### 4.5.4.5 Uso do Grid Search na Otimização do Modelo
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O **Grid Search** foi utilizado para otimizar o modelo Random Forest, permitindo encontrar a melhor combinação de hiperparâmetros:
+
+- **Parâmetros Otimizados**:
+  - `n_estimators`: 200
+  - `max_depth`: 5
+  - `min_samples_split`: 2
+  - `min_samples_leaf`: 1
+  - `bootstrap`: False
+
+- **Validação Cruzada**: A validação cruzada com 5 folds foi usada para garantir que o modelo fosse capaz de generalizar bem em diferentes subconjuntos dos dados. Isso reduziu o risco de overfitting e melhorou a robustez do modelo.
+
+##### 4.5.4.6 Visualização de Dados e Implementação Prática
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Um **dashboard interativo** foi desenvolvido com **Streamlit** para facilitar o uso do modelo:
+
+- **Previsão Interativa de Resultados**: Os usuários podem selecionar dois times e ver as previsões de placar e vitória de forma interativa, com base nos dados históricos.
+- **Visualização de Importância das Variáveis**: Gráficos de importância mostram como variáveis como posse de bola e escanteios influenciam os resultados das partidas, facilitando a análise para gestores e analistas.
+- **Análise de Impacto com SHAP**: O dashboard inclui gráficos de dependência e força com SHAP, ajudando os analistas a entender o impacto de cada variável nas previsões.
+
+##### 4.5.4.7 Conclusão
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O projeto alcançou seu objetivo de prever placares de partidas de futebol de forma precisa e confiável, utilizando o **Random Forest** como modelo principal. A integração de técnicas como Grid Search e SHAP permitiu otimizar o modelo e oferecer explicabilidade, beneficiando analistas, gestores e fãs de futebol. O uso do **dashboard interativo** adicionou valor à implementação prática do projeto, tornando as previsões acessíveis e fáceis de interpretar para todos os tipos de usuários.
 
 ## <a name="c5"></a>5. Conclusões e Recomendações
 
