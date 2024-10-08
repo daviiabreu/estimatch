@@ -2062,17 +2062,92 @@ O dashboard torna o produto final acessível e fácil de usar, atendendo às nec
 
 ## <a name="c5"></a>5. Conclusões e Recomendações
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Concluindo, o projeto alcançou seu objetivo de fornecer uma ferramenta preditiva eficiente ao contexto de futebol, demonstrando o potencial da análise de dados para melhorar a tomada de decisões e a experiência dos espectadores. Esses resultados oferecem não apenas uma vantagem estratégica para o parceiro, mas também para analistas e equipes técnicas, além de abrir portas para inovações futuras no âmbito esportivo.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Concluindo, o projeto alcançou seu objetivo de fornecer uma ferramenta preditiva eficiente ao contexto de futebol, demonstrando o potencial da análise de dados para melhorar a tomada de decisões e a experiência dos espectadores. Esse projeto busca auxiliar a **IBM** em demonstrar aos clientes possíveis soluções. Os resultados oferecem não apenas uma vantagem para o parceiro, mas também para analistas e equipes técnicas, além de abrir portas para inovações futuras no âmbito esportivo.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta seção, são apresentados os resultados do projeto e suas implicações para o futebol. O uso de modelos preditivos para analisar partidas do Brasileirão gerou resultados expressivos, destacando a precisão e confiabilidade na previsão de resultados e desempenho individual de jogadores. Além de avaliar o desempenho dos modelos, como o Random Forest, que se destacou em diversas métricas, o ESTIMATCH também explorou o impacto de técnicas de otimização e explicabilidade, ampliando a aplicabilidade do modelo em contextos reais.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta seção, são apresentados os resultados do projeto e suas implicações para o futebol. O uso de modelos preditivos para analisar partidas do Brasileirão gerou resultados expressivos, destacando a precisão e confiabilidade na previsão de resultados e desempenho individual de jogadores. Além de avaliar o desempenho dos modelos, como o Random Forest, que se destacou em diversas métricas, o **ESTIMATCH** também explorou o impacto de técnicas de otimização e explicabilidade, ampliando a aplicabilidade do modelo em contextos reais.
 
 ### 5.1  Resultados
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O projeto ESTIMATCH obteve resultados promissores ao aplicar modelos preditivos para prever o desempenho em partidas de futebol do Brasileirão (Série A). Entre os modelos utilizados, o modelo Random Forest se destacou por sua eficácia nas previsões do resultado e gols dos jogadores, atingindo acurácias de 80,82% e 84,42% e um R² de 0,881 na análise de vitórias das equipes até o final do campeonato, demonstrando uma precisão interessante. A utilização de técnicas como o Grid Search para otimização de hiperparâmetros e a ferramenta LIME para explicabilidade contribuiu para a melhora das métricas e interpretabilidade dos resultados.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O projeto **ESTIMATCH** obteve resultados promissores ao aplicar modelos preditivos para prever o desempenho em partidas de futebol do Brasileirão (Série A). Entre os modelos utilizados, o modelo **Random Forest** se mostrou eficaz nas previsões do resultado e gols dos jogadores, atingindo acurácias de 80,82% e 84,42% e um R² de 0,881 na análise de vitórias das equipes até o final do campeonato, demonstrando uma precisão interessante. A utilização de técnicas como o Grid Search para otimização de hiperparâmetros e a ferramenta LIME para explicabilidade contribuiu para a melhora das métricas e interpretabilidade dos resultados.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Esses resultados têm implicações significativas para o negócio, dando um exemplo de confiança e valor para os clientes do parceiro. Para os fãs de futebol, o modelo fornece previsões confiáveis que podem melhorar sua experiência ao acompanhar as partidas. E, para os analistas de desempenho, a previsão detalhada do individual dos jogadores e times oferece uma vantagem importante, permitindo o ajuste das táticas e estratégias de acordo com as tendências encontradas. Assim, o projeto reforça a capacidade da análise preditiva no futebol, além de ampliar as oportunidades de inovação no setor esportivo, oferecendo uma ferramenta prática para diversos clientes.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Um insight inesperado durante o projeto, foram os elevados números de empates nas predições, mesmo de diferentes modelos utilizados. Podendo ser interpretado como um equilíbrio entre os times durante as partidas ou até um histórico de dados com muitos empates. Além disso, no predição de qual probabilidade um jogador tem de marcar, tivemos resultados elevados de defensores. Tendo como exemplo, o jogador Gustavo Gomez do Palmeiras, tinha uma probabilidade de 83% de marcar um gol, algo que não ocorreu, porém é interessante possuir essa variedade, para demonstrar que nem sempre só atacantes podem fazer gols, mesmo estando mais propensos. Para o parceiro e futuros clientes, esses insights oferecem um entendimento mais profundo sobre o equilíbrio nas partidas. Com base nisso, analistas podem considerar novas abordagens para ajustar as previsões futuras.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta tabela, é apresentada a avaliação dos resultados alcançados pelo grupo no projeto **ESTIMATCH**, focando na aplicação de modelos preditivos para o contexto de futebol. Quatro hipóteses principais foram analisadas e validadas com o uso de técnicas como **Random Forest**, **Regressão Logística** e outros modelos, sendo escolhidas as soluções que ofereceram previsões boas e precisas.
+
+<div align="center">
+<sub>Quadro 05 - Soluções finais das hipóteses </sub>
+</div>
+<br>
+
+<table style="width:100%; border-collapse: collapse; text-align: center;">
+  <tr>
+    <th style="border: 1px solid white; text-align: center;">Hipóteses</th>
+    <th style="border: 1px solid white; text-align: center;">Modelos</th>
+  </tr>
+  <tr>
+    <td style="border: 1px solid white; text-align: center;">Probabilidade do time vencer</td>
+    <td style="border: 1px solid white;">Random Forest Classifier</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid white; text-align: center;">Probabilidade de um jogador marcar um gol</td>
+    <td style="border: 1px solid white;">Random Forest Classifier </td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid white; text-align: center;">Previsão de vitórias até o final do campeonato</td>
+    <td style="border: 1px solid white;">Random Forest Regressor</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid white; text-align: center;">Probabilidade de times da casa fazer mais gols</td>
+    <td style="border: 1px solid white;">Random Forest Regressor</td>
+  </tr>
+</table>
+<div align="center">
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+<br></br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A avaliação dos modelos preditivos demonstra que o **Random Forest** se destacou muito, confirmando sua adequação para a previsão de resultados de futebol.
+
+### 5.2 Recomendações Formais ao Parceiro de Negócios
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para que o modelo preditivo de previsões de partidas de futebol, onde irá mostrar possibilidade de um jogador marcar gol, qual time poderá ganhar e qual time poderá a campeonato final, seja integrado de forma certa, recomendamos algumas estratégias de implementação:
+
+**1. Integração nos sistemas:**<br> 
+O modelo preditivo pode ser utilizado em sistemas de visualização e monitoramento usados durante as partidas de futebol, como aplicativos de segunda tela, plataformas de apostas esportivas, ou até mesmo nas transmissões ao vivo. Dessa forma, torcedores e analistas de desempenho poderão acessar as previsões diretamente. <br></br>
+**2. Uso em camarotes corporativos:**<br> 
+Como sugerido no projeto, uma aplicação seria nos camarotes do parceiro, como o Allianz Parque. Esses espaços são ambientes ideais para demonstrar as capacidades do modelo em tempo real, utilizando painéis ou displays interativos que mostrem as predições de forma envolvente para executivos e decisores empresariais. Por exemplo, durante uma partida do Palmeiras, o modelo preditivo pode exibir, em tempo real, a probabilidade de vitória do time, o jogador com maior chance de marcar o próximo gol e a probabilidade do resultado final. Essas previsões oferecem insights instantâneos e envolventes para os presentes no camarote, aprimorando a experiência de quem está assistindo ao jogo no camarote.<br></br>
+**3. Estratégias para empresas:** <br>
+Nosso modelo preditivo pode ser implementado em diversas áreas além do futebol, como em empresas, para  prever eventos críticos em sua área de atuação. Isso facilitaria o uso dos dados em tomadas de decisão estratégicas dependendo da utilização do modelo. Por exemplo, o modelo pode ser treinado para prever eventos críticos em diversos setores, como falhas em maquinários na indústria, variações abruptas na demanda no varejo, ou até mesmo problemas logísticos no setor de transportes. <br></br>
+**4. Revisão e limpeza de dados:**<br>
+ Para garantir a precisão e consistência das previsões, é importante implementar processos contínuos de revisão e limpeza de dados antes de alimentar o modelo. Atualmente, os dados utilizados são do período de janeiro a setembro de 2024. No entanto, para manter a relevância e a acurácia das previsões, recomendamos a atualização regular do conjunto de dados, incorporando novas informações à medida que são geradas. Além disso, a limpeza  desses dados é fundamental para identificar e remover outliers, corrigir inconsistências e garantir que apenas dados de alta qualidade sejam utilizados pelo modelo. Esse processo contínuo não apenas melhora a confiabilidade das previsões, mas também ajuda a manter o modelo adaptado a mudanças no cenário esportivo. <br></br>
+**5. Governança de dados e expansão do conjunto de dados:**<br>
+ Recomendamos a adoção de uma governança de dados estruturada para melhorar a coleta e gestão de dados relevantes das partidas de futebol. Isso inclui integrar continuamente novos dados e ampliar o conjunto de informações disponíveis, como desempenho dos jogadores e condições do jogo. Essa expansão ajudará a evitar o overfitting e garantirá que o modelo preditivo mantenha um desempenho consistente e preciso ao longo do tempo.<br></br>
+### 5.3 Materiais Adicionais
+ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta seção, serão apresentados materiais complementares que visam facilitar a compreensão e a utilização do modelo preditivo desenvolvido. A seguir terá um gravação demonstrativa do modelo, onde será possível acompanhar a execução do código, bem como o funcionamento detalhado de cada etapa do processo preditivo. Além disso, um dashboard interativo será disponibilizado, permitindo que os usuários explorem as previsões em tempo real e visualizem os resultados de forma intuitiva.
+
+
+
+
+### 5.4. Considerações Éticas
+**Impacto nas Pessoas** 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O uso de modelos preditivos, especialmente em contextos esportivos, pode ter implicações para diferentes grupos de interesse. A seguir iremos mostrar diferentes pessoas que podem usar o modelo preditivo:<br></br>
+- **Espectadores:** As previsões podem afetar diretamente a forma como os torcedores vivem o jogo. Por exemplo, se o modelo apontar uma alta chance de vitória para o time favorito, os torcedores podem criar grandes expectativas e ficar decepcionados se o time acabar perdendo. Da mesma forma, se a previsão indicar que um jogador tem grandes chances de marcar, os torcedores podem focar demais nesse atleta, se frustrando se outro jogador fizer o gol. Com o tempo, os torcedores podem confiar tanto nas previsões que acabam perdendo o prazer pelas surpresas naturais do futebol ou até mesmo ficarem muito frustrados com as previsões por não acertarem sempre.<br></br>
+- **Jogadores e equipes:** Decisões táticas baseadas em predições de desempenho podem afetar diretamente os jogadores. A confiança excessiva no modelo pode levar a um prejuízo para os atletas cujos dados históricos indicam baixo desempenho, sem considerar o potencial de melhoria. Além disso, o uso do modelo pode pressionar jogadores a atuarem conforme as expectativas das previsões.<br></br>
+- **Apostadores:** A precisão do modelo pode impactar o comportamento dos apostadores. Se eles fizerem grandes apostas baseadas nas previsões do modelo e os resultados não corresponderem às expectativas, isso pode gerar frustração e insatisfação. Por isso é essencial gerenciar as expectativas e reforçar que as previsões são probabilísticas, não garantias.<br></br>
+**Recomendações Estratégicas e Éticas**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para garantir que o uso do modelo preditivo seja responsável e ético, sugerimos as seguintes estratégias:
+- **Transparência e educação:** Todos os usuários que a IBM disponibilizar para utilizar o modelo, como torcedores, apostadores e empresários, devem ser informados sobre suas limitações. As predições são baseadas em dados passados e, apesar de poderem ser bastante precisas, sempre há incertezas envolvidas. É essencial deixar isso claro para evitar mal-entendidos ou frustrações, já que o modelo trabalha com probabilidades, e não com certezas absolutas.
+- **Uso responsável dos dados:** Garantir que os dados dos jogadores e equipes sejam tratados com cuidado, evitando a utilização de informações que possam prejudicar a privacidade ou integridade dos atletas. Recomenda-se que apenas dados necessários para a melhoria do desempenho esportivo sejam coletados e utilizados.
+- **Conformidade com regulamentos:** Certificar-se de que o uso do modelo preditivo esteja em conformidade com regulamentos esportivos e de proteção de dados (como a LGPD no Brasil), garantindo que não haja uso inadequado das informações pessoais dos jogadores. Além disso, é crucial que o modelo não crie desvantagens competitivas para equipes, como a utilização de dados internos de um time para beneficiar adversários, mantendo a integridade do esporte e a justiça entre as equipes.
+- **Responsabilidade social:** Para evitar impactos negativos nos torcedores, as previsões devem ser apresentadas de forma equilibrada, reforçando que fazem parte de uma análise probabilística e não de certezas. Em contextos de apostas, reforçar o jogo responsável e ético também é importante. Por exemplo, ao exibir a probabilidade de vitória de um time ou a chance de um jogador marcar, é importante destacar que esses resultados são estimativas e podem não refletir o desfecho real da partida. Em plataformas de apostas, é essencial reforçar a importância do **jogo responsável**, lembrando aos usuários que as predições não devem ser encaradas como certezas e que apostas devem ser feitas com cautela, sempre respeitando práticas éticas.<br></br>
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Por fim, o projeto **ESTIMATCH** atingiu seu objetivo de criar uma ferramenta preditiva eficiente para o futebol. O modelo desenvolvido é capaz de prever qual jogador tem mais chances de marcar um gol, qual time pode vencer a partida, quem tem maior probabilidade de ganhar o campeonato, e ainda estimar diferentes cenários de placar. Essas previsões oferecem insights valiosos para torcedores e equipes técnicas, ajudando a melhorar a experiência do jogo e a tomada de decisões estratégicas. Além disso, a IBM, nosso parceiro de projeto, teve um papel importante, fornecendo dados essenciais e colaborando ativamente para que o modelo fosse testado e aprimorado de maneira eficiente e ética. Essa parceria reforça a importância de uma aplicação responsável pela tecnologia.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O **ESTIMATCH** não apenas cumpriu suas metas, mas também abriu novas possibilidades para o uso de modelos preditivos em diferentes cenários. Além do futebol, essa tecnologia pode ser aplicada em empresas para prever eventos críticos, como falhas em sistemas ou mudanças inesperadas na demanda, permitindo que decisões rápidas e estratégicas sejam tomadas para minimizar impactos. Isso demonstra como a análise de dados tem o potencial de transformar não só o esporte, mas também outros setores, trazendo inovação e eficiência para diversas áreas.
 
 
 ## <a name="c6"></a>6. Referências
