@@ -1815,47 +1815,11 @@ Gráficos de Importância das Variáveis: Gráficos que mostram as principais va
 
 Gráficos de Desempenho (Acurácia, Precisão, Recall): Exibem as métricas de desempenho e como o modelo se comporta em diferentes cenários.
 
-#### 4.5.3 Hipótese 3: Probabilidade de vencer partidas até o final do campeonato - Regressão Linear
-
-
-##### 4.5.3.1 Plano de Contingência
-
-
-##### 4.5.3.2 Explicabilidade dos Modelos
-
-
-##### 4.5.3.3 Verificação de Hipóteses
-
-
-##### 4.5.3.4 Visualização de dados
-
-
-#### 4.5.4 Hipótese 4: Parte da Lika
-
-
-##### 4.5.4.1 Plano de Contingência
-
-
-##### 4.5.4.2 Explicabilidade dos Modelos
-
-
-##### 4.5.4.3 Verificação de Hipóteses
-
-
-##### 4.5.4.4 Visualização de dados
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A solução final proposta envolve a utilização do modelo Random Forest para prever a probabilidade de um jogador marcar um gol, utilizando dados históricos sobre o desempenho dos jogadores e suas características. Este modelo foi escolhido por sua capacidade em lidar com dados complexos, com múltiplas variáveis, além de sua capacidade de evitar overfitting devido à natureza do aprendizado em conjunto, onde múltiplas árvores de decisão são usadas para melhorar a precisão das previsões.
-
-
-
-### 4.5.3 Hipótese 3: Probabilidade de vencer partidas até o final do campeonato - Random Forest
+#### 4.5.3 Hipótese 3: Probabilidade de vencer partidas até o final do campeonato - Random Forest
 
 **Nota:** 
 - Para acessar o modelos preditivo deste notebook, clique no link [Notebook Modelo Matches](../notebooks/modelo/teams_predicao.ipynb)
 - Para acessar a hipótese, clique no link [Notebook Hipótese Matches](../notebooks/hipoteses/teams_hipoteses.ipynb)
-
-
-#### 4.5.3.1 Descrição da Solução e Justificativa
 
 A solução final escolhida para prever o número de vitórias até o final do campeonato foi o modelo **Random Forest Regressor**. A escolha deste modelo se baseia em fatores técnicos, bem como nas necessidades de negócios e nos perfis das personas identificadas. Abaixo, detalho os principais pontos que justificam a escolha do modelo:
 
@@ -1869,10 +1833,10 @@ A solução final escolhida para prever o número de vitórias até o final do c
 
 3. **Alinhamento com as Necessidades das Personas**:
    - O modelo atende aos requisitos de diferentes personas, como **Rafael Silva**, um fã de futebol que deseja previsões confiáveis para tomar decisões sobre apostas e entender o desempenho dos times. A precisão do modelo aumenta a confiança de Rafael em seus resultados.
-   - Para **Lucas Oliveira**, um analista de desempenho, o Random Forest com suporte de explicabilidade SHAP permite que ele entenda como cada variável está contribuindo para as previsões, facilitando a identificação de áreas onde os times precisam melhorar.
-   - Além disso, para **Carla Martins**, uma gestora de um clube de futebol, o modelo pode ajudar a prever o desempenho futuro e a ajustar a estratégia do clube, maximizando as chances de vitória com base nos dados preditos.
+   - Para **Ryan Ramos**, um analista de desempenho, o Random Forest com suporte de explicabilidade SHAP permite que ele entenda como cada variável está contribuindo para as previsões, facilitando a identificação de áreas onde os times precisam melhorar.
+   - Além disso, para **Ricardo Lenz**, a flexibilidade da nossa solução preditiva permite que ele a utilize para prever eventos críticos em sua área de atuação, que é seu principal objetivo.
 
-#### 4.5.3.2 Plano de Contingência
+##### 4.5.3.1 Plano de Contingência
 
 Para lidar com potenciais limitações ou falhas do modelo, é fundamental ter um plano de contingência que possibilite a adaptação do sistema às variações dos dados e às condições do campeonato. Abaixo, apresento as estratégias de contingência que podem ser adotadas:
 
@@ -1886,7 +1850,7 @@ Para lidar com potenciais limitações ou falhas do modelo, é fundamental ter u
 
 Este plano de contingência busca fornecer flexibilidade e rapidez na resposta a problemas de previsibilidade, assegurando que o modelo continue relevante e confiável para atender às demandas do projeto.
 
-#### 4.5.3.3 Explicabilidade do Modelo
+##### 4.5.3.2 Explicabilidade dos Modelos
 
 A explicabilidade é um aspecto essencial, dado o uso do modelo por perfis de usuários que buscam entender os motivos por trás das previsões. Utilizamos **SHAP** para fornecer uma análise detalhada de como cada variável impacta as previsões, tanto globalmente quanto em nível individual.
 
@@ -1894,7 +1858,7 @@ A explicabilidade é um aspecto essencial, dado o uso do modelo por perfis de us
   
 - **Análise Local de Previsões Específicas**: Com o SHAP, analisamos previsões individuais, explicando como cada variável contribuiu para o resultado. Isso é útil, por exemplo, para entender o impacto de variáveis como `points_per_game` em times que estão entre os primeiros colocados. Esse tipo de análise permite que os gestores tomem decisões com base nos fatores mais influentes para cada equipe, aumentando a personalização da análise.
 
-#### 4.5.4 Verificação das Hipóteses
+##### 4.5.3.3 Verificação de Hipóteses
 
 Nossa principal hipótese, de que o **Random Forest Regressor** seria mais eficaz na previsão do número de vitórias, foi **confirmada** com base nas seguintes observações:
 
@@ -1902,7 +1866,7 @@ Nossa principal hipótese, de que o **Random Forest Regressor** seria mais efica
   
 - **Capacidade de Generalização**: O modelo apresentou alta capacidade de generalização, como evidenciado pelo R² Score elevado e pela performance em cenários de teste, sugerindo que ele pode ser confiavelmente utilizado para prever o número de vitórias ao longo da temporada.
 
-#### 4.5.5 Uso do Grid Search na Otimização do Modelo
+##### 4.5.3.5 Uso do Grid Search na Otimização do Modelo
 
 Para assegurar que o modelo Random Forest Regressor estivesse otimizado, utilizamos **Grid Search** com validação cruzada para encontrar a melhor combinação de hiperparâmetros. O Grid Search permitiu a exploração sistemática de diferentes configurações, visando maximizar o desempenho do modelo.
 
@@ -1920,18 +1884,37 @@ Para assegurar que o modelo Random Forest Regressor estivesse otimizado, utiliza
 
 O uso do Grid Search garantiu que o modelo estivesse ajustado para capturar as complexidades dos dados, oferecendo previsões mais precisas e alinhadas com as necessidades de usuários e analistas.
 
-#### 4.5.6 Visualização de Dados e Implementação Prática
+##### 4.5.3.6 Visualização de Dados e Implementação Prática
 
 Para maximizar o valor das previsões e tornar os dados acessíveis, foi desenvolvido um **dashboard interativo** usando **Streamlit**, com funcionalidades essenciais:
 
-- **Seleção de Times e Previsão de Vitórias**: O dashboard permite aos usuários selecionar dois times e visualizar a previsão de vitórias de forma interativa. Após a escolha dos times, o modelo calcula e exibe as probabilidades de vitória, baseadas nos dados históricos e nas variáveis-chave identificadas pelo Random Forest.
+<div align="center">
+<sub>Figura 33 - Dashboard - Teams</sub>
+<br>
+<img src="../assets/secao_4.5/dashboard_teams.jpg" alt="Dashboard - Teams">
+<br>
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
 
-- **Visualização de Importância das Variáveis**: O dashboard apresenta gráficos de importância das variáveis, que ajudam os usuários a entender quais fatores são mais influentes. A apresentação das variáveis `league_position`, `goal_difference`, e `points_per_game` permite aos gestores identificar facilmente as áreas de foco.
 
-- **Análise de Impacto Detalhada**: Para os analistas, o dashboard inclui gráficos de dependência e gráficos de força com os valores de SHAP, permitindo que eles vejam como variáveis específicas influenciam as previsões para cada time. Isso facilita a identificação de padrões e oferece suporte para decisões informadas.
+- **Seleção de Times e Previsão de Vitórias**: O dashboard permite aos usuários selecionar um time e visualizar a previsão de vitórias de forma interativa. Após a escolha, o modelo calcula e exibe a quantidade de vitórias, baseadas nos dados históricos e nas variáveis-chave identificadas pelo Random Forest.
 
 O dashboard torna o produto final acessível e fácil de usar, atendendo às necessidades dos diferentes perfis de usuário. Essa implementação final adiciona valor ao projeto, promovendo uma experiência de usuário rica e intuitiva.
->>>>>>> 18af343a151dac0cb9063ac5d2cdc9af9dc72b75
+
+#### 4.5.4 Hipótese 4: Parte da Lika
+
+
+##### 4.5.4.1 Plano de Contingência
+
+
+##### 4.5.4.2 Explicabilidade dos Modelos
+
+
+##### 4.5.4.3 Verificação de Hipóteses
+
+
+##### 4.5.4.4 Visualização de dados
+
 
 ## <a name="c5"></a>5. Conclusões e Recomendações
 
@@ -1946,15 +1929,6 @@ O dashboard torna o produto final acessível e fácil de usar, atendendo às nec
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Esses resultados têm implicações significativas para o negócio, dando um exemplo de confiança e valor para os clientes do parceiro. Para os fãs de futebol, o modelo fornece previsões confiáveis que podem melhorar sua experiência ao acompanhar as partidas. E, para os analistas de desempenho, a previsão detalhada do individual dos jogadores e times oferece uma vantagem importante, permitindo o ajuste das táticas e estratégias de acordo com as tendências encontradas. Assim, o projeto reforça a capacidade da análise preditiva no futebol, além de ampliar as oportunidades de inovação no setor esportivo, oferecendo uma ferramenta prática para diversos clientes.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Um insight inesperado durante o projeto, foram os elevados números de empates nas predições, mesmo de diferentes modelos utilizados. Podendo ser interpretado como um equilíbrio entre os times durante as partidas ou até um histórico de dados com muitos empates. Além disso, no predição de qual probabilidade um jogador tem de marcar, tivemos resultados elevados de defensores. Tendo como exemplo, o jogador Gustavo Gomez do Palmeiras, tinha uma probabilidade de 83% de marcar um gol, algo que não ocorreu, porém é interessante possuir essa variedade, para demonstrar que nem sempre só atacantes podem fazer gols, mesmo estando mais propensos. Para o parceiro e futuros clientes, esses insights oferecem um entendimento mais profundo sobre o equilíbrio nas partidas. Com base nisso, analistas podem considerar novas abordagens para ajustar as previsões futuras.
-
-Escreva, de forma resumida, sobre os principais resultados do seu 
-projeto e faça recomendações formais ao seu parceiro de negócios em 
-relação ao uso desse modelo. Você pode aproveitar este espaço para 
-comentar sobre possíveis materiais extras, como um manual de usuário 
-mais detalhado na seção “Anexos”. 
-Não se esqueça também das pessoas que serão potencialmente afetadas 
-pelas decisões do modelo preditivo e elabore recomendações que ajudem 
-seu parceiro a tratá-las de maneira estratégica e ética. 
 
 
 ## <a name="c6"></a>6. Referências
