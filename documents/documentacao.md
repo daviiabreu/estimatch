@@ -1918,7 +1918,7 @@ O dashboard torna o produto final acessível e fácil de usar, atendendo às nec
 
 ## <a name="c5"></a>5. Conclusões e Recomendações
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Concluindo, o projeto alcançou seu objetivo de fornecer uma ferramenta preditiva eficiente ao contexto de futebol, demonstrando o potencial da análise de dados para melhorar a tomada de decisões e a experiência dos espectadores. Esses resultados oferecem não apenas uma vantagem estratégica para o parceiro, mas também para analistas e equipes técnicas, além de abrir portas para inovações futuras no âmbito esportivo.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Concluindo, o projeto alcançou seu objetivo de fornecer uma ferramenta preditiva eficiente ao contexto de futebol, demonstrando o potencial da análise de dados para melhorar a tomada de decisões e a experiência dos espectadores. Esse projeto busca auxiliar a IBM em demonstrar aos clientes possíveis soluções. Os resultados oferecem não apenas uma vantagem para o parceiro, mas também para analistas e equipes técnicas, além de abrir portas para inovações futuras no âmbito esportivo.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta seção, são apresentados os resultados do projeto e suas implicações para o futebol. O uso de modelos preditivos para analisar partidas do Brasileirão gerou resultados expressivos, destacando a precisão e confiabilidade na previsão de resultados e desempenho individual de jogadores. Além de avaliar o desempenho dos modelos, como o Random Forest, que se destacou em diversas métricas, o ESTIMATCH também explorou o impacto de técnicas de otimização e explicabilidade, ampliando a aplicabilidade do modelo em contextos reais.
 
@@ -1929,6 +1929,38 @@ O dashboard torna o produto final acessível e fácil de usar, atendendo às nec
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Esses resultados têm implicações significativas para o negócio, dando um exemplo de confiança e valor para os clientes do parceiro. Para os fãs de futebol, o modelo fornece previsões confiáveis que podem melhorar sua experiência ao acompanhar as partidas. E, para os analistas de desempenho, a previsão detalhada do individual dos jogadores e times oferece uma vantagem importante, permitindo o ajuste das táticas e estratégias de acordo com as tendências encontradas. Assim, o projeto reforça a capacidade da análise preditiva no futebol, além de ampliar as oportunidades de inovação no setor esportivo, oferecendo uma ferramenta prática para diversos clientes.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Um insight inesperado durante o projeto, foram os elevados números de empates nas predições, mesmo de diferentes modelos utilizados. Podendo ser interpretado como um equilíbrio entre os times durante as partidas ou até um histórico de dados com muitos empates. Além disso, no predição de qual probabilidade um jogador tem de marcar, tivemos resultados elevados de defensores. Tendo como exemplo, o jogador Gustavo Gomez do Palmeiras, tinha uma probabilidade de 83% de marcar um gol, algo que não ocorreu, porém é interessante possuir essa variedade, para demonstrar que nem sempre só atacantes podem fazer gols, mesmo estando mais propensos. Para o parceiro e futuros clientes, esses insights oferecem um entendimento mais profundo sobre o equilíbrio nas partidas. Com base nisso, analistas podem considerar novas abordagens para ajustar as previsões futuras.
+
+<div align="center">
+<sub>Quadro 05 - Soluções finais das hipóteses </sub>
+</div>
+<br>
+
+<table style="width:100%; border-collapse: collapse; text-align: center;">
+  <tr>
+    <th style="border: 1px solid white; text-align: center;">Hipóteses</th>
+    <th style="border: 1px solid white; text-align: center;">Modelos</th>
+  </tr>
+  <tr>
+    <td style="border: 1px solid white; text-align: center;">Probabilidade do time vencer</td>
+    <td style="border: 1px solid white;">Random Forest Classifier</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid white; text-align: center;">Probabilidade de um jogador marcar um gol</td>
+    <td style="border: 1px solid white;">Random Forest Classifier </td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid white; text-align: center;">Previsão de vitórias até o final do campeonato</td>
+    <td style="border: 1px solid white;">Random Forest Regressor</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid white; text-align: center;">Probabilidade de times da casa fazer mais gols</td>
+    <td style="border: 1px solid white;">Random Forest Regressor</td>
+  </tr>
+</table>
+<div align="center">
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
 
 
 ## <a name="c6"></a>6. Referências
