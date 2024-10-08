@@ -1728,6 +1728,7 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
 
 
 #### 4.5.2 Hipótese 2: Probabilidade de um Jogador Marcar um Gol - Players
+<<<<<<< Updated upstream
 
 
 ##### 4.5.2.1 Plano de Contingência
@@ -1774,6 +1775,9 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
 <<<<<<< HEAD
 ## Solução Final: Modelo Preditivo para probabilidade de um jogador fazer um gol do arquivo players
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A solução final proposta envolve a utilização do modelo Random Forest para prever a probabilidade de um jogador marcar um gol, utilizando dados históricos sobre o desempenho dos jogadores e suas características. Este modelo foi escolhido por sua robustez em lidar com dados complexos, com múltiplas variáveis, além de sua capacidade de evitar overfitting devido à natureza do aprendizado em conjunto, onde múltiplas árvores de decisão são usadas para melhorar a precisão das previsões.
+=======
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A solução final proposta envolve a utilização do modelo Random Forest para prever a probabilidade de um jogador marcar um gol, utilizando dados históricos sobre o desempenho dos jogadores e suas características. Este modelo foi escolhido por sua capacidade em lidar com dados complexos, com múltiplas variáveis, além de sua capacidade de evitar overfitting devido à natureza do aprendizado em conjunto, onde múltiplas árvores de decisão são usadas para melhorar a precisão das previsões.
+>>>>>>> Stashed changes
 
 ## 4.5.1 Justificativa da Escolha do Modelo
 A escolha do Random Forest foi fundamentada nas características específicas do problema e nos objetivos definidos na Seção 4.1 do planejamento:
@@ -1787,8 +1791,8 @@ A escolha do Random Forest foi fundamentada nas características específicas do
 *Desempenho Geral do Modelo:*
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Random Forest tem a capacidade de trabalhar bem com variáveis contínuas e categóricas, além de fornecer uma visão clara de quais variáveis têm mais impacto nas previsões.
-O modelo se mostrou altamente robusto em cenários de alta dimensionalidade e com dados desbalanceados, um ponto crítico ao lidar com informações de jogadores que possuem variações de desempenho consideráveis.
-Para garantir a precisão das previsões, o modelo foi avaliado usando métricas como acurácia, precisão, recall e F1-score. Esses indicadores garantem que o modelo é eficaz tanto em prever corretamente jogadores que marcaram gols quanto em evitar falsos positivos.
+O modelo se adaptou a cenários com  dimensionalidade e com dados desbalanceados, um ponto crítico ao lidar com informações de jogadores que possuem variações de desempenho consideráveis.
+Para garantir o sucesso das previsões, o modelo foi avaliado usando métricas como acurácia, precisão, recall e F1-score. Esses indicadores garantem que o modelo é eficaz tanto em prever corretamente jogadores que marcaram gols quanto em evitar falsos positivos.
 
 - *Acurácia:* O modelo atingiu uma acurácia de 84.42%, indicando que ele está fazendo previsões corretas em cerca de 84% dos casos.
 Acurácia Balanceada: A acurácia balanceada de 85.18% sugere que o modelo tem uma boa performance, mesmo em cenários onde as classes podem estar desbalanceadas.
@@ -1798,7 +1802,9 @@ Para a classe "1" (jogadores que marcaram), a precisão foi de 0.77, e o recall 
 - *F1-Score:* O F1-Score de 0.86 para a classe "0" e 0.83 para a classe "1" indicam um bom equilíbrio entre precisão e recall, sugerindo que o modelo tem um desempenho geral consistente ao lidar com ambas as classes.
 A análise da matriz de confusão mostrou que o modelo foi capaz de distinguir bem entre jogadores que marcaram e não marcaram gols, permitindo ajustes finos e melhorias pontuais. No caso da matriz gerada, observou-se que o modelo tem uma tendência ligeiramente maior a errar em jogadores que não marcaram gols, mas a precisão global é robusta.
 
-*Importância das Variáveis:* A análise das variáveis mais relevantes utilizadas pelo modelo mostra de forma clara quais fatores têm maior impacto nas previsões. Entre as variáveis mais influentes estão:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A análise da matriz de confusão mostrou que o modelo foi capaz de distinguir bem entre jogadores que marcaram e não marcaram gols. No caso da matriz gerada, observou-se que o modelo tem uma tendência um pouco maior a errar em jogadores que não marcaram gols, mas a precisão global é boa.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Importância das Variáveis:* A análise das variáveis mais relevantes utilizadas pelo modelo mostra de forma clara quais fatores têm maior impacto nas previsões. Entre as variáveis mais influentes estão:
 
 - *min_per_goal_overall:* Minutos jogados por gol ao longo da temporada se destaca como a variável mais importante. Isso faz sentido, pois quanto menor o número de minutos necessários para marcar um gol, maior é a efetividade do jogador, o que naturalmente aumenta sua probabilidade de marcar em um jogo futuro.
 
@@ -1810,8 +1816,11 @@ A análise da matriz de confusão mostrou que o modelo foi capaz de distinguir b
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essa análise permite que a importância das variáveis seja facilmente compreendida por diferentes tipos de usuários, como analistas de desempenho e até mesmo fãs do futebol, que podem entender o porquê de certas previsões. As variáveis podem ser visualizadas em gráficos como o que foi gerado para mostrar a hierarquia de influência dos fatores nas previsões.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Transparência nos Resultados:* O modelo fornece previsões probabilísticas, o que ajuda na explicação dos resultados para os usuários. Em vez de apenas um “sim” ou “não”, ele retorna a probabilidade de um jogador marcar, algo mais compreensível e utilizável por diferentes tipos de públicos.
-## 4.5.2 Plano de Contingência:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Transparência nos Resultados:* O modelo fornece previsões probabilísticas, o que ajuda na explicação dos resultados para os usuários. Em vez de apenas um “sim” ou “não”, ele retorna a probabilidade de um jogador marcar, algo mais utilizável por diferentes tipos de públicos.
+
+
+##### 4.5.2.1 Plano de Contingência
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para mitigar possíveis falhas do modelo, que podem ocorrer em previsões incorretas devido a mudanças bruscas no desempenho dos jogadores, ou a fatores imprevisíveis (como lesões ou condições climáticas), o plano de contingência inclui:
 
 - *Monitoramento Contínuo:* O desempenho do modelo será monitorado em tempo real, com atualizações regulares dos dados de entrada para garantir que as previsões sejam sempre baseadas nas informações mais atuais possíveis.
@@ -1820,7 +1829,17 @@ A análise da matriz de confusão mostrou que o modelo foi capaz de distinguir b
 
 - *Intervenção Manual em Casos Críticos:* Em casos onde o modelo falhe consistentemente (por exemplo, subestima um jogador em ascensão ou superestima um jogador fora de forma), a equipe técnica poderá intervir manualmente e ajustar as variáveis de entrada com base em dados qualitativos coletados.
 
-## 4.5.3 Verificação de Hipóteses e explicabilidade do modelo
+##### 4.5.2.2 Explicabilidade dos Modelos
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Random Forest é reconhecido pela sua qualidade e capacidade de interpretar variáveis de forma clara. A explicabilidade do modelo é garantida pelo cálculo da importância das variáveis, que mostra quais atributos mais influenciam a predição de gols. Entre as variáveis mais relevantes estão:
+
+- **min_per_goal_overall:** Mostra o número de minutos que o jogador leva para marcar um gol, sendo a variável mais impactante.
+- **rank_in_club_top_scorer:** Reflete a posição do jogador entre os artilheiros do clube, outro fator que impacta diretamente as previsões.
+- **goals_per_90_overall:** Apresenta a frequência de gols a cada 90 minutos, reforçando o papel do desempenho ofensivo nas previsões.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A explicabilidade torna o modelo mais transparente, permitindo que analistas de desempenho e outros públicos compreendam facilmente as previsões geradas.
+
+
+##### 4.5.2.3 Verificação de Hipóteses
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As hipóteses iniciais formuladas em relação ao comportamento dos jogadores foram testadas e, em sua maioria, aceitas. Hipóteses como:
 
