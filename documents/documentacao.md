@@ -1728,20 +1728,92 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
 
 
 #### 4.5.2 Hipótese 2: Probabilidade de um Jogador Marcar um Gol - Players
-<<<<<<< Updated upstream
 
+A escolha do Random Forest foi fundamentada nas características específicas do problema e nos objetivos definidos na Seção 4.1 do planejamento:
+
+*Diversidade de Público (Personas):*
+
+- Fãs de Futebol (como Rafael Silva) se beneficiam com previsões detalhadas sobre quem tem mais chance de marcar gols, enriquecendo a experiência durante os jogos e apostando de forma mais informada.
+- Analistas de Desempenho (como Ryan Ramos) podem usar as previsões para entender o potencial de cada jogador em campo, auxiliando em decisões táticas durante a partida.
+- Empresários (como Ricardo Lenz) podem aplicar as previsões em contextos diferentes, mas com a mesma lógica preditiva, como em setores que dependem de análise de dados preditivos.
+
+*Desempenho Geral do Modelo:*
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Random Forest tem a capacidade de trabalhar bem com variáveis contínuas e categóricas, além de fornecer uma visão clara de quais variáveis têm mais impacto nas previsões.
+O modelo se adaptou a cenários com  dimensionalidade e com dados desbalanceados, um ponto crítico ao lidar com informações de jogadores que possuem variações de desempenho consideráveis.
+Para garantir o sucesso das previsões, o modelo foi avaliado usando métricas como acurácia, precisão, recall e F1-score. Esses indicadores garantem que o modelo é eficaz tanto em prever corretamente jogadores que marcaram gols quanto em evitar falsos positivos.
+
+- *Acurácia:* O modelo atingiu uma acurácia de 84.42%, indicando que ele está fazendo previsões corretas em cerca de 84% dos casos.
+Acurácia Balanceada: A acurácia balanceada de 85.18% sugere que o modelo tem uma boa performance, mesmo em cenários onde as classes podem estar desbalanceadas.
+- *Precisão e Recall:*
+Para a classe "0" (jogadores que não marcaram gol), a precisão foi de 0.92, e o recall foi de 0.80. Isso significa que o modelo é muito bom em prever corretamente quando um jogador não vai marcar um gol, mas há alguns falsos negativos (jogadores que marcaram sendo preditos como "não marcaram").
+Para a classe "1" (jogadores que marcaram), a precisão foi de 0.77, e o recall foi de 0.90, sugerindo que, quando o modelo prevê que um jogador marcará um gol, ele está correto na maioria das vezes, embora possa perder alguns casos positivos.
+- *F1-Score:* O F1-Score de 0.86 para a classe "0" e 0.83 para a classe "1" indicam um bom equilíbrio entre precisão e recall, sugerindo que o modelo tem um desempenho geral consistente ao lidar com ambas as classes.
+A análise da matriz de confusão mostrou que o modelo foi capaz de distinguir bem entre jogadores que marcaram e não marcaram gols, permitindo ajustes finos e melhorias pontuais. No caso da matriz gerada, observou-se que o modelo tem uma tendência ligeiramente maior a errar em jogadores que não marcaram gols, mas a precisão global é robusta.
 
 ##### 4.5.2.1 Plano de Contingência
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para mitigar possíveis falhas do modelo, que podem ocorrer em previsões incorretas devido a mudanças bruscas no desempenho dos jogadores, ou a fatores imprevisíveis (como lesões ou condições climáticas), o plano de contingência inclui:
+
+- *Monitoramento Contínuo:* O desempenho do modelo será monitorado em tempo real, com atualizações regulares dos dados de entrada para garantir que as previsões sejam sempre baseadas nas informações mais atuais possíveis.
+
+- *Recalibração Periódica:* O modelo será recalibrado periodicamente, ajustando-se às novas realidades dos campeonatos e dos jogadores. Isso evita que o modelo se torne obsoleto ao longo da temporada.
+
+- *Intervenção Manual em Casos Críticos:* Em casos onde o modelo falhe consistentemente (por exemplo, subestima um jogador em ascensão ou superestima um jogador fora de forma), a equipe técnica poderá intervir manualmente e ajustar as variáveis de entrada com base em dados qualitativos coletados.
 
 ##### 4.5.2.2 Explicabilidade dos Modelos
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Importância das Variáveis:* A análise das variáveis mais relevantes utilizadas pelo modelo mostra de forma clara quais fatores têm maior impacto nas previsões. Entre as variáveis mais influentes estão:
+
+- *min_per_goal_overall:* Minutos jogados por gol ao longo da temporada se destaca como a variável mais importante. Isso faz sentido, pois quanto menor o número de minutos necessários para marcar um gol, maior é a efetividade do jogador, o que naturalmente aumenta sua probabilidade de marcar em um jogo futuro.
+
+- *rank_in_club_top_scorer:* A posição do jogador na lista de artilheiros do clube também foi uma variável significativa, indicando que jogadores com melhor classificação tendem a manter um desempenho consistente em marcar gols.
+
+- *goals_per_90_overall:* A quantidade de gols por 90 minutos de jogo contribui diretamente para as previsões, reforçando a ideia de que a frequência com que um jogador marca tem impacto preditivo.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Outras variáveis, como goals_home (gols em partidas em casa), goals_per_90_home (gols por 90 minutos em casa), e goals_involved_per_90_overall (participação em gols por 90 minutos), também desempenham papéis importantes na decisão do modelo.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essa análise permite que a importância das variáveis seja facilmente compreendida por diferentes tipos de usuários, como analistas de desempenho e até mesmo fãs do futebol, que podem entender o porquê de certas previsões. As variáveis podem ser visualizadas em gráficos como o que foi gerado para mostrar a hierarquia de influência dos fatores nas previsões.
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para realizar essa análise, utilizei o método de explicabilidade SHAP (SHapley Additive exPlanations), que permite visualizar de forma mais clara a contribuição de cada variável para as previsões. Essa abordagem facilita a interpretação, pois mostram a hierarquia de influência das variáveis.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Transparência nos Resultados:* O modelo fornece previsões probabilísticas, o que ajuda na explicação dos resultados para os usuários. Em vez de apenas um “sim” ou “não”, ele retorna a probabilidade de um jogador marcar, o que é mais utilizável por diferentes tipos de públicos. Com o uso do método SHAP, essas previsões são ainda mais transparentes, permitindo que analistas e até mesmo fãs de futebol compreendam melhor o impacto de cada fator no resultado final.
 
 ##### 4.5.2.3 Verificação de Hipóteses
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As hipóteses iniciais formuladas em relação ao comportamento dos jogadores foram testadas e, em sua maioria, aceitas. Hipóteses como:
+
+- "Jogadores com mais minutos jogados têm maior chance de marcar gols" foram validadas pelo modelo. A variável min_per_goal_overall (minutos por gol) mostrou-se a mais relevante no processo de predição, reforçando essa hipótese. A análise do gráfico de importância das variáveis demonstrou que os jogadores que precisam de menos minutos para marcar um gol tendem a ter um desempenho superior.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A equipe gerou um heatmap com as principais variáveis relacionadas ao desempenho ofensivo, incluindo goals_home, goals_away, minutes_played_home, minutes_played_away, games_started, e rank_in_league_top_attackers. Esse heatmap foi essencial para identificar padrões de correlação entre as variáveis, mostrando que:
+
+- Há uma correlação moderada entre minutos jogados e gols marcados, tanto em casa quanto fora.
+- Jogadores com mais tempo em campo, especialmente aqueles que começam como titulares (games_started), tendem a marcar mais gols, embora o impacto não seja exclusivamente linear.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com base nessa análise, a equipe focou nas variáveis mais influentes, eliminando aquelas com menor impacto, como league e nationality, para otimizar o desempenho do modelo.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O heatmap revelou uma correlação moderada de aproximadamente 0,40 entre o tempo de jogo e os gols marcados, sugerindo que, embora exista uma relação entre os dois fatores, o tempo em campo não é o único determinante para o número de gols marcados. A análise de outras variáveis, como o ranking dos atacantes na liga e a precisão dos chutes, complementa essa visão, ajudando a identificar outros aspectos que influenciam o desempenho de um jogador.
+
+*Explicabilidade do Modelo*
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Random Forest é reconhecido pela sua robustez e capacidade de interpretar variáveis de forma clara. A explicabilidade do modelo é garantida pelo cálculo da importância das variáveis, que mostra quais atributos mais influenciam a predição de gols. Entre as variáveis mais relevantes estão:
+
+- *min_per_goal_overall:* Mostra o número de minutos que o jogador leva para marcar um gol, sendo a variável mais impactante.
+- *rank_in_club_top_scorer:* Reflete a posição do jogador entre os artilheiros do clube, outro fator que impacta diretamente as previsões.
+- *goals_per_90_overall:* Apresenta a frequência de gols a cada 90 minutos, reforçando o papel do desempenho ofensivo nas previsões.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas variáveis podem ser visualizadas em um gráfico que mostra a hierarquia de importância, facilitando a comunicação dos resultados do modelo para stakeholders. A explicabilidade torna o modelo mais transparente, permitindo que analistas de desempenho e outros públicos compreendam facilmente as previsões geradas.
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Embora a hipótese de que mais minutos em campo resultam em mais gols tenha sido parcialmente confirmada, ajustes adicionais no modelo podem ser feitos para melhorar a acurácia. Por exemplo, futuras iterações podem incorporar mais dados contextuais sobre as condições da partida, como o adversário ou o estado físico do jogador, para refinar ainda mais as previsões.
 
 ##### 4.5.2.4 Visualização de dados
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Abaixo estão exemplos das visualizações que podem ser geradas pela equipe para ilustrar o desempenho do modelo e a precisão das previsões:
+
+Matriz de Confusão: A matriz de confusão mostra o desempenho do modelo ao prever se um jogador vai marcar ou não, com a distribuição correta dos erros e acertos.
+
+Gráficos de Importância das Variáveis: Gráficos que mostram as principais variáveis que o modelo considera ao prever se um jogador tem probabilidade de marcar um gol.
+
+Gráficos de Desempenho (Acurácia, Precisão, Recall): Exibem as métricas de desempenho e como o modelo se comporta em diferentes cenários.
 
 #### 4.5.3 Hipótese 3: Probabilidade de vencer partidas até o final do campeonato - Regressão Linear
 
@@ -1772,107 +1844,10 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
 
 ##### 4.5.4.4 Visualização de dados
 
-<<<<<<< HEAD
-## Solução Final: Modelo Preditivo para probabilidade de um jogador fazer um gol do arquivo players
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A solução final proposta envolve a utilização do modelo Random Forest para prever a probabilidade de um jogador marcar um gol, utilizando dados históricos sobre o desempenho dos jogadores e suas características. Este modelo foi escolhido por sua robustez em lidar com dados complexos, com múltiplas variáveis, além de sua capacidade de evitar overfitting devido à natureza do aprendizado em conjunto, onde múltiplas árvores de decisão são usadas para melhorar a precisão das previsões.
-=======
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A solução final proposta envolve a utilização do modelo Random Forest para prever a probabilidade de um jogador marcar um gol, utilizando dados históricos sobre o desempenho dos jogadores e suas características. Este modelo foi escolhido por sua capacidade em lidar com dados complexos, com múltiplas variáveis, além de sua capacidade de evitar overfitting devido à natureza do aprendizado em conjunto, onde múltiplas árvores de decisão são usadas para melhorar a precisão das previsões.
->>>>>>> Stashed changes
-
-## 4.5.1 Justificativa da Escolha do Modelo
-A escolha do Random Forest foi fundamentada nas características específicas do problema e nos objetivos definidos na Seção 4.1 do planejamento:
-
-*Diversidade de Público (Personas):*
-
-- Fãs de Futebol (como Rafael Silva) se beneficiam com previsões detalhadas sobre quem tem mais chance de marcar gols, enriquecendo a experiência durante os jogos e apostando de forma mais informada.
-- Analistas de Desempenho (como Ryan Ramos) podem usar as previsões para entender o potencial de cada jogador em campo, auxiliando em decisões táticas durante a partida.
-- Empresários (como Ricardo Lenz) podem aplicar as previsões em contextos diferentes, mas com a mesma lógica preditiva, como em setores que dependem de análise de dados preditivos.
-
-*Desempenho Geral do Modelo:*
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Random Forest tem a capacidade de trabalhar bem com variáveis contínuas e categóricas, além de fornecer uma visão clara de quais variáveis têm mais impacto nas previsões.
-O modelo se adaptou a cenários com  dimensionalidade e com dados desbalanceados, um ponto crítico ao lidar com informações de jogadores que possuem variações de desempenho consideráveis.
-Para garantir o sucesso das previsões, o modelo foi avaliado usando métricas como acurácia, precisão, recall e F1-score. Esses indicadores garantem que o modelo é eficaz tanto em prever corretamente jogadores que marcaram gols quanto em evitar falsos positivos.
-
-- *Acurácia:* O modelo atingiu uma acurácia de 84.42%, indicando que ele está fazendo previsões corretas em cerca de 84% dos casos.
-Acurácia Balanceada: A acurácia balanceada de 85.18% sugere que o modelo tem uma boa performance, mesmo em cenários onde as classes podem estar desbalanceadas.
-- *Precisão e Recall:*
-Para a classe "0" (jogadores que não marcaram gol), a precisão foi de 0.92, e o recall foi de 0.80. Isso significa que o modelo é muito bom em prever corretamente quando um jogador não vai marcar um gol, mas há alguns falsos negativos (jogadores que marcaram sendo preditos como "não marcaram").
-Para a classe "1" (jogadores que marcaram), a precisão foi de 0.77, e o recall foi de 0.90, sugerindo que, quando o modelo prevê que um jogador marcará um gol, ele está correto na maioria das vezes, embora possa perder alguns casos positivos.
-- *F1-Score:* O F1-Score de 0.86 para a classe "0" e 0.83 para a classe "1" indicam um bom equilíbrio entre precisão e recall, sugerindo que o modelo tem um desempenho geral consistente ao lidar com ambas as classes.
-A análise da matriz de confusão mostrou que o modelo foi capaz de distinguir bem entre jogadores que marcaram e não marcaram gols, permitindo ajustes finos e melhorias pontuais. No caso da matriz gerada, observou-se que o modelo tem uma tendência ligeiramente maior a errar em jogadores que não marcaram gols, mas a precisão global é robusta.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A análise da matriz de confusão mostrou que o modelo foi capaz de distinguir bem entre jogadores que marcaram e não marcaram gols. No caso da matriz gerada, observou-se que o modelo tem uma tendência um pouco maior a errar em jogadores que não marcaram gols, mas a precisão global é boa.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Importância das Variáveis:* A análise das variáveis mais relevantes utilizadas pelo modelo mostra de forma clara quais fatores têm maior impacto nas previsões. Entre as variáveis mais influentes estão:
-
-- *min_per_goal_overall:* Minutos jogados por gol ao longo da temporada se destaca como a variável mais importante. Isso faz sentido, pois quanto menor o número de minutos necessários para marcar um gol, maior é a efetividade do jogador, o que naturalmente aumenta sua probabilidade de marcar em um jogo futuro.
-
-- *rank_in_club_top_scorer:* A posição do jogador na lista de artilheiros do clube também foi uma variável significativa, indicando que jogadores com melhor classificação tendem a manter um desempenho consistente em marcar gols.
-
-- *goals_per_90_overall:* A quantidade de gols por 90 minutos de jogo contribui diretamente para as previsões, reforçando a ideia de que a frequência com que um jogador marca tem impacto preditivo.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Outras variáveis, como goals_home (gols em partidas em casa), goals_per_90_home (gols por 90 minutos em casa), e goals_involved_per_90_overall (participação em gols por 90 minutos), também desempenham papéis importantes na decisão do modelo.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essa análise permite que a importância das variáveis seja facilmente compreendida por diferentes tipos de usuários, como analistas de desempenho e até mesmo fãs do futebol, que podem entender o porquê de certas previsões. As variáveis podem ser visualizadas em gráficos como o que foi gerado para mostrar a hierarquia de influência dos fatores nas previsões.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Transparência nos Resultados:* O modelo fornece previsões probabilísticas, o que ajuda na explicação dos resultados para os usuários. Em vez de apenas um “sim” ou “não”, ele retorna a probabilidade de um jogador marcar, algo mais utilizável por diferentes tipos de públicos.
 
 
-##### 4.5.2.1 Plano de Contingência
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para mitigar possíveis falhas do modelo, que podem ocorrer em previsões incorretas devido a mudanças bruscas no desempenho dos jogadores, ou a fatores imprevisíveis (como lesões ou condições climáticas), o plano de contingência inclui:
-
-- *Monitoramento Contínuo:* O desempenho do modelo será monitorado em tempo real, com atualizações regulares dos dados de entrada para garantir que as previsões sejam sempre baseadas nas informações mais atuais possíveis.
-
-- *Recalibração Periódica:* O modelo será recalibrado periodicamente, ajustando-se às novas realidades dos campeonatos e dos jogadores. Isso evita que o modelo se torne obsoleto ao longo da temporada.
-
-- *Intervenção Manual em Casos Críticos:* Em casos onde o modelo falhe consistentemente (por exemplo, subestima um jogador em ascensão ou superestima um jogador fora de forma), a equipe técnica poderá intervir manualmente e ajustar as variáveis de entrada com base em dados qualitativos coletados.
-
-##### 4.5.2.2 Explicabilidade dos Modelos
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Random Forest é reconhecido pela sua qualidade e capacidade de interpretar variáveis de forma clara. A explicabilidade do modelo é garantida pelo cálculo da importância das variáveis, que mostra quais atributos mais influenciam a predição de gols. Entre as variáveis mais relevantes estão:
-
-- **min_per_goal_overall:** Mostra o número de minutos que o jogador leva para marcar um gol, sendo a variável mais impactante.
-- **rank_in_club_top_scorer:** Reflete a posição do jogador entre os artilheiros do clube, outro fator que impacta diretamente as previsões.
-- **goals_per_90_overall:** Apresenta a frequência de gols a cada 90 minutos, reforçando o papel do desempenho ofensivo nas previsões.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A explicabilidade torna o modelo mais transparente, permitindo que analistas de desempenho e outros públicos compreendam facilmente as previsões geradas.
-
-
-##### 4.5.2.3 Verificação de Hipóteses
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As hipóteses iniciais formuladas em relação ao comportamento dos jogadores foram testadas e, em sua maioria, aceitas. Hipóteses como:
-
-- "Jogadores com mais minutos jogados têm maior chance de marcar gols" foram validadas pelo modelo. A variável min_per_goal_overall (minutos por gol) mostrou-se a mais relevante no processo de predição, reforçando essa hipótese. A análise do gráfico de importância das variáveis demonstrou que os jogadores que precisam de menos minutos para marcar um gol tendem a ter um desempenho superior.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A equipe gerou um heatmap com as principais variáveis relacionadas ao desempenho ofensivo, incluindo goals_home, goals_away, minutes_played_home, minutes_played_away, games_started, e rank_in_league_top_attackers. Esse heatmap foi essencial para identificar padrões de correlação entre as variáveis, mostrando que:
-
-- Há uma correlação moderada entre minutos jogados e gols marcados, tanto em casa quanto fora.
-- Jogadores com mais tempo em campo, especialmente aqueles que começam como titulares (games_started), tendem a marcar mais gols, embora o impacto não seja exclusivamente linear.
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com base nessa análise, a equipe focou nas variáveis mais influentes, eliminando aquelas com menor impacto, como league e nationality, para otimizar o desempenho do modelo.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O heatmap revelou uma correlação moderada de aproximadamente 0,40 entre o tempo de jogo e os gols marcados, sugerindo que, embora exista uma relação entre os dois fatores, o tempo em campo não é o único determinante para o número de gols marcados. A análise de outras variáveis, como o ranking dos atacantes na liga e a precisão dos chutes, complementa essa visão, ajudando a identificar outros aspectos que influenciam o desempenho de um jogador.
-
-*Explicabilidade do Modelo*
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Random Forest é reconhecido pela sua robustez e capacidade de interpretar variáveis de forma clara. A explicabilidade do modelo é garantida pelo cálculo da importância das variáveis, que mostra quais atributos mais influenciam a predição de gols. Entre as variáveis mais relevantes estão:
-
-- *min_per_goal_overall:* Mostra o número de minutos que o jogador leva para marcar um gol, sendo a variável mais impactante.
-- *rank_in_club_top_scorer:* Reflete a posição do jogador entre os artilheiros do clube, outro fator que impacta diretamente as previsões.
-- *goals_per_90_overall:* Apresenta a frequência de gols a cada 90 minutos, reforçando o papel do desempenho ofensivo nas previsões.
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas variáveis podem ser visualizadas em um gráfico que mostra a hierarquia de importância, facilitando a comunicação dos resultados do modelo para stakeholders. A explicabilidade torna o modelo mais transparente, permitindo que analistas de desempenho e outros públicos compreendam facilmente as previsões geradas.
-
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Embora a hipótese de que mais minutos em campo resultam em mais gols tenha sido parcialmente confirmada, ajustes adicionais no modelo podem ser feitos para melhorar a acurácia. Por exemplo, futuras iterações podem incorporar mais dados contextuais sobre as condições da partida, como o adversário ou o estado físico do jogador, para refinar ainda mais as previsões.
-
-## 4.5.4 Visualizações e Análises
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Abaixo estão exemplos das visualizações que podem ser geradas pela equipe para ilustrar o desempenho do modelo e a precisão das previsões:
-
-Matriz de Confusão: A matriz de confusão mostra o desempenho do modelo ao prever se um jogador vai marcar ou não, com a distribuição correta dos erros e acertos.
-
-Gráficos de Importância das Variáveis: Gráficos que mostram as principais variáveis que o modelo considera ao prever se um jogador tem probabilidade de marcar um gol.
-
-Gráficos de Desempenho (Acurácia, Precisão, Recall): Exibem as métricas de desempenho e como o modelo se comporta em diferentes cenários.
-=======
 ### 4.5.3 Hipótese 3: Probabilidade de vencer partidas até o final do campeonato - Random Forest
 
 **Nota:** 
