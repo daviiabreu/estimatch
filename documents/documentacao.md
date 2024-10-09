@@ -1881,7 +1881,7 @@ Para acessar a hipótese, clique no link [Notebook Hipótese Matches](../noteboo
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As hipóteses iniciais formuladas em relação ao comportamento dos jogadores foram testadas e, em sua maioria, aceitas. Hipóteses como:
 
-- "Jogadores com mais minutos jogados têm maior chance de marcar gols" foram validadas pelo modelo. A variável `min_per_goal_overall` (minutos por gol) mostrou-se a mais relevante no processo de predição, reforçando essa hipótese. A análise do gráfico de importância das variáveis demonstrou que os jogadores que precisam de menos minutos para marcar um gol tendem a ter um desempenho superior.
+- "Jogadores com mais minutos jogados têm maior chance de marcar gols" foram validadas pelo modelo. A variável `min_goal_home` (minutos por gol) mostrou-se a mais relevante no processo de predição, reforçando essa hipótese. A análise do gráfico de importância das variáveis demonstrou que os jogadores que precisam de menos minutos para marcar um gol tendem a ter um desempenho superior.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A equipe gerou um heatmap com as principais variáveis relacionadas ao desempenho ofensivo, incluindo goals_home, goals_away, minutes_played_home, minutes_played_away, games_started, e rank_in_league_top_attackers. Esse heatmap foi usado para identificar padrões de correlação entre as variáveis, mostrando que:
 
@@ -1895,15 +1895,11 @@ Para acessar a hipótese, clique no link [Notebook Hipótese Matches](../noteboo
 
 *Explicabilidade do Modelo*
 
-<<<<<<< Updated upstream
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Random Forest é reconhecido pela sua complexidade e a alta capacidade de interpretar variáveis. A explicabilidade do modelo é garantida pelo cálculo da importância das variáveis, que mostra quais atributos mais influenciam a predição de gols. Entre as variáveis mais relevantes estão:
-=======
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Random Forest é reconhecido pela sua robustez e capacidade de interpretar variáveis de forma clara. A explicabilidade do modelo é garantida pelo cálculo da importância das variáveis, que mostra quais atributos mais influenciam a predição de gols. Entre as variáveis mais relevantes estão:
->>>>>>> Stashed changes
 
-- *min_per_goal_overall:* Mostra o número de minutos que o jogador leva para marcar um gol, sendo a variável mais impactante.
+- *min_goal_home:* Mostra o número de minutos que o jogador leva para marcar um gol, sendo a variável mais impactante.
 - *rank_in_club_top_scorer:* Reflete a posição do jogador entre os artilheiros do clube, outro fator que impacta diretamente as previsões.
-- *goals_per_90_overall:* Apresenta a frequência de gols a cada 90 minutos, reforçando o papel do desempenho ofensivo nas previsões.
+- *goals_home:* Apresenta a frequência de gols por jogo em casa, reforçando o papel do desempenho ofensivo nas previsões.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas variáveis podem ser visualizadas em um gráfico que mostra a hierarquia de importância, facilitando a comunicação dos resultados do modelo para stakeholders. A explicabilidade torna o modelo mais transparente, permitindo que analistas de desempenho e outros públicos compreendam facilmente as previsões geradas.
 
@@ -1913,13 +1909,6 @@ Para acessar a hipótese, clique no link [Notebook Hipótese Matches](../noteboo
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para facilitar a interpretação e a utilização dos modelos preditivos desenvolvidos, foi criado um dashboard interativo utilizando Streamlit. O dashboard permite aos usuários inserir os nomes dos jogadores e visualizar a probabilidade de marcar um gol, com base nas análises realizadas ao longo do projeto ESTIMATCH.
 
-<<<<<<< Updated upstream
-- *Matriz de Confusão:* A matriz de confusão mostra o desempenho do modelo ao prever se um jogador vai marcar ou não, com a distribuição correta dos erros e acertos.
-
-- *Gráficos de Importância das Variáveis:* Gráficos que mostram as principais variáveis que o modelo considera ao prever se um jogador tem probabilidade de marcar um gol.
-
-- *Gráficos de Desempenho (Acurácia, Precisão, Recall):* Exibem as métricas de desempenho e como o modelo se comporta em diferentes cenários.
-=======
 <div align="center">
 <sub>Figura 33 - Dashboard - Players</sub>
 <br>
@@ -1949,8 +1938,6 @@ Para acessar a hipótese, clique no link [Notebook Hipótese Matches](../noteboo
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No heatmap, a correlação negativa moderada (-0,64) entre rank_in_club_top_scorer e goals_home indica que jogadores mais bem posicionados no ranking de artilheiros do clube tendem a marcar mais gols em casa. A relação positiva entre minutes_played_home e goals_home (0,47) sugere que, quanto mais tempo em campo, maior a chance de marcar, embora essa relação não seja perfeitamente linear.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas visualizações importantes para que os usuários, sejam eles torcedores ou profissionais do setor esportivo, tomem decisões informadas com base nas previsões e compreendam os fatores subjacentes ao desempenho dos jogadores. O heatmap, junto com outras visualizações do dashboard, oferece uma perspectiva clara e intuitiva sobre os padrões de jogo, ajudando a reforçar a confiança nas previsões do modelo e promovendo uma compreensão mais profunda das partidas de futebol.
->>>>>>> Stashed changes
-
 #### 4.5.3 Hipótese 3: Probabilidade de vencer partidas até o final do campeonato - Random Forest
 
 **Nota:** 
