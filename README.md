@@ -87,7 +87,7 @@ Dentre os arquivos presentes na raiz do projeto, definem-se:
 │   ├── modelo
 │   └── pre_processamento
 └── src
-│   ├── backend
+│   ├── data
 │   └── frontend
 │
 └── .gitignore
@@ -105,7 +105,7 @@ Nas subpastas presentes no projeto, observa-se:
 
 - <b>pre_processamento</b>: Jupyter Notebooks relativos ao tratamento dos dados.
 
-- <b>backend</b>: todos os arquivos referentes à estrutura do *backend* da aplicação web construída para utilização da solução desenvolvida.
+- <b>src/data</b>: todos os arquivos csv tratados da aplicação web são adicionados aqui.
 
 - <b>frontend</b>: todos os arquivos referentes à estrutura do *frontend* da aplicação web construída para utilização da solução desenvolvida.
   
