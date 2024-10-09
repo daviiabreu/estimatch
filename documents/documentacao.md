@@ -2072,6 +2072,21 @@ Para a classe "1" (jogadores que marcaram), a precisão foi de 0.77, e o recall 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O projeto alcançou seu objetivo de prever placares de partidas de futebol de forma precisa e confiável, utilizando o **Random Forest** como modelo principal. A integração de técnicas como Grid Search e SHAP permitiu otimizar o modelo e oferecer explicabilidade, beneficiando analistas, gestores e fãs de futebol. O uso do **dashboard interativo** adicionou valor à implementação prática do projeto, tornando as previsões acessíveis e fáceis de interpretar para todos os tipos de usuários.
 
+### 4.5.5 Conclusão Geral
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O desenvolvimento dos modelos preditivos para o projeto **ESTIMATCH** demonstrou sucesso na criação de soluções robustas e eficazes para prever diferentes aspectos do futebol. Cada uma das hipóteses abordadas – probabilidade de vitória, previsão de gols de jogadores, número de vitórias até o fim da temporada e projeção de placares – foi analisada em detalhes, resultando em modelos que atendem às necessidades específicas das personas identificadas no projeto.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A escolha do **Random Forest** como principal algoritmo para a maioria das hipóteses destacou sua flexibilidade e eficácia em lidar com a complexidade dos dados esportivos. Sua capacidade de capturar relações não lineares e variáveis interdependentes foi crucial para a precisão das previsões em diferentes cenários do futebol.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Um ponto de destaque foi o uso de técnicas explicativas como o SHAP (SHapley Additive exPlanations), que trouxe clareza para os resultados, ajudando a entender quais fatores influenciam os resultados das partidas e o desempenho dos jogadores. Isso não só melhorou a interpretação dos resultados pelos usuários, como também forneceu insights valiosos para análises mais profundas.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Além disso, a implementação de dashboards interativos com o **Streamlit** contribuiu significativamente para a acessibilidade das soluções desenvolvidas. Esses painéis facilitam a interação de usuários de diferentes níveis de conhecimento técnico, permitindo a visualização das previsões e dos fatores que as influenciam de maneira intuitiva.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os planos de contingência para cada modelo refletem uma abordagem cuidadosa para garantir que as soluções sejam ajustadas e melhoradas continuamente. A combinação de monitoramento regular, ajustes nos hiperparâmetros e feedback dos usuários assegura que os modelos continuem relevantes e precisos ao longo do tempo.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, o projeto **ESTIMATCH** não só atingiu seus objetivos iniciais de fornecer previsões confiáveis sobre diversos aspectos do futebol, como também estabeleceu uma base sólida para futuras melhorias. A junção de modelos preditivos precisos, explicabilidade clara e uma interface amigável posiciona o **ESTIMATCH** como uma ferramenta valiosa para torcedores, analistas e gestores esportivos, contribuindo para decisões mais informadas no mundo do futebol.
+
+
 ## <a name="c5"></a>5. Conclusões e Recomendações
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Concluindo, o projeto alcançou seu objetivo de fornecer uma ferramenta preditiva eficiente ao contexto de futebol, demonstrando o potencial da análise de dados para melhorar a tomada de decisões e a experiência dos espectadores. Esse projeto busca auxiliar a **IBM** em demonstrar aos clientes possíveis soluções. Os resultados oferecem não apenas uma vantagem para o parceiro, mas também para analistas e equipes técnicas, além de abrir portas para inovações futuras no âmbito esportivo.
