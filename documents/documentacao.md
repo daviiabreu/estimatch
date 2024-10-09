@@ -1938,6 +1938,7 @@ Para acessar a hipótese, clique no link [Notebook Hipótese Matches](../noteboo
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No heatmap, a correlação negativa moderada (-0,64) entre rank_in_club_top_scorer e goals_home indica que jogadores mais bem posicionados no ranking de artilheiros do clube tendem a marcar mais gols em casa. A relação positiva entre minutes_played_home e goals_home (0,47) sugere que, quanto mais tempo em campo, maior a chance de marcar, embora essa relação não seja perfeitamente linear.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas visualizações importantes para que os usuários, sejam eles torcedores ou profissionais do setor esportivo, tomem decisões informadas com base nas previsões e compreendam os fatores subjacentes ao desempenho dos jogadores. O heatmap, junto com outras visualizações do dashboard, oferece uma perspectiva clara e intuitiva sobre os padrões de jogo, ajudando a reforçar a confiança nas previsões do modelo e promovendo uma compreensão mais profunda das partidas de futebol.
+
 #### 4.5.3 Hipótese 3: Probabilidade de vencer partidas até o final do campeonato - Random Forest
 
 **Nota:** 
