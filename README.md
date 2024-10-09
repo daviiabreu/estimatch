@@ -176,6 +176,7 @@ Para executar os notebooks deste projeto, há duas opções: localmente, usando 
 
 * 0.5.0 - 11/10/2024
     * [sprint 5] Lançamento da primeira versão do modelo preditivo com documentação.
+    * [sprint 5] Lançamento da primeira versão dos modelos preditivos.
 * 0.4.0 - 27/09/2024
     * [sprint 4] Primeiro dashboard
     * [sprint 4] Comparação de modelos preditivos
