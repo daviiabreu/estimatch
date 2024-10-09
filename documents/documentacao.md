@@ -1895,7 +1895,11 @@ Para acessar a hipótese, clique no link [Notebook Hipótese Matches](../noteboo
 
 *Explicabilidade do Modelo*
 
+<<<<<<< Updated upstream
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Random Forest é reconhecido pela sua complexidade e a alta capacidade de interpretar variáveis. A explicabilidade do modelo é garantida pelo cálculo da importância das variáveis, que mostra quais atributos mais influenciam a predição de gols. Entre as variáveis mais relevantes estão:
+=======
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Random Forest é reconhecido pela sua robustez e capacidade de interpretar variáveis de forma clara. A explicabilidade do modelo é garantida pelo cálculo da importância das variáveis, que mostra quais atributos mais influenciam a predição de gols. Entre as variáveis mais relevantes estão:
+>>>>>>> Stashed changes
 
 - *min_per_goal_overall:* Mostra o número de minutos que o jogador leva para marcar um gol, sendo a variável mais impactante.
 - *rank_in_club_top_scorer:* Reflete a posição do jogador entre os artilheiros do clube, outro fator que impacta diretamente as previsões.
@@ -1907,13 +1911,45 @@ Para acessar a hipótese, clique no link [Notebook Hipótese Matches](../noteboo
 
 ##### 4.5.2.4 Visualização de dados
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Abaixo estão exemplos das visualizações que podem ser geradas pela equipe para ilustrar o desempenho do modelo e a precisão das previsões:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para facilitar a interpretação e a utilização dos modelos preditivos desenvolvidos, foi criado um dashboard interativo utilizando Streamlit. O dashboard permite aos usuários inserir os nomes dos jogadores e visualizar a probabilidade de marcar um gol, com base nas análises realizadas ao longo do projeto ESTIMATCH.
 
+<<<<<<< Updated upstream
 - *Matriz de Confusão:* A matriz de confusão mostra o desempenho do modelo ao prever se um jogador vai marcar ou não, com a distribuição correta dos erros e acertos.
 
 - *Gráficos de Importância das Variáveis:* Gráficos que mostram as principais variáveis que o modelo considera ao prever se um jogador tem probabilidade de marcar um gol.
 
 - *Gráficos de Desempenho (Acurácia, Precisão, Recall):* Exibem as métricas de desempenho e como o modelo se comporta em diferentes cenários.
+=======
+<div align="center">
+<sub>Figura 33 - Dashboard - Players</sub>
+<br>
+<img src="../assets/secao_4.5/dashboard_players.jpeg" alt="Heatmap - Players">
+<br>
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O dashboard apresenta uma interface simples e intuitiva, onde os usuários poderão:
+
+- *Selecionar os jogadores:* Uma funcionalidade de busca permite que os usuários escolham os jogadores que desejam visualizar, garantindo uma experiência de uso fluida.
+
+- *Visualizar as probabilidades:* Após a seleção dos atletas, o modelo preditivo é acionado para calcular as probabilidades de marcar um gol, apresentando os resultados de forma clara.
+
+- *Explorar os dados:* Além das probabilidades, o dashboard inclui gráficos e visualizações que destacam os fatores mais relevantes que influenciam as previsões, como a importância das variáveis analisadas pelo modelo Random Forest.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Como parte das visualizações, incluimos um heatmap de correlação entre variáveis de desempenho ofensivo, como `minutes_played_home`, `rank_in_club_top_scorer` e `goals_home`. Este heatmap oferece análises sobre a relação entre esses fatores, permitindo a visualização da relação do que afeta o número de gols marcados em partidas em casa, como está mostrado no heatmap abaixo.
+
+<div align="center">
+<sub>Figura 34 - Heatmap players</sub>
+<br>
+<img src="../assets/secao_4.5/heatmap4.png" alt="Heatmap - Players">
+<br>
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No heatmap, a correlação negativa moderada (-0,64) entre rank_in_club_top_scorer e goals_home indica que jogadores mais bem posicionados no ranking de artilheiros do clube tendem a marcar mais gols em casa. A relação positiva entre minutes_played_home e goals_home (0,47) sugere que, quanto mais tempo em campo, maior a chance de marcar, embora essa relação não seja perfeitamente linear.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas visualizações importantes para que os usuários, sejam eles torcedores ou profissionais do setor esportivo, tomem decisões informadas com base nas previsões e compreendam os fatores subjacentes ao desempenho dos jogadores. O heatmap, junto com outras visualizações do dashboard, oferece uma perspectiva clara e intuitiva sobre os padrões de jogo, ajudando a reforçar a confiança nas previsões do modelo e promovendo uma compreensão mais profunda das partidas de futebol.
+>>>>>>> Stashed changes
 
 #### 4.5.3 Hipótese 3: Probabilidade de vencer partidas até o final do campeonato - Random Forest
 
