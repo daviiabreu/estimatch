@@ -156,7 +156,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Poder de barganha dos clientes:**  Alto. Os clientes da IBM, que incluem desde grandes corporações até governos, possuem um poder de barganha significativo devido à ampla variedade de alternativas disponíveis no mercado. A competição é acirrada, com grandes players como Amazon, Google Cloud e Microsoft Azure. No primeiro trimestre de 2024, o Google Cloud registrou uma receita superior a 9 bilhões de dólares[[13]](#6-referências). As receitas da AWS, a unidade de serviços na nuvem da Amazon, aumentaram 19%, alcançando 26,3 bilhões de dólares apenas no segundo trimestre de 2024[[14]](#6-referências). Além disso, a Microsoft Azure teve uma receita que superou 31,8 bilhões de dólares no terceiro trimestre[[15]](#6-referências). Dessa forma, os dados demonstram a grande influência que essas empresas possuem no mesmo mercado que a IBM.
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Portanto, esses concorrentes têm uma presença significativa no mercado e oferecem soluções robustas, o que amplia as opções dos clientes na escolha de fornecedores e serviços. Assim, a empresa deve garantir que suas soluções sejam competitivas tanto em termos de preço quanto de desempenho para manter uma posição sólida diante dos concorrentes.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Portanto, esses concorrentes têm uma presença significativa no mercado e oferecem soluções importantes, o que amplia as opções dos clientes na escolha de fornecedores e serviços. Assim, a empresa deve garantir que suas soluções sejam competitivas tanto em termos de preço quanto de desempenho para manter uma posição sólida diante dos concorrentes.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Ameaça de novos entrantes:** Baixa. Os altos custos em pesquisa e desenvolvimento de software necessários para ingressar no mercado dificultam a entrada de novas empresas. Além disso, a presença de mercado estabelecida da IBM e seu extenso portfólio de patentes criam barreiras para os novos competidores. A IBM possui uma longa história de inovação e uma base sólida de clientes, o que lhe confere uma vantagem competitiva. Essas barreiras tornam difícil para novas empresas não só entrar no mercado, mas também competir efetivamente com a IBM. 
 
@@ -684,7 +684,7 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 
 #### 3. Teams 2
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A tabela **Teams 2** complementa os dados da tabela Teams 1, fornecendo mais detalhes sobre os times. Assim como na tabela anterior, os dados desta tabela são essenciais para uma análise profunda do desempenho das equipes, permitindo correlações mais robustas e inferências mais precisas sobre os resultados dos jogos.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A tabela **Teams 2** complementa os dados da tabela Teams 1, fornecendo mais detalhes sobre os times. Assim como na tabela anterior, os dados desta tabela são essenciais para uma análise profunda do desempenho das equipes, permitindo correlações e inferências mais precisas sobre os resultados dos jogos.
 
 #### 4. League
 
@@ -1707,13 +1707,13 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
 
 #### 4.4.4.4. Conclusão
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duas abordagens foram realizadas para prever o placar de partidas de futebol: predição de um único placar e predição dos três placares mais prováveis. O **Random Forest** se mostrou superior ao **XGBoost** em termos de simplicidade e tempo de treinamento, enquanto o **Random Forest Classifier** ofereceu uma abordagem robusta para prever múltiplos resultados prováveis. A utilização do SHAP também foi fundamental para entender as decisões dos modelos, garantindo que as predições fossem não apenas precisas, mas também explicáveis.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duas abordagens foram realizadas para prever o placar de partidas de futebol: predição de um único placar e predição dos três placares mais prováveis. O **Random Forest** se mostrou superior ao **XGBoost** em termos de simplicidade e tempo de treinamento, enquanto o **Random Forest Classifier** ofereceu uma abordagem superior para prever múltiplos resultados prováveis. A utilização do SHAP também foi fundamental para entender as decisões dos modelos, garantindo que as predições fossem não apenas precisas, mas também explicáveis.
 
 ### 4.5. Avaliação
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Após o desenvolvimento e comparação dos modelos preditivos discutidos na seção [4.4](#44-comparação-de-modelos), o grupo **StrikersAI** selecionou quatro soluções finais para o projeto **ESTIMATCH**, que consolida o MVP (*Minimum Viable Product* / Produto Minimamente Viável). Essas soluções foram escolhidas com base nas hipóteses levantadas durante o projeto, as quais podem ser visualizadas na seção [4.2.3](#423-hipóteses). 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O processo de seleção foi alinhado aos objetivos do projeto e às personas descritas na seção [4.1.6](#416-personas). As personas, que incluem fãs de futebol, analistas de desempenho e empresários, foram criadas com base em pesquisas de mercado e entrevistas com especialistas. Elas nos ajudaram a compreender profundamente as necessidades e expectativas dos usuários, permitindo que fosse desenvolvido soluções que realmente agregam valor. O entendimento de negócios da IBM foi um passo importante no desenvolvimento do projeto, que permitiu que a euipe focasse no que era essencial, tanto para a IBM quanto para o cliente.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O processo de seleção foi alinhado aos objetivos do projeto e às personas descritas na seção [4.1.6](#416-personas). As personas, que incluem fãs de futebol, analistas de desempenho e empresários, foram criadas com base em pesquisas de mercado e entrevistas com especialistas. Elas nos ajudaram a compreender profundamente as necessidades e expectativas dos usuários, permitindo que fosse desenvolvido soluções que realmente agregam valor. O entendimento de negócios da IBM foi um passo importante no desenvolvimento do projeto, que permitiu que a equipe priorizar partes mais importantes, tanto para a IBM quanto para o cliente.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A seguir, cada solução é detalhada de acordo com sua hipótese, juntamente com a justificativa da escolha do modelo correspondente:
 
@@ -1726,11 +1726,11 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para esta hipótese, os modelos **Random Forest Classificação** e **Regressão Logística** foram comparados. O modelo final escolhido foi o **Random Forest Classificação**, que apresentou melhor desempenho ao fazer as predições considerando as variáveis dos times e partidas. A justificativa para essa escolha está na capacidade do modelo de lidar com dados complexos, oferecer previsões mais precisas e lidar bem com overfitting. A **Regressão Logística** apresentou bons resultados, como uma `AUC` de 0,94. No entanto, devido à sua menor capacidade de lidar com interações complexas entre as variáveis, optou-se pelo **Random Forest**, que se mostrou mais eficiente na previsão das vitórias do time da casa, conforme discutido na Seção [4.4.1.3](#4413-comparação-entre-as-métricas-dos-modelos-da-hipótese-1).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essa escolha do modelo se alinha diretamente às necessidades de nossas personas, especialmente **Rafael Silva**, um fã de futebol que busca previsões mais confiáveis e detalhadas sobre o desempenho dos times, enriquecendo sua experiência durante os jogos e permitindo apostas mais informadas.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essa escolha do modelo se alinha diretamente às necessidades de nossas personas, especialmente **Rafael Silva**, um fã de futebol que busca previsões mais confiáveis sobre o desempenho dos times, melhorando sua experiência durante os jogos e permitindo apostas mais rentáveis.
 
 ##### Desempenho Geral do Modelo:
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O modelo **Random Forest** foi selecionado com base na sua capacidade de lidar bem com variáveis contínuas e categóricas, além de fornecer uma visão clara de quais variáveis têm mais impacto nas previsões.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O modelo **Random Forest** foi selecionado com base na sua capacidade de lidar bem com variáveis contínuas e categóricas, além de fornecer uma visão de quais variáveis têm mais impacto nas previsões.
 
 - **Acurácia**: O modelo atingiu uma acurácia de 84.42%, indicando que ele faz previsões corretas em cerca de 84% dos casos.
 - **Acurácia Balanceada**: A acurácia balanceada de 85.18% sugere que o modelo tem uma boa performance, mesmo em cenários onde as classes podem estar desbalanceadas.
@@ -1741,13 +1741,13 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
 
 ##### Importância das Variáveis:
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A análise das variáveis mais relevantes utilizadas pelo modelo mostra de forma clara quais fatores têm maior impacto nas previsões. Entre as variáveis mais influentes estão:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A análise das variáveis mais relevantes utilizadas pelo modelo mostra quais fatores têm maior impacto nas previsões. Entre as variáveis mais influentes estão:
 
 - **Posse de bola**: A posse de bola média do time ao longo da partida foi a variável mais importante, impactando diretamente a previsão de vitória.
 - **Chutes a gol**: A quantidade de chutes a gol por jogo também foi significativa, indicando que equipes com mais chutes têm maior probabilidade de vencer.
 - **Partidas em casa**: A variável que indica se a partida ocorreu em casa ou fora também desempenhou um papel relevante, com times jogando em casa tendo maior chance de vencer.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essa análise permite que a importância das variáveis seja facilmente compreendida por diferentes tipos de usuários, como fãs de futebol e analistas de desempenho, que podem entender o porquê de certas previsões. Além disso, as variáveis podem ser visualizadas em gráficos que ilustram a hierarquia de influência nas previsões.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essa análise permite que a importância das variáveis seja facilmente compreendida por diferentes tipos de usuários, como fãs e analistas, que podem entender o porquê de certas previsões. Além disso, as variáveis podem ser visualizadas em gráficos que ilustram a hierarquia de influência nas previsões.
 
 
 ##### 4.5.1.1 Plano de Contingência
@@ -1764,13 +1764,13 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
 
 ##### 4.5.1.2 Explicabilidade do Modelo
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uma das preocupações com o **Random Forest** é sua complexidade, já que ele é um modelo de **ensemble**, uma técnica que combina vários modelos. Para trazer mais clareza às previsões e ajudar a entender melhor os fatores que influenciam os resultados, aplicamos a técnica **LIME (Local Interpretable Model-agnostic Explanations)**. O LIME permite analisar e explicar como cada variável afeta as previsões em casos específicos, oferecendo uma visão mais clara e fácil de interpretar.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Uma das preocupações com o **Random Forest** é sua complexidade, já que ele é um modelo de **ensemble**, uma técnica que combina vários modelos. Para trazer mais clareza às previsões e ajudar a entender melhor os fatores que influenciam os resultados, aplicamos a técnica **LIME (Local Interpretable Model-agnostic Explanations)**. O LIME permite analisar e explicar como cada variável afeta as previsões em casos específicos, oferecendo uma visão mais fácil de interpretar.
 
 - **Importância das Variáveis**: A análise das explicações geradas pelo LIME revelou que variáveis como **contagem de gols** (tanto para o time da casa quanto para o visitante), **finalizações fora do alvo**, e **gols esperados (xG)** foram as que mais influenciaram as previsões do modelo. Essas variáveis tiveram impacto direto nas decisões tomadas pelo modelo, especialmente nas previsões de vitória do visitante.
 
 - **Impacto**: Para um exemplo específica, o LIME indicou que a **contagem de gols do visitante** e as **finalizações erradas do time da casa** foram os maiores determinantes para prever a vitória do time visitante. Dessa forma, os stakeholders da IBM podem verificar essas explicações para entender melhor como as estatísticas individuais de uma partida afetam o resultado previsto pelo modelo.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A visualização gerada pelo LIME oferece uma perspectiva clara de como cada característica contribui para a previsão, que permite que a equipe técnica da IBM tome decisões com base em uma compreensão mais profunda de desempenho.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A visualização gerada pelo LIME oferece uma perspectiva de como cada característica contribui para a previsão, que permite que a equipe técnica da IBM tome decisões com base em uma compreensão mais profunda de desempenho.
 
 <div align="center">
 <sub>Figura 31 - Visualização LIME para Previsões - Tabela Matches</sub>
@@ -1800,11 +1800,11 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
 
 - **Selecionar os times**: Uma funcionalidade de busca permite que os usuários escolham os times que desejam comparar, garantindo uma experiência de uso fluida.
   
-- **Visualizar as probabilidades**: Após a seleção dos times, o modelo preditivo será acionado para calcular as probabilidades de vitória, apresentando os resultados de forma clara.
+- **Visualizar as probabilidades**: Após a seleção dos times, o modelo preditivo será acionado para calcular as probabilidades de vitória, apresentando os resultados de forma objetiva.
   
 - **Explorar os dados**: Além das probabilidades, o dashboard inclue gráficos e visualizações que destacam os fatores mais relevantes que influenciam as previsões, como a importância das variáveis analisadas pelo modelo **Random Forest**.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com esse sistema é possível que os usuários, sejam eles torcedores ou profissionais do setor esportivo, tomem decisões informadas com base nas previsões e nas análises detalhadas fornecidas pelo modelo. A visualização clara dos dados e resultados é fundamental para aumentar a confiança nas predições do modelo, promovendo uma melhor compreensão do cenário de partidas de futebol.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com esse sistema é possível que os usuários, sejam eles torcedores ou profissionais do setor esportivo, tomem decisões informadas com base nas previsões e nas análises detalhadas fornecidas pelo modelo. A visualização intuitívas dos dados e resultados é fundamental para aumentar a confiança nas predições do modelo, promovendo uma melhor compreensão do cenário de partidas de futebol.
 
 <div align="center">
 <sub>Figura 32 - Dashboard - Matches</sub>
@@ -1835,22 +1835,21 @@ Para acessar a hipótese, clique no link [Notebook Hipótese Matches](../noteboo
 
 *Desempenho Geral do Modelo:*
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Random Forest tem a capacidade de trabalhar bem com variáveis contínuas e categóricas, além de fornecer uma visão clara de quais variáveis têm mais impacto nas previsões.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Random Forest tem a capacidade de trabalhar bem com variáveis contínuas e categóricas, além de fornecer uma visão de quais variáveis têm mais impacto nas previsões.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O modelo se adaptou a cenários com  dimensionalidade e com dados desbalanceados, um ponto crítico ao lidar com informações de jogadores que possuem variações de desempenho consideráveis.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para garantir o sucesso das previsões, o modelo foi avaliado usando métricas como acurácia, precisão, recall e F1-score. Esses indicadores garantem que o modelo é eficaz tanto em prever corretamente jogadores que marcaram gols quanto em evitar falsos positivos.
 
 - *Acurácia:* O modelo atingiu uma acurácia de 84.42%, indicando que ele está fazendo previsões corretas em cerca de 84% dos casos.
-Acurácia Balanceada: A acurácia balanceada de 85.18% sugere que o modelo tem uma boa performance, mesmo em cenários onde as classes podem estar desbalanceadas.
 
-- *Precisão e Recall:*
-Para a classe "0" (jogadores que não marcaram gol), a precisão foi de 0.92, e o recall foi de 0.80. Isso significa que o modelo é muito bom em prever corretamente quando um jogador não vai marcar um gol, mas há alguns falsos negativos (jogadores que marcaram sendo preditos como "não marcaram").
-Para a classe "1" (jogadores que marcaram), a precisão foi de 0.77, e o recall foi de 0.90, sugerindo que, quando o modelo prevê que um jogador marcará um gol, ele está correto na maioria das vezes, embora possa perder alguns casos positivos.
+- *Acurácia Balanceada*: A acurácia balanceada de 85.18% sugere que o modelo tem uma boa performance, mesmo em cenários onde as classes podem estar desbalanceadas.
+
+- *Precisão e Recall:* Para a classe "0" (jogadores que não marcaram gol), a precisão foi de 0.92, e o recall foi de 0.80. Isso significa que o modelo é muito bom em prever corretamente quando um jogador não vai marcar um gol, mas há alguns falsos negativos (jogadores que marcaram sendo preditos como "não marcaram"). Para a classe "1" (jogadores que marcaram), a precisão foi de 0.77, e o recall foi de 0.90, sugerindo que, quando o modelo prevê que um jogador marcará um gol, ele está correto na maioria das vezes, embora possa perder alguns casos positivos.
 
 - *F1-Score:* O F1-Score de 0.86 para a classe "0" e 0.83 para a classe "1" indicam um bom equilíbrio entre precisão e recall, sugerindo que o modelo tem um desempenho geral consistente ao lidar com ambas as classes.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A análise da matriz de confusão mostrou que o modelo foi capaz de distinguir bem entre jogadores que marcaram e não marcaram gols, permitindo ajustes finos e melhorias pontuais. No caso da matriz gerada, observou-se que o modelo tem uma tendência ligeiramente maior a errar em jogadores que não marcaram gols, mas a precisão global é robusta.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A análise da matriz de confusão mostrou que o modelo foi capaz de distinguir bem entre jogadores que marcaram e não marcaram gols, permitindo ajustes e melhorias. No caso da matriz gerada, observou-se que o modelo tem uma tendência ligeiramente maior a errar em jogadores que não marcaram gols, mas tendo uma boa precisão.
 
 ##### 4.5.2.1 Plano de Contingência
 
@@ -1864,7 +1863,7 @@ Para a classe "1" (jogadores que marcaram), a precisão foi de 0.77, e o recall 
 
 ##### 4.5.2.2 Explicabilidade dos Modelos
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Importância das Variáveis:* A análise das variáveis mais relevantes utilizadas pelo modelo mostra de forma clara quais fatores têm maior impacto nas previsões. Entre as variáveis mais influentes estão:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Importância das Variáveis:* A análise das variáveis mais relevantes utilizadas pelo modelo mostra quais fatores têm maior impacto nas previsões. Entre as variáveis mais influentes estão:
 
 - *min_per_goal_overall:* Minutos jogados por gol ao longo da temporada se destaca como a variável mais importante. Isso faz sentido, pois quanto menor o número de minutos necessários para marcar um gol, maior é a efetividade do jogador, o que naturalmente aumenta sua probabilidade de marcar em um jogo futuro.
 
@@ -1872,23 +1871,22 @@ Para a classe "1" (jogadores que marcaram), a precisão foi de 0.77, e o recall 
 
 - *goals_per_90_overall:* A quantidade de gols por 90 minutos de jogo contribui diretamente para as previsões, reforçando a ideia de que a frequência com que um jogador marca tem impacto preditivo.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Outras variáveis, como goals_home (gols em partidas em casa), goals_per_90_home (gols por 90 minutos em casa), e goals_involved_per_90_overall (participação em gols por 90 minutos), também desempenham papéis importantes na decisão do modelo.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Outras variáveis, `como goals_home` (gols em partidas em casa), `goals_per_90_home` (gols por 90 minutos em casa), e `goals_involved_per_90_overall` (participação em gols por 90 minutos), também desempenham papéis importantes na decisão do modelo.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essa análise permite que a importância das variáveis seja facilmente compreendida por diferentes tipos de usuários, como analistas de desempenho e até mesmo fãs do futebol, que podem entender o porquê de certas previsões. As variáveis podem ser visualizadas em gráficos como o que foi gerado para mostrar a hierarquia de influência dos fatores nas previsões.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para realizar essa análise, foi utilizado o método de explicabilidade SHAP (SHapley Additive exPlanations), que permite visualizar a contribuição de cada variável para as previsões. Essa abordagem facilita a interpretação, pois mostram a hierarquia de influência das variáveis.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para realizar essa análise, utilizei o método de explicabilidade SHAP (SHapley Additive exPlanations), que permite visualizar de forma mais clara a contribuição de cada variável para as previsões. Essa abordagem facilita a interpretação, pois mostram a hierarquia de influência das variáveis.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Transparência nos Resultados:* O modelo fornece previsões probabilísticas, o que ajuda na explicação dos resultados para os usuários. Em vez de apenas um “sim” ou “não”, ele retorna a probabilidade de um jogador marcar, o que é mais utilizável por diferentes tipos de públicos. Com o uso do método SHAP, essas previsões são ainda mais transparentes, permitindo que analistas e até mesmo fãs de futebol compreendam melhor o impacto de cada fator no resultado final.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Transparência nos Resultados:* O modelo fornece previsões probabilísticas, o que ajuda na explicação dos resultados para os usuários. Em vez de apenas um “sim” ou “não”, ele retorna a probabilidade de um jogador marcar, o que é mais utilizável por diferentes tipos de públicos. Com o uso do método SHAP, essas previsões são ainda mais transparentes, permitindo uma compreensão melhor do impacto de cada fator no resultado final.
 
 ##### 4.5.2.3 Verificação de Hipóteses
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As hipóteses iniciais formuladas em relação ao comportamento dos jogadores foram testadas e, em sua maioria, aceitas. Hipóteses como:
 
-- "Jogadores com mais minutos jogados têm maior chance de marcar gols" foram validadas pelo modelo. A variável min_per_goal_overall (minutos por gol) mostrou-se a mais relevante no processo de predição, reforçando essa hipótese. A análise do gráfico de importância das variáveis demonstrou que os jogadores que precisam de menos minutos para marcar um gol tendem a ter um desempenho superior.
+- "Jogadores com mais minutos jogados têm maior chance de marcar gols" foram validadas pelo modelo. A variável `min_per_goal_overall` (minutos por gol) mostrou-se a mais relevante no processo de predição, reforçando essa hipótese. A análise do gráfico de importância das variáveis demonstrou que os jogadores que precisam de menos minutos para marcar um gol tendem a ter um desempenho superior.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A equipe gerou um heatmap com as principais variáveis relacionadas ao desempenho ofensivo, incluindo goals_home, goals_away, minutes_played_home, minutes_played_away, games_started, e rank_in_league_top_attackers. Esse heatmap foi essencial para identificar padrões de correlação entre as variáveis, mostrando que:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A equipe gerou um heatmap com as principais variáveis relacionadas ao desempenho ofensivo, incluindo goals_home, goals_away, minutes_played_home, minutes_played_away, games_started, e rank_in_league_top_attackers. Esse heatmap foi usado para identificar padrões de correlação entre as variáveis, mostrando que:
 
 - Há uma correlação moderada entre minutos jogados e gols marcados, tanto em casa quanto fora.
+
 - Jogadores com mais tempo em campo, especialmente aqueles que começam como titulares (games_started), tendem a marcar mais gols, embora o impacto não seja exclusivamente linear.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com base nessa análise, a equipe focou nas variáveis mais influentes, eliminando aquelas com menor impacto, como league e nationality, para otimizar o desempenho do modelo.
@@ -1897,7 +1895,7 @@ Para a classe "1" (jogadores que marcaram), a precisão foi de 0.77, e o recall 
 
 *Explicabilidade do Modelo*
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Random Forest é reconhecido pela sua robustez e capacidade de interpretar variáveis de forma clara. A explicabilidade do modelo é garantida pelo cálculo da importância das variáveis, que mostra quais atributos mais influenciam a predição de gols. Entre as variáveis mais relevantes estão:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Random Forest é reconhecido pela sua complexidade e a alta capacidade de interpretar variáveis. A explicabilidade do modelo é garantida pelo cálculo da importância das variáveis, que mostra quais atributos mais influenciam a predição de gols. Entre as variáveis mais relevantes estão:
 
 - *min_per_goal_overall:* Mostra o número de minutos que o jogador leva para marcar um gol, sendo a variável mais impactante.
 - *rank_in_club_top_scorer:* Reflete a posição do jogador entre os artilheiros do clube, outro fator que impacta diretamente as previsões.
@@ -1911,11 +1909,11 @@ Para a classe "1" (jogadores que marcaram), a precisão foi de 0.77, e o recall 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Abaixo estão exemplos das visualizações que podem ser geradas pela equipe para ilustrar o desempenho do modelo e a precisão das previsões:
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Matriz de Confusão: A matriz de confusão mostra o desempenho do modelo ao prever se um jogador vai marcar ou não, com a distribuição correta dos erros e acertos.
+- *Matriz de Confusão:* A matriz de confusão mostra o desempenho do modelo ao prever se um jogador vai marcar ou não, com a distribuição correta dos erros e acertos.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Gráficos de Importância das Variáveis: Gráficos que mostram as principais variáveis que o modelo considera ao prever se um jogador tem probabilidade de marcar um gol.
+- *Gráficos de Importância das Variáveis:* Gráficos que mostram as principais variáveis que o modelo considera ao prever se um jogador tem probabilidade de marcar um gol.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Gráficos de Desempenho (Acurácia, Precisão, Recall): Exibem as métricas de desempenho e como o modelo se comporta em diferentes cenários.
+- *Gráficos de Desempenho (Acurácia, Precisão, Recall):* Exibem as métricas de desempenho e como o modelo se comporta em diferentes cenários.
 
 #### 4.5.3 Hipótese 3: Probabilidade de vencer partidas até o final do campeonato - Random Forest
 
@@ -1930,7 +1928,7 @@ Para a classe "1" (jogadores que marcaram), a precisão foi de 0.77, e o recall 
    - O R² Score de 0.881 sugere que o modelo consegue explicar 88,1% da variabilidade dos dados. Isso é particularmente importante no contexto de predição de vitórias, onde as variáveis analisadas podem ter comportamentos não-lineares que o Random Forest captura com mais eficácia.
 
 2. **Capacidade de Capturar Relações Complexas**:
-   - O Random Forest é uma técnica de ensemble que utiliza múltiplas árvores de decisão. Cada árvore contribui com previsões individuais que, ao serem combinadas, resultam em uma previsão robusta e menos suscetível a erros por overfitting. Esse modelo é capaz de identificar interações complexas entre as variáveis, capturando padrões e tendências que poderiam ser negligenciados por modelos lineares simples.
+   - O Random Forest é uma técnica de ensemble que utiliza múltiplas árvores de decisão. Cada árvore contribui com previsões individuais que, ao serem combinadas, resultam em uma previsão aprimorada e menos suscetível a erros por overfitting. Esse modelo é capaz de identificar interações complexas entre as variáveis, capturando padrões e tendências que poderiam ser negligenciados por modelos lineares simples.
    - No caso do campeonato, onde variáveis como `league_position`, `goal_difference`, e `points_per_game` têm relações interdependentes, o Random Forest consegue alavancar essas interações para melhorar a precisão das previsões.
 
 3. **Alinhamento com as Necessidades das Personas**:
@@ -1940,13 +1938,13 @@ Para a classe "1" (jogadores que marcaram), a precisão foi de 0.77, e o recall 
 
 ##### 4.5.3.1 Plano de Contingência
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para lidar com potenciais limitações ou falhas do modelo, é fundamental ter um plano de contingência que possibilite a adaptação do sistema às variações dos dados e às condições do campeonato. Abaixo, apresento as estratégias de contingência que podem ser adotadas:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para lidar com potenciais limitações ou falhas do modelo, é fundamental ter um plano de contingência que possibilite a adaptação do sistema às variações dos dados e às condições do campeonato. Abaixo, é apresentado as estratégias de contingência que podem ser adotadas:
 
 - **Implementação de Monitoramento Contínuo**: É possível configurar um sistema de monitoramento contínuo das métricas de desempenho, como precisão, recall e erro médio absoluto. Se houver uma diminuição significativa na performance, podemos investigar a necessidade de atualizar o conjunto de dados ou incluir novas variáveis que capturem melhor as mudanças nas condições dos times e do campeonato.
 
 - **Ajuste e Reajuste de Hiperparâmetros**: Podemos realizar uma reavaliação periódica dos hiperparâmetros do modelo, como o número de estimadores, profundidade das árvores e critérios de divisão. Se for detectado um padrão de erros nas previsões, o ajuste desses parâmetros poderá ser uma solução para melhorar a adaptabilidade do modelo a novos cenários.
 
-- **Utilização de Modelos Alternativos**: Em casos em que o Random Forest Regressor não apresentar desempenho satisfatório, a adoção de um modelo alternativo, como a Regressão Linear, pode ser uma alternativa. Esta abordagem oferece simplicidade e facilidade de interpretação, além de exigir menos ajustes para novas implementações, sendo útil para fornecer previsões de maneira rápida e eficaz em cenários de emergência.
+- **Utilização de Modelos Alternativos**: Em casos em que o Random Forest Regressor não apresentar desempenho satisfatório, a adoção de um modelo alternativo, como a Regressão Linear, pode ser uma alternativa. Esta abordagem oferece simplicidade e facilidade de interpretação, além de exigir menos ajustes para novas implementações, sendo útil para fornecer previsões precisas em cenários de emergência.
 
 - **Incorporação de Feedback do Usuário**: Podemos também estabelecer um canal de comunicação para coletar feedback contínuo dos usuários sobre a acurácia das previsões e os fatores críticos para eles. Isso permitiria não só ajustar o modelo com mais precisão às expectativas e necessidades dos usuários, como também orientar futuras atualizações e melhorias na estrutura do modelo.
 
@@ -1954,7 +1952,7 @@ Para a classe "1" (jogadores que marcaram), a precisão foi de 0.77, e o recall 
 
 ##### 4.5.3.2 Explicabilidade dos Modelos
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A explicabilidade é um aspecto essencial, dado o uso do modelo por perfis de usuários que buscam entender os motivos por trás das previsões. Utilizamos **SHAP** para fornecer uma análise detalhada de como cada variável impacta as previsões, tanto globalmente quanto em nível individual.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A explicabilidade é um aspecto necessário, dado o uso do modelo por perfis de usuários que buscam entender os motivos por trás das previsões. Utilizamos **SHAP** para fornecer uma análise detalhada de como cada variável impacta as previsões, tanto globalmente quanto em nível individual.
 
 - **Análise Global com SHAP**: O SHAP permitiu identificar que `league_position`, `goal_difference`, e `points_per_game` são as variáveis que mais influenciam o número de vitórias. Isso ajuda a entender como o modelo faz suas predições. Por exemplo, o `goal_difference` indica uma tendência clara: times com um saldo de gols positivo têm maior probabilidade de vitórias futuras.
   
@@ -1988,7 +1986,7 @@ Para a classe "1" (jogadores que marcaram), a precisão foi de 0.77, e o recall 
 
 ##### 4.5.3.6 Visualização de Dados e Implementação Prática
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para maximizar o valor das previsões e tornar os dados acessíveis, foi desenvolvido um **dashboard interativo** usando **Streamlit**, com funcionalidades essenciais:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para maximizar o valor das previsões e tornar os dados acessíveis, foi desenvolvido um **dashboard interativo** usando **Streamlit**, com funcionalidades práticas:
 
 <div align="center">
 <sub>Figura 33 - Dashboard - Teams</sub>
@@ -2014,15 +2012,15 @@ Para a classe "1" (jogadores que marcaram), a precisão foi de 0.77, e o recall 
 
 1. **Comparação entre Random Forest e XGBoost**:
    - O **Random Forest Regressor** apresentou um desempenho sólido com um **MAE** (Erro Médio Absoluto) de 0.37 e um **R² Score** de 0.88, enquanto o **XGBoost** também ofereceu uma boa performance, mas com maior tempo de treinamento em datasets menores.
-   - A escolha pelo Random Forest foi justificada pela sua simplicidade, robustez e boa capacidade de generalização, tornando-o ideal para capturar as complexidades das partidas de futebol, como interações entre posse de bola, escanteios e cartões.
+   - A escolha pelo Random Forest foi justificada pela sua simplicidade e boa capacidade de generalização, tornando-o ideal para capturar as complexidades das partidas de futebol, como interações entre posse de bola, escanteios e cartões.
 
 2. **Capacidade de Capturar Relações Complexas**:
-   - O **Random Forest** é um método de ensemble que cria múltiplas árvores de decisão, combinando suas previsões para formar uma solução robusta e resistente a overfitting. No contexto de futebol, ele consegue capturar interações entre variáveis como **Pre-Match PPG (Home)** e **goal_difference**, que são fundamentais para prever o resultado das partidas.
-   - Para variáveis como a diferença de posse de bola entre os times, o modelo mostrou-se eficaz ao identificar como essa métrica afeta a probabilidade de vitória, oferecendo previsões precisas de gols.
+   - O **Random Forest** é um método de ensemble que cria múltiplas árvores de decisão, combinando suas previsões para formar uma solução resistente a overfitting. No contexto de futebol, ele consegue capturar interações entre variáveis como **Pre-Match PPG (Home)** e **goal_difference**, que são fundamentais para prever o resultado das partidas.
+   - Para variáveis como a diferença de posse de bola entre os times, o modelo mostrou-se eficiente ao identificar como essa métrica afeta a probabilidade de vitória, oferecendo previsões precisas de gols.
 
 3. **Alinhamento com as Necessidades das Personas**:
    - O modelo foi desenhado para atender usuários como **Rafael Silva**, um fã de futebol que busca previsões confiáveis sobre placares. O Random Forest entrega uma precisão elevada e previsões confiáveis para uso em análise de apostas e previsões de resultados.
-   - Para **Lucas Oliveira**, um analista de desempenho, a explicabilidade oferecida pelo SHAP é essencial para entender quais variáveis impactam mais as previsões e onde focar na análise de desempenho dos times.
+   - Para **Lucas Oliveira**, um analista de desempenho, a explicabilidade oferecida pelo SHAP é importante para entender quais variáveis impactam mais as previsões e onde focar na análise de desempenho dos times.
    - Já para **Carla Martins**, uma gestora de um clube de futebol, o modelo ajuda a prever o desempenho futuro da equipe, fornecendo dados estratégicos sobre os fatores que mais influenciam os resultados.
 
 ##### 4.5.4.2 Plano de Contingência
@@ -2030,21 +2028,21 @@ Para a classe "1" (jogadores que marcaram), a precisão foi de 0.77, e o recall 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para lidar com limitações ou falhas no modelo, o plano de contingência inclui:
 
 - **Monitoramento Contínuo**: O desempenho do modelo será monitorado por meio de métricas como MAE e R² Score. Se houver queda significativa na performance, ajustes nos dados ou inclusão de novas variáveis serão considerados.
-- **Ajuste de Hiperparâmetros**: O modelo será periodicamente ajustado com técnicas como GridSearch para garantir a performance contínua, evitando problemas de overfitting ou underfitting.
+- **Ajuste de Hiperparâmetros**: O modelo será periodicamente ajustado com técnicas como Grid Search para garantir a performance contínua, evitando problemas de overfitting ou underfitting.
 - **Incorporação de Feedback do Usuário**: Um canal de feedback permitirá ajustar o modelo conforme as expectativas e necessidades dos usuários, garantindo previsões cada vez mais precisas e personalizadas.
 
 ##### 4.5.4.3 Explicabilidade do Modelo
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A explicabilidade do modelo é essencial para garantir que os usuários entendam as razões por trás das previsões:
 
-- **Análise Global com SHAP**: O SHAP revelou que variáveis como **Pre-Match PPG (Home)**, **goal_difference** e **posse de bola** são as mais influentes nas predições. Isso oferece uma visão clara de como o modelo toma suas decisões.
+- **Análise Global com SHAP**: O SHAP revelou que variáveis como **Pre-Match PPG (Home)**, **goal_difference** e **posse de bola** são as mais influentes nas predições. Isso oferece uma visão de como o modelo toma suas decisões.
 - **Análise Local de Previsões Específicas**: A análise local com SHAP permite examinar previsões individuais e entender como cada variável contribui para o resultado de uma partida específica, ajudando analistas e gestores a fazer ajustes estratégicos baseados em dados.
 
 ##### 4.5.4.4 Verificação das Hipóteses
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A principal hipótese de que o **Random Forest Regressor** seria eficaz na previsão do placar de partidas foi confirmada pelos seguintes resultados:
 
-- **Desempenho Superior nas Métricas**: O Random Forest apresentou melhor performance em termos de MAE e R² Score, mostrando-se mais eficaz que outros modelos testados, como a regressão linear.
+- **Desempenho Superior nas Métricas**: O Random Forest apresentou melhor performance em termos de MAE e R² Score, mostrando-se melhor que outros modelos testados, como a regressão linear.
 - **Capacidade de Generalização**: O modelo apresentou alta capacidade de generalização, com R² Score elevado, garantindo que ele pode ser utilizado para prever placares em novos cenários.
 
 ##### 4.5.4.5 Uso do Grid Search na Otimização do Modelo
@@ -2058,7 +2056,7 @@ Para a classe "1" (jogadores que marcaram), a precisão foi de 0.77, e o recall 
   - `min_samples_leaf`: 1
   - `bootstrap`: False
 
-- **Validação Cruzada**: A validação cruzada com 5 folds foi usada para garantir que o modelo fosse capaz de generalizar bem em diferentes subconjuntos dos dados. Isso reduziu o risco de overfitting e melhorou a robustez do modelo.
+- **Validação Cruzada**: A validação cruzada com 5 folds foi usada para garantir que o modelo fosse capaz de generalizar bem em diferentes subconjuntos dos dados. Isso reduziu o risco de overfitting.
 
 ##### 4.5.4.6 Visualização de Dados e Implementação Prática
 
