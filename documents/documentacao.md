@@ -2012,7 +2012,7 @@ Para acessar a hipótese, clique no link [Notebook Hipótese Matches](../noteboo
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para maximizar o valor das previsões e tornar os dados acessíveis, foi desenvolvido um **dashboard interativo** usando **Streamlit**, com funcionalidades práticas:
 
 <div align="center">
-<sub>Figura 33 - Dashboard - Teams</sub>
+<sub>Figura 35 - Dashboard - Teams</sub>
 <br>
 <img src="../assets/secao_4.5/dashboard_teams.jpg" alt="Dashboard - Teams">
 <br>
@@ -2084,6 +2084,14 @@ Para acessar a hipótese, clique no link [Notebook Hipótese Matches](../noteboo
 ##### 4.5.4.6 Visualização de Dados e Implementação Prática
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Um **dashboard interativo** foi desenvolvido com **Streamlit** para facilitar o uso do modelo:
+
+<div align="center">
+<sub>Figura 36 - Dashboard - Placar</sub>
+<br>
+<img src="../assets/secao_4.5/dashboard_placar.png" alt="Dashboard - Placar">
+<br>
+<sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
+</div>
 
 - **Previsão Interativa de Resultados**: Os usuários podem selecionar dois times e ver as previsões de placar e vitória de forma interativa, com base nos dados históricos.
 - **Visualização de Importância das Variáveis**: Gráficos de importância mostram como variáveis como posse de bola e escanteios influenciam os resultados das partidas, facilitando a análise para gestores e analistas.
