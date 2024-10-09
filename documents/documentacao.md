@@ -1816,10 +1816,16 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A implementação desse dashboard não apenas agrega valor ao projeto, mas também facilita o acesso às análises preditivas, permitindo que qualquer pessoa interessada possa utilizar as informações de forma prática e eficiente.
 
-
 #### 4.5.2 Hipótese 2: Probabilidade de um Jogador Marcar um Gol - Players
 
-A escolha do Random Forest foi fundamentada nas características específicas do problema e nos objetivos definidos na Seção 4.1 do planejamento:
+**Nota:** 
+Para acessar o modelos preditivo deste notebook, clique nos links:
+- [Notebook Modelo Matches RF](../notebooks/modelo/players_predicao.ipynb)
+- [Notebook Modelo Matches XGBoost](../notebooks/modelo/playersXG_predicao.ipynb)
+
+Para acessar a hipótese, clique no link [Notebook Hipótese Matches](../notebooks/hipoteses/players_hipoteses.ipynb)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A escolha do Random Forest foi fundamentada nas características específicas do problema e nos objetivos definidos na Seção 4.1 do planejamento:
 
 *Diversidade de Público (Personas):*
 
@@ -1830,16 +1836,21 @@ A escolha do Random Forest foi fundamentada nas características específicas do
 *Desempenho Geral do Modelo:*
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Random Forest tem a capacidade de trabalhar bem com variáveis contínuas e categóricas, além de fornecer uma visão clara de quais variáveis têm mais impacto nas previsões.
-O modelo se adaptou a cenários com  dimensionalidade e com dados desbalanceados, um ponto crítico ao lidar com informações de jogadores que possuem variações de desempenho consideráveis.
-Para garantir o sucesso das previsões, o modelo foi avaliado usando métricas como acurácia, precisão, recall e F1-score. Esses indicadores garantem que o modelo é eficaz tanto em prever corretamente jogadores que marcaram gols quanto em evitar falsos positivos.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O modelo se adaptou a cenários com  dimensionalidade e com dados desbalanceados, um ponto crítico ao lidar com informações de jogadores que possuem variações de desempenho consideráveis.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para garantir o sucesso das previsões, o modelo foi avaliado usando métricas como acurácia, precisão, recall e F1-score. Esses indicadores garantem que o modelo é eficaz tanto em prever corretamente jogadores que marcaram gols quanto em evitar falsos positivos.
 
 - *Acurácia:* O modelo atingiu uma acurácia de 84.42%, indicando que ele está fazendo previsões corretas em cerca de 84% dos casos.
 Acurácia Balanceada: A acurácia balanceada de 85.18% sugere que o modelo tem uma boa performance, mesmo em cenários onde as classes podem estar desbalanceadas.
+
 - *Precisão e Recall:*
 Para a classe "0" (jogadores que não marcaram gol), a precisão foi de 0.92, e o recall foi de 0.80. Isso significa que o modelo é muito bom em prever corretamente quando um jogador não vai marcar um gol, mas há alguns falsos negativos (jogadores que marcaram sendo preditos como "não marcaram").
 Para a classe "1" (jogadores que marcaram), a precisão foi de 0.77, e o recall foi de 0.90, sugerindo que, quando o modelo prevê que um jogador marcará um gol, ele está correto na maioria das vezes, embora possa perder alguns casos positivos.
+
 - *F1-Score:* O F1-Score de 0.86 para a classe "0" e 0.83 para a classe "1" indicam um bom equilíbrio entre precisão e recall, sugerindo que o modelo tem um desempenho geral consistente ao lidar com ambas as classes.
-A análise da matriz de confusão mostrou que o modelo foi capaz de distinguir bem entre jogadores que marcaram e não marcaram gols, permitindo ajustes finos e melhorias pontuais. No caso da matriz gerada, observou-se que o modelo tem uma tendência ligeiramente maior a errar em jogadores que não marcaram gols, mas a precisão global é robusta.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A análise da matriz de confusão mostrou que o modelo foi capaz de distinguir bem entre jogadores que marcaram e não marcaram gols, permitindo ajustes finos e melhorias pontuais. No caso da matriz gerada, observou-se que o modelo tem uma tendência ligeiramente maior a errar em jogadores que não marcaram gols, mas a precisão global é robusta.
 
 ##### 4.5.2.1 Plano de Contingência
 
@@ -1865,7 +1876,6 @@ A análise da matriz de confusão mostrou que o modelo foi capaz de distinguir b
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essa análise permite que a importância das variáveis seja facilmente compreendida por diferentes tipos de usuários, como analistas de desempenho e até mesmo fãs do futebol, que podem entender o porquê de certas previsões. As variáveis podem ser visualizadas em gráficos como o que foi gerado para mostrar a hierarquia de influência dos fatores nas previsões.
 
-
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para realizar essa análise, utilizei o método de explicabilidade SHAP (SHapley Additive exPlanations), que permite visualizar de forma mais clara a contribuição de cada variável para as previsões. Essa abordagem facilita a interpretação, pois mostram a hierarquia de influência das variáveis.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;*Transparência nos Resultados:* O modelo fornece previsões probabilísticas, o que ajuda na explicação dos resultados para os usuários. Em vez de apenas um “sim” ou “não”, ele retorna a probabilidade de um jogador marcar, o que é mais utilizável por diferentes tipos de públicos. Com o uso do método SHAP, essas previsões são ainda mais transparentes, permitindo que analistas e até mesmo fãs de futebol compreendam melhor o impacto de cada fator no resultado final.
@@ -1880,18 +1890,20 @@ A análise da matriz de confusão mostrou que o modelo foi capaz de distinguir b
 
 - Há uma correlação moderada entre minutos jogados e gols marcados, tanto em casa quanto fora.
 - Jogadores com mais tempo em campo, especialmente aqueles que começam como titulares (games_started), tendem a marcar mais gols, embora o impacto não seja exclusivamente linear.
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com base nessa análise, a equipe focou nas variáveis mais influentes, eliminando aquelas com menor impacto, como league e nationality, para otimizar o desempenho do modelo.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O heatmap revelou uma correlação moderada de aproximadamente 0,40 entre o tempo de jogo e os gols marcados, sugerindo que, embora exista uma relação entre os dois fatores, o tempo em campo não é o único determinante para o número de gols marcados. A análise de outras variáveis, como o ranking dos atacantes na liga e a precisão dos chutes, complementa essa visão, ajudando a identificar outros aspectos que influenciam o desempenho de um jogador.
 
 *Explicabilidade do Modelo*
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O Random Forest é reconhecido pela sua robustez e capacidade de interpretar variáveis de forma clara. A explicabilidade do modelo é garantida pelo cálculo da importância das variáveis, que mostra quais atributos mais influenciam a predição de gols. Entre as variáveis mais relevantes estão:
 
 - *min_per_goal_overall:* Mostra o número de minutos que o jogador leva para marcar um gol, sendo a variável mais impactante.
 - *rank_in_club_top_scorer:* Reflete a posição do jogador entre os artilheiros do clube, outro fator que impacta diretamente as previsões.
 - *goals_per_90_overall:* Apresenta a frequência de gols a cada 90 minutos, reforçando o papel do desempenho ofensivo nas previsões.
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas variáveis podem ser visualizadas em um gráfico que mostra a hierarquia de importância, facilitando a comunicação dos resultados do modelo para stakeholders. A explicabilidade torna o modelo mais transparente, permitindo que analistas de desempenho e outros públicos compreendam facilmente as previsões geradas.
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas variáveis podem ser visualizadas em um gráfico que mostra a hierarquia de importância, facilitando a comunicação dos resultados do modelo para stakeholders. A explicabilidade torna o modelo mais transparente, permitindo que analistas de desempenho e outros públicos compreendam facilmente as previsões geradas.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Embora a hipótese de que mais minutos em campo resultam em mais gols tenha sido parcialmente confirmada, ajustes adicionais no modelo podem ser feitos para melhorar a acurácia. Por exemplo, futuras iterações podem incorporar mais dados contextuais sobre as condições da partida, como o adversário ou o estado físico do jogador, para refinar ainda mais as previsões.
 
@@ -1899,11 +1911,11 @@ A análise da matriz de confusão mostrou que o modelo foi capaz de distinguir b
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Abaixo estão exemplos das visualizações que podem ser geradas pela equipe para ilustrar o desempenho do modelo e a precisão das previsões:
 
-Matriz de Confusão: A matriz de confusão mostra o desempenho do modelo ao prever se um jogador vai marcar ou não, com a distribuição correta dos erros e acertos.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Matriz de Confusão: A matriz de confusão mostra o desempenho do modelo ao prever se um jogador vai marcar ou não, com a distribuição correta dos erros e acertos.
 
-Gráficos de Importância das Variáveis: Gráficos que mostram as principais variáveis que o modelo considera ao prever se um jogador tem probabilidade de marcar um gol.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Gráficos de Importância das Variáveis: Gráficos que mostram as principais variáveis que o modelo considera ao prever se um jogador tem probabilidade de marcar um gol.
 
-Gráficos de Desempenho (Acurácia, Precisão, Recall): Exibem as métricas de desempenho e como o modelo se comporta em diferentes cenários.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Gráficos de Desempenho (Acurácia, Precisão, Recall): Exibem as métricas de desempenho e como o modelo se comporta em diferentes cenários.
 
 #### 4.5.3 Hipótese 3: Probabilidade de vencer partidas até o final do campeonato - Random Forest
 
@@ -1911,7 +1923,7 @@ Gráficos de Desempenho (Acurácia, Precisão, Recall): Exibem as métricas de d
 - Para acessar o modelos preditivo deste notebook, clique no link [Notebook Modelo Matches](../notebooks/modelo/teams_predicao.ipynb)
 - Para acessar a hipótese, clique no link [Notebook Hipótese Matches](../notebooks/hipoteses/teams_hipoteses.ipynb)
 
-A solução final escolhida para prever o número de vitórias até o final do campeonato foi o modelo **Random Forest Regressor**. A escolha deste modelo se baseia em fatores técnicos, bem como nas necessidades de negócios e nos perfis das personas identificadas. Abaixo, detalho os principais pontos que justificam a escolha do modelo:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A solução final escolhida para prever o número de vitórias até o final do campeonato foi o modelo **Random Forest Regressor**. A escolha deste modelo se baseia em fatores técnicos, bem como nas necessidades de negócios e nos perfis das personas identificadas. Abaixo, detalho os principais pontos que justificam a escolha do modelo:
 
 1. **Desempenho Superior nas Métricas de Avaliação**:
    - O **Random Forest Regressor** apresentou um **MAE** (Erro Médio Absoluto) de 0.365, um **R² Score** de 0.881 e um **RMSE** (Raiz do Erro Quadrático Médio) de 0.454, todos valores melhores do que os obtidos pela Regressão Linear. Estes resultados indicam que o modelo é mais preciso na previsão do número de vitórias, capturando melhor as variações nos dados.
@@ -1928,7 +1940,7 @@ A solução final escolhida para prever o número de vitórias até o final do c
 
 ##### 4.5.3.1 Plano de Contingência
 
-Para lidar com potenciais limitações ou falhas do modelo, é fundamental ter um plano de contingência que possibilite a adaptação do sistema às variações dos dados e às condições do campeonato. Abaixo, apresento as estratégias de contingência que podem ser adotadas:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para lidar com potenciais limitações ou falhas do modelo, é fundamental ter um plano de contingência que possibilite a adaptação do sistema às variações dos dados e às condições do campeonato. Abaixo, apresento as estratégias de contingência que podem ser adotadas:
 
 - **Implementação de Monitoramento Contínuo**: É possível configurar um sistema de monitoramento contínuo das métricas de desempenho, como precisão, recall e erro médio absoluto. Se houver uma diminuição significativa na performance, podemos investigar a necessidade de atualizar o conjunto de dados ou incluir novas variáveis que capturem melhor as mudanças nas condições dos times e do campeonato.
 
@@ -1938,11 +1950,11 @@ Para lidar com potenciais limitações ou falhas do modelo, é fundamental ter u
 
 - **Incorporação de Feedback do Usuário**: Podemos também estabelecer um canal de comunicação para coletar feedback contínuo dos usuários sobre a acurácia das previsões e os fatores críticos para eles. Isso permitiria não só ajustar o modelo com mais precisão às expectativas e necessidades dos usuários, como também orientar futuras atualizações e melhorias na estrutura do modelo.
 
-Este plano de contingência busca fornecer flexibilidade e rapidez na resposta a problemas de previsibilidade, assegurando que o modelo continue relevante e confiável para atender às demandas do projeto.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Este plano de contingência busca fornecer flexibilidade e rapidez na resposta a problemas de previsibilidade, assegurando que o modelo continue relevante e confiável para atender às demandas do projeto.
 
 ##### 4.5.3.2 Explicabilidade dos Modelos
 
-A explicabilidade é um aspecto essencial, dado o uso do modelo por perfis de usuários que buscam entender os motivos por trás das previsões. Utilizamos **SHAP** para fornecer uma análise detalhada de como cada variável impacta as previsões, tanto globalmente quanto em nível individual.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A explicabilidade é um aspecto essencial, dado o uso do modelo por perfis de usuários que buscam entender os motivos por trás das previsões. Utilizamos **SHAP** para fornecer uma análise detalhada de como cada variável impacta as previsões, tanto globalmente quanto em nível individual.
 
 - **Análise Global com SHAP**: O SHAP permitiu identificar que `league_position`, `goal_difference`, e `points_per_game` são as variáveis que mais influenciam o número de vitórias. Isso ajuda a entender como o modelo faz suas predições. Por exemplo, o `goal_difference` indica uma tendência clara: times com um saldo de gols positivo têm maior probabilidade de vitórias futuras.
   
@@ -1950,7 +1962,7 @@ A explicabilidade é um aspecto essencial, dado o uso do modelo por perfis de us
 
 ##### 4.5.3.3 Verificação de Hipóteses
 
-Nossa principal hipótese, de que o **Random Forest Regressor** seria mais eficaz na previsão do número de vitórias, foi **confirmada** com base nas seguintes observações:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nossa principal hipótese, de que o **Random Forest Regressor** seria mais eficaz na previsão do número de vitórias, foi **confirmada** com base nas seguintes observações:
 
 - **Melhor Desempenho em Métricas**: Com um MAE menor e um R² Score maior que a Regressão Linear, o Random Forest demonstrou ser mais confiável, confirmando que o modelo é adequado para capturar a complexidade dos dados de desempenho dos times.
   
@@ -1958,7 +1970,7 @@ Nossa principal hipótese, de que o **Random Forest Regressor** seria mais efica
 
 ##### 4.5.3.5 Uso do Grid Search na Otimização do Modelo
 
-Para assegurar que o modelo Random Forest Regressor estivesse otimizado, utilizamos **Grid Search** com validação cruzada para encontrar a melhor combinação de hiperparâmetros. O Grid Search permitiu a exploração sistemática de diferentes configurações, visando maximizar o desempenho do modelo.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para assegurar que o modelo Random Forest Regressor estivesse otimizado, utilizamos **Grid Search** com validação cruzada para encontrar a melhor combinação de hiperparâmetros. O Grid Search permitiu a exploração sistemática de diferentes configurações, visando maximizar o desempenho do modelo.
 
 - **Parâmetros Otimizados**:
   - `n_estimators`: Testamos valores de 50 a 200 para determinar o número ideal de árvores.
@@ -1972,11 +1984,11 @@ Para assegurar que o modelo Random Forest Regressor estivesse otimizado, utiliza
 - **Resultados do Grid Search**:
   - O melhor desempenho foi obtido com `n_estimators = 200`, `max_depth = 5`, `min_samples_split = 2`, `min_samples_leaf = 1`, e `bootstrap = False`. Esses parâmetros resultaram em um modelo com maior precisão, robustez e uma melhor capacidade de explicação das variações nos dados.
 
-O uso do Grid Search garantiu que o modelo estivesse ajustado para capturar as complexidades dos dados, oferecendo previsões mais precisas e alinhadas com as necessidades de usuários e analistas.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O uso do Grid Search garantiu que o modelo estivesse ajustado para capturar as complexidades dos dados, oferecendo previsões mais precisas e alinhadas com as necessidades de usuários e analistas.
 
 ##### 4.5.3.6 Visualização de Dados e Implementação Prática
 
-Para maximizar o valor das previsões e tornar os dados acessíveis, foi desenvolvido um **dashboard interativo** usando **Streamlit**, com funcionalidades essenciais:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para maximizar o valor das previsões e tornar os dados acessíveis, foi desenvolvido um **dashboard interativo** usando **Streamlit**, com funcionalidades essenciais:
 
 <div align="center">
 <sub>Figura 33 - Dashboard - Teams</sub>
@@ -1988,7 +2000,7 @@ Para maximizar o valor das previsões e tornar os dados acessíveis, foi desenvo
 
 - **Seleção de Times e Previsão de Vitórias**: O dashboard permite aos usuários selecionar um time e visualizar a previsão de vitórias de forma interativa. Após a escolha, o modelo calcula e exibe a quantidade de vitórias, baseadas nos dados históricos e nas variáveis-chave identificadas pelo Random Forest.
 
-O dashboard torna o produto final acessível e fácil de usar, atendendo às necessidades dos diferentes perfis de usuário. Essa implementação final adiciona valor ao projeto, promovendo uma experiência de usuário rica e intuitiva.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O dashboard torna o produto final acessível e fácil de usar, atendendo às necessidades dos diferentes perfis de usuário. Essa implementação final adiciona valor ao projeto, promovendo uma experiência de usuário rica e intuitiva.
 
 #### 4.5.4 Hipótese 4: Predição do Placar de Partidas de Futebol - Random Forest e XGBoost
 
@@ -2111,20 +2123,32 @@ O dashboard torna o produto final acessível e fácil de usar, atendendo às nec
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A avaliação dos modelos preditivos demonstra que o **Random Forest** se destacou muito, confirmando sua adequação para a previsão de resultados de futebol.
 
 ### 5.2 Recomendações Formais ao Parceiro de Negócios
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para que o modelo preditivo de previsões de partidas de futebol, onde irá mostrar possibilidade de um jogador marcar gol, qual time poderá ganhar e qual time poderá a campeonato final, seja integrado de forma certa, recomendamos algumas estratégias de implementação:
 
-**1. Integração nos sistemas:**<br> 
-O modelo preditivo pode ser utilizado em sistemas de visualização e monitoramento usados durante as partidas de futebol, como aplicativos de segunda tela, plataformas de apostas esportivas, ou até mesmo nas transmissões ao vivo. Dessa forma, torcedores e analistas de desempenho poderão acessar as previsões diretamente. <br></br>
-**2. Uso em camarotes corporativos:**<br> 
-Como sugerido no projeto, uma aplicação seria nos camarotes do parceiro, como o Allianz Parque. Esses espaços são ambientes ideais para demonstrar as capacidades do modelo em tempo real, utilizando painéis ou displays interativos que mostrem as predições de forma envolvente para executivos e decisores empresariais. Por exemplo, durante uma partida do Palmeiras, o modelo preditivo pode exibir, em tempo real, a probabilidade de vitória do time, o jogador com maior chance de marcar o próximo gol e a probabilidade do resultado final. Essas previsões oferecem insights instantâneos e envolventes para os presentes no camarote, aprimorando a experiência de quem está assistindo ao jogo no camarote.<br></br>
-**3. Estratégias para empresas:** <br>
-Nosso modelo preditivo pode ser implementado em diversas áreas além do futebol, como em empresas, para  prever eventos críticos em sua área de atuação. Isso facilitaria o uso dos dados em tomadas de decisão estratégicas dependendo da utilização do modelo. Por exemplo, o modelo pode ser treinado para prever eventos críticos em diversos setores, como falhas em maquinários na indústria, variações abruptas na demanda no varejo, ou até mesmo problemas logísticos no setor de transportes. <br></br>
-**4. Revisão e limpeza de dados:**<br>
- Para garantir a precisão e consistência das previsões, é importante implementar processos contínuos de revisão e limpeza de dados antes de alimentar o modelo. Atualmente, os dados utilizados são do período de janeiro a setembro de 2024. No entanto, para manter a relevância e a acurácia das previsões, recomendamos a atualização regular do conjunto de dados, incorporando novas informações à medida que são geradas. Além disso, a limpeza  desses dados é fundamental para identificar e remover outliers, corrigir inconsistências e garantir que apenas dados de alta qualidade sejam utilizados pelo modelo. Esse processo contínuo não apenas melhora a confiabilidade das previsões, mas também ajuda a manter o modelo adaptado a mudanças no cenário esportivo. <br></br>
-**5. Governança de dados e expansão do conjunto de dados:**<br>
- Recomendamos a adoção de uma governança de dados estruturada para melhorar a coleta e gestão de dados relevantes das partidas de futebol. Isso inclui integrar continuamente novos dados e ampliar o conjunto de informações disponíveis, como desempenho dos jogadores e condições do jogo. Essa expansão ajudará a evitar o overfitting e garantirá que o modelo preditivo mantenha um desempenho consistente e preciso ao longo do tempo.<br></br>
+**1. Integração nos sistemas:**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O modelo preditivo pode ser utilizado em sistemas de visualização e monitoramento usados durante as partidas de futebol, como aplicativos de segunda tela, plataformas de apostas esportivas, ou até mesmo nas transmissões ao vivo. Dessa forma, torcedores e analistas de desempenho poderão acessar as previsões diretamente. 
+
+**2. Uso em camarotes corporativos:**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Como sugerido no projeto, uma aplicação seria nos camarotes do parceiro, como o Allianz Parque. Esses espaços são ambientes ideais para demonstrar as capacidades do modelo em tempo real, utilizando painéis ou displays interativos que mostrem as predições de forma envolvente para executivos e decisores empresariais. Por exemplo, durante uma partida do Palmeiras, o modelo preditivo pode exibir, em tempo real, a probabilidade de vitória do time, o jogador com maior chance de marcar o próximo gol e a probabilidade do resultado final. Essas previsões oferecem insights instantâneos e envolventes para os presentes no camarote, aprimorando a experiência de quem está assistindo ao jogo no camarote.
+
+**3. Estratégias para empresas:**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nosso modelo preditivo pode ser implementado em diversas áreas além do futebol, como em empresas, para  prever eventos críticos em sua área de atuação. Isso facilitaria o uso dos dados em tomadas de decisão estratégicas dependendo da utilização do modelo. Por exemplo, o modelo pode ser treinado para prever eventos críticos em diversos setores, como falhas em maquinários na indústria, variações abruptas na demanda no varejo, ou até mesmo problemas logísticos no setor de transportes.
+
+**4. Revisão e limpeza de dados:**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para garantir a precisão e consistência das previsões, é importante implementar processos contínuos de revisão e limpeza de dados antes de alimentar o modelo. Atualmente, os dados utilizados são do período de janeiro a setembro de 2024. No entanto, para manter a relevância e a acurácia das previsões, recomendamos a atualização regular do conjunto de dados, incorporando novas informações à medida que são geradas. Além disso, a limpeza  desses dados é fundamental para identificar e remover outliers, corrigir inconsistências e garantir que apenas dados de alta qualidade sejam utilizados pelo modelo. Esse processo contínuo não apenas melhora a confiabilidade das previsões, mas também ajuda a manter o modelo adaptado a mudanças no cenário esportivo.
+
+**5. Governança de dados e expansão do conjunto de dados:**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Recomendamos a adoção de uma governança de dados estruturada para melhorar a coleta e gestão de dados relevantes das partidas de futebol. Isso inclui integrar continuamente novos dados e ampliar o conjunto de informações disponíveis, como desempenho dos jogadores e condições do jogo. Essa expansão ajudará a evitar o overfitting e garantirá que o modelo preditivo mantenha um desempenho consistente e preciso ao longo do tempo.
+
 ### 5.3 Materiais Adicionais
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta seção, serão apresentados materiais complementares que visam facilitar a compreensão e a utilização do modelo preditivo desenvolvido. A seguir terá um gravação demonstrativa do modelo, onde será possível acompanhar a execução do código, bem como o funcionamento detalhado de cada etapa do processo preditivo. Além disso, um dashboard interativo será disponibilizado, permitindo que os usuários explorem as previsões em tempo real e visualizem os resultados de forma intuitiva.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta seção, serão apresentados materiais complementares que visam facilitar a compreensão e a utilização do modelo preditivo desenvolvido. A seguir terá um gravação demonstrativa do modelo, onde será possível acompanhar a execução do código, bem como o funcionamento detalhado de cada etapa do processo preditivo. Além disso, um dashboard interativo será disponibilizado, permitindo que os usuários explorem as previsões em tempo real e visualizem os resultados de forma intuitiva.
 
 
 
