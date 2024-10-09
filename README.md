@@ -162,6 +162,30 @@ Para executar os notebooks deste projeto, há duas opções: localmente, usando 
 
 6. **Importante**: Ao usar o Google Colab, salve uma cópia do notebook no seu Google Drive pessoal clicando em **File > Save a copy in Drive**. Isso permite que você salve suas alterações e continue seu trabalho posteriormente.
 
+### Execução do Streamlit
+
+A fim de executar o projeto e utilizar a aplicação desenvolvida pela equipe, não é necessário executar nenhum *notebook* presente na pasta "notebooks" do repositório, pois foi criada uma interface *web* para tornar o processo mais simples e intuitivo. Por isso, é preciso apenas atender aos seguintes requisitos:
+
+- **Instalação do Python**: caso o usuário não possua o Python instalado, é possível realizar essa etapa através deste *link*: [Python Download](https://www.python.org/downloads/).
+
+- **Clonagem do repositório**: para facilitar a utilização, é recomendável realizar a clonagem deste repositório.
+
+- **Posse dos dados utilizados para treinamento do modelo**: é necessário que o usuário tenha os dados utilizados para treinamento do modelo, que devem ser adicionados na pasta `src/data`. **Apenas a equipe da IBM deve colocar os arquivos tratados nesta pasta**.
+
+- **Instalação das dependências**: É preciso instalar as dependências do projeto (bibliotecas e *frameworks* utilizados). Para isso, abra um terminal e execute os seguintes comandos:
+    ```bash
+    pip install -r requirements.txt
+    ```
+
+- **Execução da aplicação Streamlit**: após certificar-se da completude dos requisitos anteriores, você pode prosseguir para a execução da aplicação Streamlit. Para isso, abra um terminal e execute o seguinte comando:
+
+    ```bash
+   streamlit run app.py
+   ```
+
+Após essas etapas, caso o navegador não abra a página em execução de forma automática, basta acessar o seguinte endereço: `http://localhost:8501`. A página da *web* contém instruções para o uso do modelo de forma *online*.
+
+
 ### Observações Importantes
 
 - Certifique-se de que todos os arquivos de dados necessários estejam disponíveis no ambiente de execução escolhido.
