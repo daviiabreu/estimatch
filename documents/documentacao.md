@@ -1707,7 +1707,7 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
 
 #### 4.4.4.4. Conclusão
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duas abordagens foram realizadas para prever o placar de partidas de futebol: predição de um único placar e predição dos três placares mais prováveis. O **Random Forest** se mostrou superior ao **XGBoost** em termos de simplicidade e tempo de treinamento, enquanto o **Random Forest Classifier** ofereceu uma abordagem superior para prever múltiplos resultados prováveis. A utilização do SHAP também foi fundamental para entender as decisões dos modelos, garantindo que as predições fossem não apenas precisas, mas também explicáveis.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duas abordagens foram realizadas para prever o placar de partidas de futebol: predição de um único placar e predição dos três placares mais prováveis. O **Random Forest** se mostrou superior ao **XGBoost** em termos de simplicidade e tempo de treinamento, enquanto o **Random Forest Classifier** ofereceu uma abordagem superior para prever múltiplos resultados prováveis. A utilização do SHAP também foi útil para entender as decisões dos modelos, garantindo que as predições fossem não apenas precisas, mas também explicáveis.
 
 ### 4.5. Avaliação
 
@@ -1804,7 +1804,7 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
   
 - **Explorar os dados**: Além das probabilidades, o dashboard inclue gráficos e visualizações que destacam os fatores mais relevantes que influenciam as previsões, como a importância das variáveis analisadas pelo modelo **Random Forest**.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com esse sistema é possível que os usuários, sejam eles torcedores ou profissionais do setor esportivo, tomem decisões informadas com base nas previsões e nas análises detalhadas fornecidas pelo modelo. A visualização intuitívas dos dados e resultados é fundamental para aumentar a confiança nas predições do modelo, promovendo uma melhor compreensão do cenário de partidas de futebol.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com esse sistema é possível que os usuários, sejam eles torcedores ou profissionais do setor esportivo, tomem decisões informadas com base nas previsões e nas análises detalhadas fornecidas pelo modelo. A visualização intuitívas dos dados e resultados é útil para aumentar a confiança nas predições do modelo, promovendo uma melhor compreensão do cenário de partidas de futebol.
 
 <div align="center">
 <sub>Figura 32 - Dashboard - Matches</sub>
@@ -1961,7 +1961,7 @@ Para acessar a hipótese, clique no link [Notebook Hipótese Matches](../noteboo
 
 ##### 4.5.3.1 Plano de Contingência
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para lidar com potenciais limitações ou falhas do modelo, é fundamental ter um plano de contingência que possibilite a adaptação do sistema às variações dos dados e às condições do campeonato. Abaixo, é apresentado as estratégias de contingência que podem ser adotadas:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para lidar com potenciais limitações ou falhas do modelo, é necessário ter um plano de contingência que possibilite a adaptação do sistema às variações dos dados e às condições do campeonato. Abaixo, é apresentado as estratégias de contingência que podem ser adotadas:
 
 - **Implementação de Monitoramento Contínuo**: É possível configurar um sistema de monitoramento contínuo das métricas de desempenho, como precisão, recall e erro médio absoluto. Se houver uma diminuição significativa na performance, podemos investigar a necessidade de atualizar o conjunto de dados ou incluir novas variáveis que capturem melhor as mudanças nas condições dos times e do campeonato.
 
@@ -2105,7 +2105,7 @@ Para acessar a hipótese, clique no link [Notebook Hipótese Matches](../noteboo
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O desenvolvimento dos modelos preditivos para o projeto **ESTIMATCH** demonstrou sucesso na criação de soluções robustas e eficazes para prever diferentes aspectos do futebol. Cada uma das hipóteses abordadas – probabilidade de vitória, previsão de gols de jogadores, número de vitórias até o fim da temporada e projeção de placares – foi analisada em detalhes, resultando em modelos que atendem às necessidades específicas das personas identificadas no projeto.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A escolha do **Random Forest** como principal algoritmo para a maioria das hipóteses destacou sua flexibilidade e eficácia em lidar com a complexidade dos dados esportivos. Sua capacidade de capturar relações não lineares e variáveis interdependentes foi crucial para a precisão das previsões em diferentes cenários do futebol.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Optamos por utilizar o **Random Forest** como algoritmo principal devido à sua flexibilidade e eficiência ao lidar com dados complexos. Ele se destacou na capacidade de identificar relações não lineares e dependências entre as variáveis, o que foi essencial para gerar previsões mais precisas nos cenários analisados no futebol.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Um ponto de destaque foi o uso de técnicas explicativas como o SHAP (SHapley Additive exPlanations), que trouxe clareza para os resultados, ajudando a entender quais fatores influenciam os resultados das partidas e o desempenho dos jogadores. Isso não só melhorou a interpretação dos resultados pelos usuários, como também forneceu insights valiosos para análises mais profundas.
 
@@ -2184,7 +2184,7 @@ Para acessar a hipótese, clique no link [Notebook Hipótese Matches](../noteboo
 
 **4. Revisão e limpeza de dados:**
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para garantir a precisão e consistência das previsões, é importante implementar processos contínuos de revisão e limpeza de dados antes de alimentar o modelo. Atualmente, os dados utilizados são do período de janeiro a setembro de 2024. No entanto, para manter a relevância e a acurácia das previsões, recomendamos a atualização regular do conjunto de dados, incorporando novas informações à medida que são geradas. Além disso, a limpeza  desses dados é fundamental para identificar e remover outliers, corrigir inconsistências e garantir que apenas dados de alta qualidade sejam utilizados pelo modelo. Esse processo contínuo não apenas melhora a confiabilidade das previsões, mas também ajuda a manter o modelo adaptado a mudanças no cenário esportivo.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para garantir a precisão e consistência das previsões, é importante implementar processos contínuos de revisão e limpeza de dados antes de alimentar o modelo. Atualmente, os dados utilizados são do período de janeiro a setembro de 2024. No entanto, para manter a relevância e a acurácia das previsões, recomendamos a atualização regular do conjunto de dados, incorporando novas informações à medida que são geradas. Além disso, a limpeza  desses dados é prioridade para identificar e remover outliers, corrigir inconsistências e garantir que apenas dados de alta qualidade sejam utilizados pelo modelo. Esse processo contínuo não apenas melhora a confiabilidade das previsões, mas também ajuda a manter o modelo adaptado a mudanças no cenário esportivo.
 
 **5. Governança de dados e expansão do conjunto de dados:**
 
@@ -2209,7 +2209,7 @@ Para acessar a hipótese, clique no link [Notebook Hipótese Matches](../noteboo
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para garantir que o uso do modelo preditivo seja responsável e ético, sugerimos as seguintes estratégias:
 - **Transparência e educação:** Todos os usuários que a IBM disponibilizar para utilizar o modelo, como torcedores, apostadores e empresários, devem ser informados sobre suas limitações. As predições são baseadas em dados passados e, apesar de poderem ser bastante precisas, sempre há incertezas envolvidas. É essencial deixar isso claro para evitar mal-entendidos ou frustrações, já que o modelo trabalha com probabilidades, e não com certezas absolutas.
 - **Uso responsável dos dados:** Garantir que os dados dos jogadores e equipes sejam tratados com cuidado, evitando a utilização de informações que possam prejudicar a privacidade ou integridade dos atletas. Recomenda-se que apenas dados necessários para a melhoria do desempenho esportivo sejam coletados e utilizados.
-- **Conformidade com regulamentos:** Certificar-se de que o uso do modelo preditivo esteja em conformidade com regulamentos esportivos e de proteção de dados (como a LGPD no Brasil), garantindo que não haja uso inadequado das informações pessoais dos jogadores. Além disso, é crucial que o modelo não crie desvantagens competitivas para equipes, como a utilização de dados internos de um time para beneficiar adversários, mantendo a integridade do esporte e a justiça entre as equipes.
+- **Conformidade com regulamentos:** Certificar-se de que o uso do modelo preditivo esteja em conformidade com regulamentos esportivos e de proteção de dados (como a LGPD no Brasil), garantindo que não haja uso inadequado das informações pessoais dos jogadores. Além disso, é importante que o modelo não crie desvantagens competitivas para equipes, como a utilização de dados internos de um time para beneficiar adversários, mantendo a integridade do esporte e a justiça entre as equipes.
 - **Responsabilidade social:** Para evitar impactos negativos nos torcedores, as previsões devem ser apresentadas de forma equilibrada, reforçando que fazem parte de uma análise probabilística e não de certezas. Em contextos de apostas, reforçar o jogo responsável e ético também é importante. Por exemplo, ao exibir a probabilidade de vitória de um time ou a chance de um jogador marcar, é importante destacar que esses resultados são estimativas e podem não refletir o desfecho real da partida. Em plataformas de apostas, é essencial reforçar a importância do **jogo responsável**, lembrando aos usuários que as predições não devem ser encaradas como certezas e que apostas devem ser feitas com cautela, sempre respeitando práticas éticas.<br></br>
 
 
