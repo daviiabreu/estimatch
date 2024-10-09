@@ -934,7 +934,7 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 
 ### 4.3. Preparação dos Dados e Modelagem
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ao longo desta seção, trataremos do processo de preparação dos dados e da construção do modelo preditivo em si. Para realizar tal tarefa, em ordem, primeiro temos a etapa de preparação dos dados, que já foi realizada na seção 4.2, "Compreensão dos dados", e que foi muito importante, pois influencia diretamente o desempenho do modelo.. Apenas relembrando, nela foram tratados diferentes tipos de dados, como valores nulos, outliers, foi foram feitas a normalização e a codificação de variáveis, entre outros.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ao longo desta seção, trataremos do processo de preparação dos dados e da construção do modelo preditivo em si. Para realizar tal tarefa, em ordem, primeiro temos a etapa de preparação dos dados, que já foi realizada na seção 4.2, "Compreensão dos dados", e que foi muito importante, pois influencia diretamente o desempenho do modelo. Apenas relembrando, nela foram tratados diferentes tipos de dados, como valores nulos, outliers, foi foram feitas a normalização e a codificação de variáveis, entre outros.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nessa seção, inicialmente, focaremos na **organização dos dados** em conjuntos de treinamento, validação e testes, garantindo que a distribuição dos dados reflita o problema.
 
