@@ -6,7 +6,7 @@ from sklearn.model_selection import train_test_split
 
 # Função para prever vitórias
 def prever_vitorias(team_name, model, dados, significant_columns):
-    team_data = dados[dados['common_name_x'] == team_name]
+    team_data = dados[dados['common_name'] == team_name]
     if not team_data.empty:
         total_rounds = 38
         matches_played = team_data['matches_played'].values[0]
@@ -25,7 +25,7 @@ def show_dashboard():
     st.markdown("<h1 style='text-align: center;'>Previsão de Vitórias no Campeonato de Futebol</h1>", unsafe_allow_html=True)
     
     # Carregar os dados
-    dados = pd.read_csv('../../notebooks/data/tratado/teams_complete.csv')
+    dados = pd.read_csv('../../src/data/tratado/teams_complete.csv')
 
     # Definir as colunas significativas para a predição
     significant_columns = ['matches_played', 'matches_played_home', 'matches_played_away', 
@@ -45,7 +45,7 @@ def show_dashboard():
     model.fit(X_train, y_train)
 
     # Selecionar o nome do time
-    team_name = st.selectbox("Selecione o nome do time:", dados['common_name_x'].unique())
+    team_name = st.selectbox("Selecione o nome do time:", dados['common_name'].unique())
 
     # Centralizar botão de previsão
     center_button = """

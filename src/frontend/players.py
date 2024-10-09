@@ -9,8 +9,8 @@ from sklearn.impute import SimpleImputer
 def show_dashboard():
     global df, original_columns, imputer, scaler, model
     # Carregar os dados
-    df = pd.read_csv('../../notebooks/data/tratado/players_tratado.csv')
-    player_table = pd.read_csv('../../notebooks/modelo/player_table.csv')
+    df = pd.read_csv('../../src/data/tratado/players_tratado.csv')
+    player_table = pd.read_csv('../../src/data/player_table.csv')
 
     # Ajuste para criação da tabela de id e full_name de acordo com o estilo do código do usuário
 
