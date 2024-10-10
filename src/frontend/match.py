@@ -11,7 +11,7 @@ import plotly.graph_objects as go
 def show_dashboard():
     global imputer, scaler, rf
     # Carregar dados
-    df = pd.read_csv('../../notebooks/data/tratado/matches_tratado.csv')
+    df = pd.read_csv('../../src/data/tratado/matches_tratado.csv')
 
     # Criando a coluna de resultado
     df['result'] = np.where(df['home_team_goal_count'] > df['away_team_goal_count'], 2, 

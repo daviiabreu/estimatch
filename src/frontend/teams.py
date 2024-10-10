@@ -6,7 +6,7 @@ from sklearn.model_selection import train_test_split
 
 # Função para prever vitórias
 def prever_vitorias(team_name, model, dados, significant_columns):
-    team_data = dados[dados['common_name_x'] == team_name]
+    team_data = dados[dados['common_name'] == team_name]
     if not team_data.empty:
         total_rounds = 38
         matches_played = team_data['matches_played'].values[0]
@@ -22,10 +22,57 @@ def prever_vitorias(team_name, model, dados, significant_columns):
 def show_dashboard():
     
     # Estilizando o cabeçalho
-    st.markdown("<h1 style='text-align: center;'>Previsão de Vitórias no Campeonato de Futebol</h1>", unsafe_allow_html=True)
-    
+    st.markdown("""
+        <style>
+            body {
+                background-color: #f0f2f6;
+            }
+            .title {
+                color: #1F618D;
+                text-align: center;
+                padding: 20px;
+                font-size: 36px;
+                font-weight: bold;
+            }
+            .dropdown {
+                width: 50%;
+                margin: auto;
+                padding: 10px;
+            }
+            .stButton button {
+                background-color: #FF6347;
+                color: white;
+                border-radius: 8px;
+                width: 200px;
+                height: 40px;
+                font-size: 18px;
+                display: block;
+                margin: 20px auto;
+            }
+            .result-container {
+                text-align: center;
+                margin-top: 20px;
+                font-family: 'Arial', sans-serif;
+            }
+            .result-container h3 {
+                color: #2E86C1;
+                margin-bottom: 10px;
+                font-size: 24px;
+                font-weight: bold;
+            }
+            .result-container h2 {
+                color: #27AE60;
+                font-size: 32px;
+                font-weight: bold;
+            }
+        </style>
+        <div class='title'>
+            Previsão de Vitórias no Campeonato de Futebol
+        </div>
+    """, unsafe_allow_html=True)
+
     # Carregar os dados
-    dados = pd.read_csv('../../notebooks/data/tratado/teams_complete.csv')
+    dados = pd.read_csv('../../src/data/tratado/teams_complete.csv')
 
     # Definir as colunas significativas para a predição
     significant_columns = ['matches_played', 'matches_played_home', 'matches_played_away', 
@@ -45,23 +92,17 @@ def show_dashboard():
     model.fit(X_train, y_train)
 
     # Selecionar o nome do time
-    team_name = st.selectbox("Selecione o nome do time:", dados['common_name_x'].unique())
+    team_name = st.selectbox("Selecione o nome do time:", dados['common_name'].unique(), key='dropdown')
 
-    # Centralizar botão de previsão
-    center_button = """
-    <div style="display: flex; justify-content: center; align-items: center;">
-        <button type="button" class="stButton">Prever Vitórias</button>
-    </div>
-    """
-
+    # Botão centralizado e estilizado
     if st.button("⚽ Prever Vitórias"):
         resultado = prever_vitorias(team_name, model, dados, significant_columns)
         if resultado is not None:
-            # Centralizar os resultados
+            # Centralizar os resultados com estilo melhorado
             st.markdown(f"""
-                <div style="text-align: center;">
-                    <h3 >Previsão de vitórias para {team_name} até o final do campeonato:</h3>
-                    <h2 style='color: #4CAF50;'>{resultado:.2f} vitórias</h2>
+                <div class='result-container'>
+                    <h3>Previsão de vitórias para {team_name} até o final do campeonato:</h3>
+                    <h2>{resultado:.2f} vitórias</h2>
                 </div>
             """, unsafe_allow_html=True)
         else:
