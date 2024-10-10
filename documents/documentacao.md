@@ -239,23 +239,23 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ao longo dessa seção será abordado o planejamento de forma geral da solução, passando pelo problema, motivo pelo qual a este projeto será desenvolvido, até o critério de sucesso para metrificar que o problema foi solucionado com tal ferramenta. Essas informações dão um norte geral à você, leitor, que quer saber de forma resumida sobre o EstiMatch.
 
-##### 4.1.3.1 Qual é o problema a ser resolvido?
+##### Qual é o problema a ser resolvido?
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Atualmente, apesar de existirem diversas ferramentas no mercado que calculam probabilidades relacionadas ao futebol, nenhuma delas está ligada diretamente ao público do esporte de forma acessível e direta. Nesse caso, no futebol, faltam dados que sejam coletados, analisados e, especialmente, transmitidos aos espectadores de forma a agregar à sua experiência com o esporte, fornecendo referências como, por exemplo: “Qual time tem mais chances de marcar o primeiro gol?” ou então, “Em qual etapa do jogo é mais provável que o primeiro gol seja marcado?”, que podem agregar para diversos públicos, desde a transmissão de TV, espectadores, atletas, treinadores, até mesmo olheiros, que adorariam ter essas informações, já que, como dizia o CEO do LinkedIn, Jeff Weiner: “Data really powers everything that we do”. Além disso, será aproveitada a oportunidade de utilizar o camarote do parceiro no Allianz Park para mostrar esses dados durante partidas em que o espaço estiver sendo ocupado por possíveis decisores e equipes de empresas que estejam em processo de negociação com a IBM para estimular a negociação.
 
-##### 4.1.3.2. Qual é a solução proposta (visão de negócios)?
+##### Qual é a solução proposta (visão de negócios)?
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sendo assim, visando atingir especialmente os torcedores fanáticos pelo futebol e os visitantes do camarote da IBM no Allianz Park com essas informações, a proposta foi desenvolver uma solução que, a partir de modelos preditivos que utilizem técnicas de aprendizado supervisionado e inteligência artificial, consiga prever informações relevantes, como as mencionadas no parágrafo anterior, com base em dados estatísticos passados dos campeonatos analisados, com visualização facilitada e exibida de maneira criativa para gerar essa atração dos públicos visados com o projeto.
 
-##### 4.1.3.3. Como a solução proposta deverá ser utilizada?
+##### Como a solução proposta deverá ser utilizada?
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Esses dados poderão ser utilizados para diversos fins, desde medições de desempenho para uma substituição na partida até para torcedores definirem as apostas que vão fazer nos jogos, já que essa solução será disponibilizada ao público, e eles podem fazer o uso que quiserem. No entanto, como principais usos podemos citar: maior envolvimento dos torcedores em estádios de futebol, incentivo para que prováveis empresas que decidam fechar negócio com a IBM, entre outros.
 
-##### 4.1.3.4. Quais são os benefícios trazidos pela solução proposta?
+#####  Quais são os benefícios trazidos pela solução proposta?
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, a solução proposta trará inúmeros benefícios, tais como um aumento no engajamento e na experiência dos torcedores durante as partidas, a melhoria na qualidade das análises esportivas, e a otimização do desempenho dos jogadores com base em dados concretos, e o aumento da taxa de vendas da IBM. Esses benefícios não só melhoram a experiência geral do futebol, mas também aumentam o valor comercial do esporte ao atrair mais investimentos e patrocinadores interessados em tecnologias inovadoras no esporte, como foi o caso do surgimento do VAR, que foi utilizado no Brasil pela primeira vez no Campeonato Pernambucano, em 2018[[26]](#6-referências).
 
-##### 4.1.3.5. Qual será o critério de sucesso e qual medida será utilizada para avaliar?
+##### Qual será o critério de sucesso e qual medida será utilizada para avaliar?
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Por fim, com relação ao critério de sucesso do projeto, como ainda não temos uma abordagem definida de como ele será desenvolvido, também não podemos afirmar com certeza qual métrica específica será utilizada. Isso ocorre porque não existe uma métrica padrão, dado que diferentes dados podem ser analisados para distintos propósitos em uma partida de futebol. Sendo assim, de forma mais generalista, o que será considerado é a metodologia por trás das variáveis usadas, levando em conta o modelo de negócio que definimos para o projeto, e como o modelo se traduz nesse modelo adotado.
 
@@ -698,7 +698,7 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A seguir, é feita a exploração das tabelas **Matches** e **Players**, detalhando as variáveis presentes nessas tabelas e como elas foram tratadas no processo de análise.
 
-##### 4.2.1.1. Exploração da Tabela Players
+#####  Exploração da Tabela Players
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As variáveis em um conjunto de dados podem ser divididas em dois tipos principais: numéricas e categóricas.
 
@@ -746,7 +746,7 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 </div>
 
 
-##### 4.2.1.2. Exploração da Tabela Matches
+##### Exploração da Tabela Matches
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta tabela, a primeira etapa consistiu na exploração e visualização dos dados utilizando técnicas descritivas. Inicialmente, foi utilizado o comando `shape` para determinar a quantidade de linhas e colunas, revelando que o dataset contém 380 linhas e 57 colunas. Em seguida, através do método `.info()`, foi possível obter informações detalhadas sobre os tipos de variáveis presentes, permitindo a distinção entre variáveis numéricas e categóricas. Observou-se que o dataset possui 8 colunas categóricas e 49 numéricas, informações para orientar o pré-processamento, onde as colunas categóricas serão codificadas em valores numéricos.
 
@@ -781,7 +781,7 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O gráfico de barras acima ilustra a distribuição dos resultados das partidas. Cada barra representa a frequência de um tipo de resultado: vitória do time da casa, vitória do time visitante ou empate. Este gráfico ajuda a entender a prevalência de cada tipo de resultado dentro do dataset, fornecendo uma visão clara de como as partidas terminaram em termos absolutos. A visualização é útil para identificar possíveis tendências ou desequilíbrios no desempenho das equipes ao longo das partidas.
 
 
-#### 4.2.1.3 Conclusão da Exploração de Dados das Tabelas Matches e Players
+#### Conclusão da Exploração de Dados das Tabelas Matches e Players
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A exploração dos dados das tabelas **Matches** e **Players** permitiu uma compreensão aprofundada das características e padrões presentes no conjunto de dados, essencial para orientar as etapas subsequentes do projeto. 
 
@@ -980,7 +980,7 @@ LinkedIn do 'Head of Legal and Privacy Officer': https://www.linkedin.com/in/fab
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Utilizamos o algoritmo **Random Forest** para identificar as principais features do nosso modelo e avaliar se elas estão alinhadas com o objetivo. O Random Forest, além de selecionar as features, também nos ajuda a medir a importância de cada uma, o que nos permite entender quais variáveis têm maior impacto na previsão do modelo.
 
-##### 4.3.2.1 Tabela Players
+#####  Tabela Players
 
 Na tabela `players`, queremos prever a probabilidade de um jogador marcar um gol. Abaixo estão as principais features selecionadas pelo modelo, em ordem de importância:
 
@@ -1004,7 +1004,7 @@ Na tabela `players`, queremos prever a probabilidade de um jogador marcar um gol
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Essas features foram selecionadas com base na sua capacidade de explicar e prever a probabilidade de um jogador marcar um gol, focando nas variáveis mais importantes.
 
-##### 4.3.2.2 Tabela Matches
+#####  Tabela Matches
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Na tabela `matches`, nosso objetivo é prever o resultado de uma partida (vitória, empate ou derrota). As principais features selecionadas são:
 
@@ -1106,7 +1106,7 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Vale destacar que a Random Forest é extremamente flexível em lidar com diferentes tipos de variáveis. Nosso conjunto de dados inclui informações distintas, como características de jogadores (nome, time, posição), resultados de partidas (data, times, placar), e estatísticas do jogo (posse de bola, chutes a gol, faltas, escanteios). A Random Forest consegue facilmente lidar com essa combinação de variáveis categóricas e numéricas, independentemente do tipo de dado envolvido.
 
-#### 4.3.4.1 Modelo Preditivo Players
+####  Modelo Preditivo Players
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Utilizando a tabela players, o modelo Random Forest é treinado para prever a probabilidade de um jogador marcar um gol. Para isso, criamos uma variável target com base na coluna goals_overall, transformando-a em um valor binário (1 para pelo menos um gol, 0 caso contrário). As features são padronizadas usando StandardScaler para garantir que todas estejam na mesma escala, o que é importante para o modelo interpretar corretamente as variáveis de entrada. O Random Forest é configurado com um número fixo de árvores e um parâmetro random_state definido para assegurar a reprodutibilidade dos resultados, e é treinado usando os dados padronizados de treino.
 
@@ -1118,7 +1118,7 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 
 
 
-#### 4.3.4.2 Modelo Preditivo Matches
+####  Modelo Preditivo Matches
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para este modelo preditivo, utilizamos um Random Forest com o objetivo de prever o resultado de uma partida de futebol, fornecendo as probabilidades de vitória da equipe da casa, empate ou vitória da equipe visitante. A partir da tabela contendo as estatísticas das partidas, preparamos o conjunto de dados selecionando features que capturam o desempenho pré-jogo e durante o jogo das equipes, como a posse de bola, chutes a gol, cartões, entre outros.
 
@@ -1146,7 +1146,7 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 
 
 
-#### 4.3.4.3 Modelo Preditivo Teams
+####  Modelo Preditivo Teams
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com relação à tabela teams, o Random Forest Regressor foi escolhido para a predição da hipótese de vitórias até o final do campeonato ([Notebook Hipótese 3 - Seção 3 ](../notebooks/hipoteses/teams_hipoteses.ipynb)) devido à sua eficácia em lidar com problemas de regressão que envolvem dados numéricos complexos, como a previsão de vitórias ou gols de um time. Esse modelo também foi escolhido por sua capacidade de capturar interações não lineares entre as variáveis e por ser bom na questão de não ter muito overfitting, que é comum quando temos poucos dados, que é o caso das tabelas teams, visto que elas possuem apenas 20 linhas.
 
@@ -1206,7 +1206,7 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 
 ### 4.4.1 Modelos para Hipótese 1
 
-#### 4.4.1.1 Hipótese 1: Probabilidade do time vencer (Matches) - Random Forest Classificação
+#### Hipótese 1: Probabilidade do time vencer (Matches) - Random Forest Classificação
 
 **Nota:** Para acessar o modelo preditivo deste notebook, clique no link [Notebook Modelo Matches](../notebooks/modelo/matches_predicao_random_forest.ipynb)
 
@@ -1314,7 +1314,7 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Os resultados obtidos através do LIME demonstram a eficácia do modelo, ao mesmo tempo em que oferecem uma previsão certeira.
 
 
-#### 4.4.1.2 Hipótese 1: Probabilidade do time vencer (Matches) - Regressão Logística
+#### Hipótese 1: Probabilidade do time vencer (Matches) - Regressão Logística
 
 **Nota:** Para acessar o modelos preditivo deste notebook, clique no link [Notebook Modelo Matches](../notebooks/modelo/matches_predicaoRL.ipynb)
 
@@ -1375,7 +1375,7 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;No gráfico da Curva ROC apresentado acima, observa-se que o modelo teve um **AUC de 0.94**, o que indica uma excelente capacidade de discriminação entre as classes. Esse valor próximo a 1 sugere que o modelo é eficaz em prever corretamente as classes positivas e negativas. A linha diagonal vermelha representa a linha de aleatoriedade (AUC = 0.5), servindo como uma referência; quanto mais distante a curva ROC do modelo estiver dessa linha, melhor é o desempenho do modelo. 
 
 
-#### 4.4.1.3 Comparação entre as métricas dos modelos da Hipótese 1
+####  Comparação entre as métricas dos modelos da Hipótese 1
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ao comparar os dois modelos utilizados para prever a probabilidade de vitória de um time em uma partida, é possível notar diferenças claras em seus desempenhos. O modelo Random Forest obteve uma acurácia de 80,82%, demonstrando ser eficaz na maioria das previsões realizadas. Além disso, com uma acurácia balanceada de 76%, ele conseguiu compensar parcialmente o efeito de um possível desbalanceamento entre as classes. Um destaque do desempenho do modelo foi o recall de 94% para a classe "2" (vitória do time da casa), o que mostra que o Random Forest identificou corretamente quase todas as vitórias do time da casa. A precisão para essa classe foi de 89%, reforçando sua eficiência. No entanto, o desempenho foi inferior na classe "0" (vitória do time visitante), com um recall de apenas 57% e uma precisão de 50%, o que sugere que as previsões para essa classe foram menos confiáveis. A matriz de confusão também mostrou que o modelo teve mais dificuldade em distinguir entre as classes "0" e "1", embora tenha sido eficiente na previsão de vitórias do time da casa (classe "2"). A distribuição equilibrada da importância das features indica que o Random Forest considerou uma gama mais ampla de variáveis para suas previsões.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Por outro lado, o modelo de Regressão Logística apresentou uma acurácia média de 82,73% e uma AUC de 0,94, o que aponta uma boa capacidade de distinguir entre as classes. No entanto, após a otimização dos hiperparâmetros, observou-se uma leve queda no desempenho geral do modelo. Embora a Regressão Logística tenha se mostrado precisa em algumas situações, sua menor flexibilidade para capturar interações mais complexas entre as variáveis independentes e o resultado da partida fez com que seu desempenho fosse menos balanceado entre as classes.
@@ -1413,7 +1413,7 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 
 </div>
 
-#### 4.4.1.4 Conclusão
+####  Conclusão
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ao comparar ambos os modelos, o Random Forest destacou-se ao prever vitórias do time da casa (classe "2"), apresentando métricas de recall e precisão mais elevadas do que a Regressão Logística. A habilidade do Random Forest de lidar melhor com a complexidade dos dados e distribuir a importância das variáveis de forma mais uniforme reforça sua robustez como modelo. Apesar de a Regressão Logística ter obtido um bom valor de AUC, ela apresentou dificuldades em generalizar adequadamente para todas as classes, especialmente após o ajuste dos hiperparâmetros. Assim, o Random Forest mostrou-se a opção mais equilibrada e eficaz para prever o resultado das partidas, particularmente no que se refere à identificação de vitórias do time da casa e empates.
 
 ### 4.4.2 Modelos para Hipótese 2
@@ -1452,7 +1452,7 @@ Dessa forma, após prever os dados, é necessário avaliar o quão bem a máquin
 O modelo apresentou overfitting significativo, indicando que a configuração dos hiperparâmetros ajustou-se demais aos dados de treino, comprometendo sua generalização para novos dados. Isso é evidenciado pela discrepância entre as métricas de treino e teste, o que sugere a necessidade de ajustes adicionais ou a consideração de outras técnicas de regularização para evitar o excesso de ajuste.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A otimização dos hiperparâmetros foi uma parte do processo para melhorar a performance do Random Forest. Inicialmente, o modelo foi treinado com parâmetros padrão, mas, para maximizar o desempenho, diferentes valores de hiperparâmetros foram testados. Entre os principais ajustes estavam o número de árvores (`n_estimators`) , que influencia diretamente a robustez do modelo, e a profundidade máxima das árvores (`max_depth`), que controla a complexidade das árvores. Também foram ajustados o número mínimo de amostras para dividir um nó (`min_samples_split`) e o número mínimo de amostras em cada nó folha (`min_samples_leaf`) para evitar árvores muito específicas e prevenir o overfitting. <br>
 
-#### 4.4.2.2 Hipótese 2: Probabilidade de um jogador marcar um gol (Players) - XGBoost
+####  Hipótese 2: Probabilidade de um jogador marcar um gol (Players) - XGBoost
 
 **Nota:** Para acessar o modelos preditivo deste notebook, clique no link [Notebook Modelo Players](../notebooks/modelo/playersXG_predicao.ipynb)
 
@@ -1469,7 +1469,8 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
 <sup>Fonte: Material produzido pelo grupo StrikersAI (2024)</sup>
 </div>
 
-#### 4.4.2.3 Comparação entre as métricas dos modelos da Hipótese 2
+####  Comparação entre as métricas dos modelos da Hipótese 2
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ao comparar os dois modelos desenvolvidos para prever a probabilidade de um jogador marcar um gol, podemos observar diferenças marcantes em suas métricas de desempenho. **XGBoost** apresentou uma acurácia de 41,24% e uma acurácia balanceada de 50%. O modelo teve um recall de 100% para a classe "1" (jogadores que marcaram gols), identificando corretamente todos os jogadores que marcaram. No entanto, isso resultou em muitos falsos positivos, com uma precisão de apenas 41% para essa classe. Para a classe "0" (não marcar gol), o recall foi de 0%, ou seja, o modelo não conseguiu identificar nenhum jogador que não marcou gols. A matriz de confusão mostrou 73 verdadeiros positivos e 0 verdadeiros negativos, evidenciando o viés do modelo em prever quase exclusivamente a classe "1". Além disso, as distribuições das features tiveram uma importância muito mais concentrada no XGBoost, indicando que o modelo se apoiou fortemente em poucas variáveis.<br></br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Random Forest** apresentou uma boa acurácia de 84,42%, com um desempenho mais equilibrado entre as classes. Para a classe "0", o recall foi de 80%, demonstrando que o modelo identificou corretamente a maioria dos jogadores que não marcaram gols. Para a classe "1", o recall foi de 90%, com uma precisão de 62%. A matriz de confusão mostrou 60 verdadeiros negativos e 73 verdadeiros positivos. Comparado ao XGBoost, o Random Forest distribuiu melhor a importância das features, resultando em um modelo menos dependente de poucas variáveis e mais equilibrado em suas previsões.
 
@@ -1502,15 +1503,14 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
 </div>
 
 </div>
-
-#### 4.4.2.4 Conclusão
+ Conclusão
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; O Random Forest superou o XGBoost ao prever a probabilidade de um jogador marcar um gol. Com uma acurácia mais alta e uma capacidade melhor de identificar tanto os jogadores que marcaram quanto os que não marcaram, o Random Forest demonstrou um desempenho melhor. Embora o XGBoost tenha concentrado mais importância em um pequeno conjunto de features, isso resultou em previsões tendenciosas. Por outro lado, o Random Forest distribuiu a importância das variáveis de maneira mais uniforme, o que levou a um desempenho mais eficaz e balanceado para esse problema.
 
-### 4.4.3 Modelos para Hipótese 3 
+### Modelos para Hipótese 3 
 
 **Nota:** Para acessar os modelos preditivos deste notebook, clique no link [Notebook Modelos Teams](../notebooks/modelo/teams_predicao.ipynb)
 
-#### 4.4.3.1 Hipótese 3: Probabilidade de vencer partidas até o final do campeonato - Random Forest Regressor
+####  Hipótese 3: Probabilidade de vencer partidas até o final do campeonato - Random Forest Regressor
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para a hipótese de previsão de quantas partidas um time pode vencer até o final do campeonato ([Notebook Hipótese 3 - Seção 3 ](../notebooks/hipoteses/teams_hipoteses.ipynb)), utilizamos o **Random Forest Regressor**. Este modelo é amplamente aplicado em problemas de regressão, pois combina múltiplas árvores de decisão para melhorar a precisão das previsões, especialmente em cenários com relações não lineares entre as variáveis. Ao utilizar o Random Forest, conseguimos capturar padrões complexos nos dados, levando em consideração variáveis como desempenho prévio, saldo de gols, posição na liga, e confrontos diretos. Isso nos permite prever o número de vitórias até o final da temporada, reduzindo o risco de overfitting e garantindo generalização para novos dados.
 
@@ -1585,13 +1585,13 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Esses resultados mostram que a otimização dos hiperparâmetros resultou em uma melhoria nas métricas de erro, especialmente no **MSE** e no **RMSE**, indicando que o modelo se tornou mais preciso e consistente ao prever o número de vitórias até o final do campeonato. O **R² Score** também aumentou, evidenciando uma melhor capacidade de explicação da variabilidade nos dados.
 
-#### 4.4.3.6 Conclusão após a Otimização
+#### Conclusão após a Otimização
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A otimização dos hiperparâmetros do **Random Forest Regressor** foi essencial para melhorar a precisão das previsões, como evidenciado pelos resultados das métricas. A redução do **MAE** e do **MSE** indicou que o modelo foi capaz de se ajustar melhor aos dados, e o aumento no **R² Score** demonstrou que o modelo explica uma proporção maior da variabilidade no número de vitórias previstas. 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Embora a melhoria tenha sido modesta em algumas métricas, como o **MedAE**, a otimização proporcionou um desempenho mais equilibrado e robusto, o que torna o **Random Forest Regressor** uma escolha ideal para prever o número de vitórias até o final do campeonato. 
 
-#### 4.4.3.2 Hipótese 3: Probabilidade de vencer partidas até o final do campeonato - Regressão Linear
+####  Hipótese 3: Probabilidade de vencer partidas até o final do campeonato - Regressão Linear
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Além do Random Forest, também utilizamos o modelo de **Regressão Linear** para prever o número de vitórias até o final do campeonato. A **Regressão Linear** é um modelo simples e interpretável, que tenta ajustar uma linha reta para prever o número de vitórias com base em variáveis como saldo de gols, partidas jogadas, empates e posição na liga.
 
@@ -1612,7 +1612,7 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Embora a **Regressão Linear** tenha apresentado um desempenho razoável, suas métricas foram ligeiramente inferiores às do **Random Forest Regressor**, especialmente no que diz respeito ao **MAE** e ao **R² Score**. Isso sugere que, apesar de fornecer boas previsões, a Regressão Linear não capturou com a mesma eficácia a complexidade dos dados em comparação ao Random Forest.
 
-#### 4.4.3.3 Comparação dos Modelos
+#### Comparação dos Modelos
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ao comparar os dois modelos, observamos que o **Random Forest Regressor** superou a **Regressão Linear** em todas as métricas de avaliação. O **Random Forest** conseguiu capturar melhor a complexidade das interações entre as variáveis, o que resultou em previsões mais precisas e um maior **R² Score**, indicando uma maior capacidade de explicação da variabilidade nos dados.
 
@@ -1640,7 +1640,7 @@ O modelo apresentou overfitting significativo, indicando que a configuração do
 </div>
 
 
-#### 4.4.3.4 Conclusão
+####  Conclusão
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Com base nos resultados das métricas e nas análises dos coeficientes e importâncias das variáveis, podemos concluir que, até o momento, o **Random Forest Regressor** foi o modelo mais adequado para prever o número de vitórias de uma equipe até o final do campeonato. Ele apresentou um desempenho mais  , com menores erros e um **R² Score** mais elevado, o que indica uma melhor capacidade de generalização e precisão nas previsões.
 
@@ -2213,7 +2213,14 @@ Para acessar a hipótese, clique no link [Notebook Hipótese Matches](../noteboo
 - **Conformidade com regulamentos:** Certificar-se de que o uso do modelo preditivo esteja em conformidade com regulamentos esportivos e de proteção de dados (como a LGPD no Brasil), garantindo que não haja uso inadequado das informações pessoais dos jogadores. Além disso, é importante que o modelo não crie desvantagens competitivas para equipes, como a utilização de dados internos de um time para beneficiar adversários, mantendo a integridade do esporte e a justiça entre as equipes.
 - **Responsabilidade social:** Para evitar impactos negativos nos torcedores, as previsões devem ser apresentadas de forma equilibrada, reforçando que fazem parte de uma análise probabilística e não de certezas. Em contextos de apostas, reforçar o jogo responsável e ético também é importante. Por exemplo, ao exibir a probabilidade de vitória de um time ou a chance de um jogador marcar, é importante destacar que esses resultados são estimativas e podem não refletir o desfecho real da partida. Em plataformas de apostas, é essencial reforçar a importância do **jogo responsável**, lembrando aos usuários que as predições não devem ser encaradas como certezas e que apostas devem ser feitas com cautela, sempre respeitando práticas éticas.<br></br>
 
+### 5.5. Melhorias Futuras para o Projeto 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para garantir a evolução em nosso modelo preditivo e ampliar seu impacto, identificamos três melhorias principais que podem ser implementadas no futuro:
 
+**1. Deploy dos Dashboards Interativos:**<br>
+Uma das melhorias será o deploy dos dashboards interativos que exibem as previsões do modelo. Isso permitirá que torcedores, analistas, e executivos acessem as previsões diretamente de seus dispositivos, sem a necessidade de realizar execuções locais do código. Esses dashboards poderão ser visualizadas de forma dinâmica. Além disso, a criação de alertas automáticos para eventos preditivos, como um possível gol ou mudança de resultado, pode ampliar ainda mais o uso prático da ferramenta.
+
+**2. Aprimoramento da Acurácia do Modelo:**
+Embora o modelo atual já tenha alcançado um nível satisfatório de acurácia, existe potencial para melhorá-la ainda mais. Uma das formas de realizar isso é expandir e diversificar o conjunto de dados, incorporando mais temporadas e competições, bem como variáveis adicionais que impactam o desempenho, como condições climáticas, histórico de lesões dos jogadores e mudanças táticas das equipes. Também seria recomendado a implementação de técnicas de otimização de hiperparâmetros, como o Grid Search ou Random Search, para refinar ainda mais os algoritmos utilizados. Essas melhorias aumentarão a precisão das previsões, tornando o modelo ainda mais confiável para os usuários.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Por fim, o projeto **ESTIMATCH** atingiu seu objetivo de criar uma ferramenta preditiva eficiente para o futebol. O modelo desenvolvido é capaz de prever qual jogador tem mais chances de marcar um gol, qual time pode vencer a partida, quem tem maior probabilidade de ganhar o campeonato, e ainda estimar diferentes cenários de placar. Essas previsões oferecem insights valiosos para torcedores e equipes técnicas, ajudando a melhorar a experiência do jogo e a tomada de decisões estratégicas. Além disso, a IBM, nosso parceiro de projeto, teve um papel importante, fornecendo dados essenciais e colaborando ativamente para que o modelo fosse testado e aprimorado de maneira eficiente e ética. Essa parceria reforça a importância de uma aplicação responsável pela tecnologia.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O **ESTIMATCH** não apenas cumpriu suas metas, mas também abriu novas possibilidades para o uso de modelos preditivos em diferentes cenários. Além do futebol, essa tecnologia pode ser aplicada em empresas para prever eventos críticos, como falhas em sistemas ou mudanças inesperadas na demanda, permitindo que decisões rápidas e estratégicas sejam tomadas para minimizar impactos. Isso demonstra como a análise de dados tem o potencial de transformar não só o esporte, mas também outros setores, trazendo inovação e eficiência para diversas áreas.
