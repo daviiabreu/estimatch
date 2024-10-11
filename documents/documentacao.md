@@ -2044,8 +2044,6 @@ Para acessar a hipótese, clique no link [Notebook Hipótese Matches](../noteboo
 
 3. **Alinhamento com as Necessidades das Personas**:
    - O modelo foi desenhado para atender usuários como **Rafael Silva**, um fã de futebol que busca previsões confiáveis sobre placares. O Random Forest entrega uma precisão elevada e previsões confiáveis para uso em análise de apostas e previsões de resultados.
-   - Para **Lucas Oliveira**, um analista de desempenho, a explicabilidade oferecida pelo SHAP é importante para entender quais variáveis impactam mais as previsões e onde focar na análise de desempenho dos times.
-   - Já para **Carla Martins**, uma gestora de um clube de futebol, o modelo ajuda a prever o desempenho futuro da equipe, fornecendo dados estratégicos sobre os fatores que mais influenciam os resultados.
 
 ##### 4.5.4.2 Plano de Contingência
 
@@ -2055,21 +2053,14 @@ Para acessar a hipótese, clique no link [Notebook Hipótese Matches](../noteboo
 - **Ajuste de Hiperparâmetros**: O modelo será periodicamente ajustado com técnicas como Grid Search para garantir a performance contínua, evitando problemas de overfitting ou underfitting.
 - **Incorporação de Feedback do Usuário**: Um canal de feedback permitirá ajustar o modelo conforme as expectativas e necessidades dos usuários, garantindo previsões cada vez mais precisas e personalizadas.
 
-##### 4.5.4.3 Explicabilidade do Modelo
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A explicabilidade do modelo é essencial para garantir que os usuários entendam as razões por trás das previsões:
-
-- **Análise Global com SHAP**: O SHAP revelou que variáveis como **Pre-Match PPG (Home)**, **goal_difference** e **posse de bola** são as mais influentes nas predições. Isso oferece uma visão de como o modelo toma suas decisões.
-- **Análise Local de Previsões Específicas**: A análise local com SHAP permite examinar previsões individuais e entender como cada variável contribui para o resultado de uma partida específica, ajudando analistas e gestores a fazer ajustes estratégicos baseados em dados.
-
-##### 4.5.4.4 Verificação das Hipóteses
+##### 4.5.4.3 Verificação das Hipóteses
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A principal hipótese de que o **Random Forest Regressor** seria eficaz na previsão do placar de partidas foi confirmada pelos seguintes resultados:
 
 - **Desempenho Superior nas Métricas**: O Random Forest apresentou melhor performance em termos de MAE e R² Score, mostrando-se melhor que outros modelos testados, como a regressão linear.
 - **Capacidade de Generalização**: O modelo apresentou alta capacidade de generalização, com R² Score elevado, garantindo que ele pode ser utilizado para prever placares em novos cenários.
 
-##### 4.5.4.5 Uso do Grid Search na Otimização do Modelo
+##### 4.5.4.4 Uso do Grid Search na Otimização do Modelo
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O **Grid Search** foi utilizado para otimizar o modelo Random Forest, permitindo encontrar a melhor combinação de hiperparâmetros:
 
@@ -2082,7 +2073,7 @@ Para acessar a hipótese, clique no link [Notebook Hipótese Matches](../noteboo
 
 - **Validação Cruzada**: A validação cruzada com 5 folds foi usada para garantir que o modelo fosse capaz de generalizar bem em diferentes subconjuntos dos dados. Isso reduziu o risco de overfitting.
 
-##### 4.5.4.6 Visualização de Dados e Implementação Prática
+##### 4.5.4.5 Visualização de Dados e Implementação Prática
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Um **dashboard interativo** foi desenvolvido com **Streamlit** para facilitar o uso do modelo:
 
@@ -2096,11 +2087,10 @@ Para acessar a hipótese, clique no link [Notebook Hipótese Matches](../noteboo
 
 - **Previsão Interativa de Resultados**: Os usuários podem selecionar dois times e ver as previsões de placar e vitória de forma interativa, com base nos dados históricos.
 - **Visualização de Importância das Variáveis**: Gráficos de importância mostram como variáveis como posse de bola e escanteios influenciam os resultados das partidas, facilitando a análise para gestores e analistas.
-- **Análise de Impacto com SHAP**: O dashboard inclui gráficos de dependência e força com SHAP, ajudando os analistas a entender o impacto de cada variável nas previsões.
 
-##### 4.5.4.7 Conclusão
+##### 4.5.4. Conclusão
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O projeto alcançou seu objetivo de prever placares de partidas de futebol de forma precisa e confiável, utilizando o **Random Forest** como modelo principal. A integração de técnicas como Grid Search e SHAP permitiu otimizar o modelo e oferecer explicabilidade, beneficiando analistas, gestores e fãs de futebol. O uso do **dashboard interativo** adicionou valor à implementação prática do projeto, tornando as previsões acessíveis e fáceis de interpretar para todos os tipos de usuários.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O projeto alcançou seu objetivo de prever placares de partidas de futebol de forma precisa e confiável, utilizando o **Random Forest** como modelo principal. A integração de técnicas como Grid Search permitiu otimizar o modelo, beneficiando analistas, gestores e fãs de futebol. O uso do **dashboard interativo** adicionou valor à implementação prática do projeto, tornando as previsões acessíveis e fáceis de interpretar para todos os tipos de usuários.
 
 ### 4.5.5 Conclusão Geral
 
