@@ -48,7 +48,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A solução servirá como base para análises futuras e formulação de estratégias de jogo e decisões comerciais. Ao fornecer previsões detalhadas, a ferramenta contribuirá para o engajamento dos fãs de futebol e o desenvolvimento de estratégias de jogo mais eficazes.
 
 
-<b>Link para vídeo demonstrativo:</b> <a href="https://inteli.edu.br">Coloque seu link aqui</a>
+<b>Link para vídeo demonstrativo:</b> <a href="https://youtu.be/MHoXrTdyBiM">Manual de uso</a>
 
 Caso tenha publicado seu modelo preditivo em uma aplicação web, não deixe de colocar o link de acesso aqui.
 
