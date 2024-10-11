@@ -2183,7 +2183,12 @@ Para acessar a hipótese, clique no link [Notebook Hipótese Matches](../noteboo
 
 ### 5.3 Materiais Adicionais
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta seção, serão apresentados materiais complementares que visam facilitar a compreensão e a utilização do modelo preditivo desenvolvido. A seguir terá um gravação demonstrativa do modelo, onde será possível acompanhar a execução do código, bem como o funcionamento detalhado de cada etapa do processo preditivo. Além disso, um dashboard interativo será disponibilizado, permitindo que os usuários explorem as previsões em tempo real e visualizem os resultados de forma intuitiva.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Nesta seção, serão apresentados materiais complementares que visam facilitar a compreensão e a utilização do modelo preditivo desenvolvido. A seguir terá um gravação demonstrativa do modelo, onde será possível acompanhar a execução do código, bem como o funcionamento detalhado de cada etapa do processo preditivo. Além disso, um dashboard interativo será disponibilizado, permitindo que os usuários explorem as previsões em tempo real e visualizem os resultados de forma intuitiva. Segue abaixo os links dos vídos:
+
+[Manual de usabilidade](https://youtu.be/MHoXrTdyBiM)
+
+[Vídeo dashboard](https://youtu.be/QRy_PZjx-OI)
+
 
 
 
@@ -2278,6 +2283,10 @@ Embora o modelo atual já tenha alcançado um nível satisfatório de acurácia,
 [30] K, Komesu D. “Divisão de Dados Em Treino, Validação E Teste Para Machine Learning.” Dkko.me, Daniel Komesu, 15 Feb. 2022, dkko.me/posts/treino-teste-validacao/. Accessed 13 Sept. 2024.
 
 ## <a name="attachments"></a>Anexos
+
+[Manual de usabilidade](https://youtu.be/MHoXrTdyBiM)
+
+[Vídeo dashboard](https://youtu.be/QRy_PZjx-OI)
 
 [Notebook - Exploração - Players](../notebooks/exploracao/players_explorado.ipynb)
 
