@@ -2088,7 +2088,7 @@ Para acessar a hipótese, clique no link [Notebook Hipótese Matches](../noteboo
 - **Previsão Interativa de Resultados**: Os usuários podem selecionar dois times e ver as previsões de placar e vitória de forma interativa, com base nos dados históricos.
 - **Visualização de Importância das Variáveis**: Gráficos de importância mostram como variáveis como posse de bola e escanteios influenciam os resultados das partidas, facilitando a análise para gestores e analistas.
 
-##### 4.5.4. Conclusão
+##### 4.5.4.6 Conclusão
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;O projeto alcançou seu objetivo de prever placares de partidas de futebol de forma precisa e confiável, utilizando o **Random Forest** como modelo principal. A integração de técnicas como Grid Search permitiu otimizar o modelo, beneficiando analistas, gestores e fãs de futebol. O uso do **dashboard interativo** adicionou valor à implementação prática do projeto, tornando as previsões acessíveis e fáceis de interpretar para todos os tipos de usuários.
 
